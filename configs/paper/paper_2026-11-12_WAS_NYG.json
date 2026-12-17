@@ -1,0 +1,56 @@
+{
+  "name": "paper_2026-11-12_WAS_NYG",
+  "frozen_at_utc": "2026-11-12T22:13:25Z",
+  "game": {
+    "game_id": "2026_10_WAS_NYG",
+    "kickoff_utc": "2026-11-13T01:15:00Z"
+  },
+  "watch_window_utc": [
+    "2026-11-12T22:00:00Z",
+    "2026-11-13T05:30:00Z"
+  ],
+  "wallets": {
+    "top2": [
+      "0xee88371850f0e1332c526e1b8e6f43a7e3ef2826",
+      "0x1109da04152c38666464f5adb5d7c55618810b2c"
+    ],
+    "top15": [
+      "0xee88371850f0e1332c526e1b8e6f43a7e3ef2826",
+      "0x1109da04152c38666464f5adb5d7c55618810b2c",
+      "0x231699490d08919d8f1d3f0b90fd2a677e3e9819",
+      "0xc30341f6cd7bac390b49634c50fdab60ec1d1297",
+      "0x7a0da16a1205ee51a56fa862e8baa61e350eff14",
+      "0x696e42b70152f5f58777afec4705f82a71a80fd8",
+      "0x2f29f293143021f7227c78dd94517e9098aea25c",
+      "0x1eb93479b3425ad57aef1442be4624a27880f884",
+      "0x583582716cc49794789cacdf7aeffbdbd0b79404",
+      "0xfd103be7f6affaa6fcada7c854b4a6e1fa3a1a40",
+      "0x26cf4a41eb49f0c560d32a2d2e4f45715e47c612",
+      "0xbeef3f30b4188470347542ecd64b5470418e620e",
+      "0xd1ed12197b7dc22dede923727e9b714024dbd7cb",
+      "0x07db5765beba17be154cbfbd6324a15f3c81fa4f",
+      "0x80f9ecd8fa8c704f964e3a933a53b67e2dddcd6b"
+    ],
+    "picked_how": "NFL makers ranked on weeks 1-3 idle combo fills with Vijay's rule (>=5 fills, MM-ish activity, ROI>0, by P&L); src/research/scenarios/run.py, reports/scenarios/picked.csv. top2 = Vijay's COPY_MAKERS."
+  },
+  "universe": {
+    "combos": "every leg is an NFL market (event slug nfl-), requester buys YES",
+    "timing": "every leg's game is either before kickoff or at halftime at the request's block time. Live: halftime = Polymarket's game feed (Gamma event field `period`) reports halftime, polled every 30 s and logged; any other period after kickoff = live, and the request is skipped. Scoring re-checks halftime against nflverse play-by-play windows (src/features/halftime.py) and reports any disagreement. Quarter breaks, two-minute warnings and timeouts are not traded (user's choice, 2026-11-12).",
+    "max_days_to_last_kickoff": 14
+  },
+  "signal": "a fill by a watched maker on such a request: maker sells YES at P = 1 - (maker's NO price) for S shares; risk = S x (1 - P)",
+  "paper_fill_rule": "real fills only: the first later filled request on the same combo that is also in the universe; we fill the shares of makers on it who sold YES above P, capped at that request's size, at P",
+  "sizing": {
+    "books": [
+      "top2",
+      "top15",
+      "every_maker (baseline)"
+    ],
+    "start_bankroll_usd": 1000,
+    "stake": "1% of equity at risk per paper fill ($10 at the start)",
+    "max_new_risk_per_week": "20% of week-start equity ($200)",
+    "fees": "makers pay none"
+  },
+  "scoring": "after every leg settles: P&L per paper fill = stake x (P - YES settlement) / (1 - P); results committed under data/live/ and docs/paper_trade_2026-11-12.md",
+  "not_tested": "whether Polymarket would actually route the request to us: combo RFQs only reach registered makers, so every fill is hypothetical"
+}

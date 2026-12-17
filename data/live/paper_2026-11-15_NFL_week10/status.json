@@ -1,0 +1,135 @@
+{
+ "at": "2026-11-16T05:29:12Z",
+ "last_block": 97400986,
+ "lag_s": 8.22849,
+ "counts": {
+  "requests": 26779,
+  "nfl_requests": 2149,
+  "tradable": 1618,
+  "signals": 2870,
+  "watched_signals": 2870,
+  "paper_fills": 482
+ },
+ "games": {
+  "2026_10_NE_DET": {
+   "at": "2026-11-16T05:28:51Z",
+   "game_id": "2026_10_NE_DET",
+   "slug": "nfl-ne-det-2026-11-15",
+   "period": "VFT",
+   "score": "10-35",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_KC_ATL": {
+   "at": "2026-11-16T05:28:51Z",
+   "game_id": "2026_10_KC_ATL",
+   "slug": "nfl-kc-atl-2026-11-15",
+   "period": "VFT",
+   "score": "35-13",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_HOU_CLE": {
+   "at": "2026-11-16T05:28:52Z",
+   "game_id": "2026_10_HOU_CLE",
+   "slug": "nfl-hou-cle-2026-11-15",
+   "period": "VFT",
+   "score": "24-27",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_MIN_GB": {
+   "at": "2026-11-16T05:28:52Z",
+   "game_id": "2026_10_MIN_GB",
+   "slug": "nfl-min-gb-2026-11-15",
+   "period": "VFT",
+   "score": "30-10",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_MIA_IND": {
+   "at": "2026-11-16T05:28:52Z",
+   "game_id": "2026_10_MIA_IND",
+   "slug": "nfl-mia-ind-2026-11-15",
+   "period": "VFT",
+   "score": "22-24",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_CAR_NO": {
+   "at": "2026-11-16T05:28:53Z",
+   "game_id": "2026_10_CAR_NO",
+   "slug": "nfl-car-no-2026-11-15",
+   "period": "VFT",
+   "score": "20-17",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_BUF_NYJ": {
+   "at": "2026-11-16T05:28:53Z",
+   "game_id": "2026_10_BUF_NYJ",
+   "slug": "nfl-buf-nyj-2026-11-15",
+   "period": "VFT",
+   "score": "31-12",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_JAX_TEN": {
+   "at": "2026-11-16T05:28:54Z",
+   "game_id": "2026_10_JAX_TEN",
+   "slug": "nfl-jax-ten-2026-11-15",
+   "period": "VFT",
+   "score": "40-23",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_LA_ARI": {
+   "at": "2026-11-16T05:28:54Z",
+   "game_id": "2026_10_LA_ARI",
+   "slug": "nfl-la-ari-2026-11-15",
+   "period": "VFT",
+   "score": "34-6",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_SEA_LV": {
+   "at": "2026-11-16T05:28:55Z",
+   "game_id": "2026_10_SEA_LV",
+   "slug": "nfl-sea-lv-2026-11-15",
+   "period": "VFT",
+   "score": "21-13",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_SF_DAL": {
+   "at": "2026-11-16T05:28:55Z",
+   "game_id": "2026_10_SF_DAL",
+   "slug": "nfl-sf-dal-2026-11-15",
+   "period": "VFT",
+   "score": "46-40",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  },
+  "2026_10_PIT_CIN": {
+   "at": "2026-11-16T05:28:55Z",
+   "game_id": "2026_10_PIT_CIN",
+   "slug": "nfl-pit-cin-2026-11-16",
+   "period": "VFT",
+   "score": "18-38",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  }
+ }
+}

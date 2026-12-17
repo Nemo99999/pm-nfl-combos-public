@@ -1,0 +1,94 @@
+{
+ "name": "paper_2026-11-29_NFL_week12",
+ "frozen_at_utc": "2026-11-24T07:22:41Z",
+ "games": {
+  "week": 12,
+  "slate": "every NFL week-12 game: GB@LA (Wed 2026-11-26 01:00 UTC), Thanksgiving CHI@DET, PHI@DAL, KC@BUF, Friday DEN@PIT, ten Sunday games, Sunday night LV@CLE, Monday night CAR@TB (2026-12-01 01:15 UTC)"
+ },
+ "watch_window_utc": [
+  "2026-11-24T07:22:41Z",
+  "2026-12-01T05:30:00Z"
+ ],
+ "primary_rule": {
+  "id": "nfl|top 5|pregame|$100-500|any|any",
+  "signal": "a fill by a top5 wallet on a request whose legs are all pregame, with maker risk S x (1-P) in [$100, $500)",
+  "sizing": "full size the next request allowed: the won shares at P, money at risk = won shares x (1-P), no cap (as the frozen results, docs/frozen/README.md)",
+  "scoring": "P&L = won shares x (P - YES settlement); return = P&L / money at risk",
+  "why": "the rule reported in the presentation (weeks 4-9 +45%, week-10 paper +27%); week 12 is a third unseen live week (week 11 had no copyable fills). Same five wallets, not re-picked."
+ },
+ "wallets": {
+  "top2": [
+   "0xee88371850f0e1332c526e1b8e6f43a7e3ef2826",
+   "0x1109da04152c38666464f5adb5d7c55618810b2c"
+  ],
+  "top5": [
+   "0xee88371850f0e1332c526e1b8e6f43a7e3ef2826",
+   "0x1109da04152c38666464f5adb5d7c55618810b2c",
+   "0x231699490d08919d8f1d3f0b90fd2a677e3e9819",
+   "0xc30341f6cd7bac390b49634c50fdab60ec1d1297",
+   "0x7a0da16a1205ee51a56fa862e8baa61e350eff14"
+  ],
+  "top15": [
+   "0xee88371850f0e1332c526e1b8e6f43a7e3ef2826",
+   "0x1109da04152c38666464f5adb5d7c55618810b2c",
+   "0x231699490d08919d8f1d3f0b90fd2a677e3e9819",
+   "0xc30341f6cd7bac390b49634c50fdab60ec1d1297",
+   "0x7a0da16a1205ee51a56fa862e8baa61e350eff14",
+   "0x696e42b70152f5f58777afec4705f82a71a80fd8",
+   "0x2f29f293143021f7227c78dd94517e9098aea25c",
+   "0x1eb93479b3425ad57aef1442be4624a27880f884",
+   "0x583582716cc49794789cacdf7aeffbdbd0b79404",
+   "0xfd103be7f6affaa6fcada7c854b4a6e1fa3a1a40",
+   "0x26cf4a41eb49f0c560d32a2d2e4f45715e47c612",
+   "0xbeef3f30b4188470347542ecd64b5470418e620e",
+   "0xd1ed12197b7dc22dede923727e9b714024dbd7cb",
+   "0x07db5765beba17be154cbfbd6324a15f3c81fa4f",
+   "0x80f9ecd8fa8c704f964e3a933a53b67e2dddcd6b"
+  ],
+  "picked_how": "NFL makers ranked on weeks 1-3 idle combo fills with Vijay's rule (>=5 fills, MM-ish activity, ROI>0, by P&L); src/research/scenarios/run.py, reports/scenarios/picked.csv. top2 = Vijay's COPY_MAKERS. Same lists as the 2026-11-12 paper trade, not re-picked. top5 = the first five of that list (the primary rule)."
+ },
+ "rule_books": {
+  "longshot_lt10c": {
+   "max_P": 0.1
+  },
+  "legs_8plus": {
+   "min_legs": 8
+  },
+  "stake_500plus": {
+   "min_risk": 500
+  },
+  "stake_1000plus": {
+   "min_risk": 1000
+  },
+  "every_maker": {}
+ },
+ "rule_books_how": "any maker; a signal is in a book when the maker's YES price P < max_P, legs >= min_legs, maker risk S x (1-P) >= min_risk. Candidates from src/research/scenarios/filters.py (NFL weeks 1-3 picking / 4-9 test, reports/scenarios/filters_nfl_w13_w49.csv): long-shot <10c -1.4% and 8+ legs +1.4% on weeks 4-9, $500-1k +8.6%, $1k-5k +1.9%; $1,000+ is Vijay's big-trade threshold. None has shown an edge; this is a live check, several books at once (multiple testing).",
+ "universe": {
+  "combos": "every leg is an NFL market (event slug nfl-), requester buys YES",
+  "timing": "every leg's game is either before kickoff or at halftime at the request's block time. Live: halftime = Polymarket's game feed (Gamma event field `period`) reports halftime, polled every 30 s and logged; any other period after kickoff = live, and the request is skipped. Scoring re-checks halftime against nflverse play-by-play windows (src/features/halftime.py) and reports any disagreement. Quarter breaks, two-minute warnings and timeouts are not traded (user's choice, 2026-11-12).",
+  "max_days_to_last_kickoff": 14
+ },
+ "signal": "a fill by a watched maker on such a request: maker sells YES at P = 1 - (maker's NO price) for S shares; risk = S x (1 - P)",
+ "paper_fill_rule": "real fills only: the first later filled request on the same combo that is also in the universe; we fill the shares of makers on it who sold YES above P, capped at that request's size, at P",
+ "sizing": {
+  "books": [
+   "top2",
+   "top5",
+   "top15",
+   "longshot_lt10c",
+   "legs_8plus",
+   "stake_500plus",
+   "stake_1000plus",
+   "every_maker"
+  ],
+  "start_bankroll_usd": 10000,
+  "stake": "flat $50 at risk per paper fill (0.5% of $10,000), never more than the later request had room for (won shares x (1-P))",
+  "max_new_risk_per_week": "20% of the bankroll ($2,000) per book, paper fills taken in time order",
+  "fees": "makers pay none",
+  "also_reported": "return per $ risked per book, and the same books split pregame / halftime",
+  "note": "the baseline books keep week 10's flat $50 sizing; the primary rule is sized as in primary_rule"
+ },
+ "scoring": "after every leg settles: primary rule at full size (primary_rule); every book also at flat $50 (python -m src.live.score_paper). Results under data/live/ and docs/paper_trade_2026-11-29.md; paper fills checked against python -m src.live.rebuild_fills (block order).",
+ "not_tested": "whether Polymarket would actually route the request to us; every fill is hypothetical. Nothing is sent to Polymarket.",
+ "ordering": "requests handled in block order (watcher fix of 2026-11-24, commit 4c71141); paper fills can be rebuilt from requests.jsonl with python -m src.live.rebuild_fills"
+}

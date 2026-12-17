@@ -1,0 +1,1901 @@
+id,week,period,copies,pnl,risk,flat100
+nfl|top 2|secondary|all idle|all,1,selection,17,1700.39,14981.97,372.31
+nfl|top 2|secondary|all idle|all,2,selection,13,6067.95,76606.8,381.13
+nfl|top 2|secondary|all idle|all,3,selection,26,-6.03,4225.49,-147.85
+nfl|top 2|secondary|all idle|all,4,test,6,163.55,471.51,171.57
+nfl|top 2|secondary|all idle|all,5,test,5,184.82,2974.64,79.62
+nfl|top 2|secondary|all idle|all,6,test,3,3951.54,1291.38,363.97
+nfl|top 2|secondary|all idle|all,7,test,2,1975.95,1680.83,249.95
+nfl|top 2|secondary|all idle|all,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|all,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|<$100,1,selection,12,2380.87,8568.08,304.41
+nfl|top 2|secondary|all idle|<$100,2,selection,3,43.63,109.31,244.0
+nfl|top 2|secondary|all idle|<$100,3,selection,15,-75.07,1341.34,-248.92
+nfl|top 2|secondary|all idle|<$100,4,test,2,146.03,215.25,144.21
+nfl|top 2|secondary|all idle|<$100,5,test,2,98.24,892.69,60.69
+nfl|top 2|secondary|all idle|<$100,6,test,1,4.77,17.52,27.23
+nfl|top 2|secondary|all idle|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$100-500,2,selection,7,2010.24,2732.37,121.05
+nfl|top 2|secondary|all idle|$100-500,3,selection,5,6.84,136.1,160.48
+nfl|top 2|secondary|all idle|$100-500,4,test,4,17.52,256.25,27.35
+nfl|top 2|secondary|all idle|$100-500,5,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$100-500,6,test,2,3946.77,1273.86,336.74
+nfl|top 2|secondary|all idle|$100-500,7,test,1,24.43,18.43,132.56
+nfl|top 2|secondary|all idle|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$100-500,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,3,selection,2,19.6,309.95,18.87
+nfl|top 2|secondary|all idle|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,5,test,1,18.58,159.01,11.68
+nfl|top 2|secondary|all idle|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,7,test,1,1951.52,1662.4,117.39
+nfl|top 2|secondary|all idle|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|>=$1000,1,selection,5,-680.48,6413.89,67.9
+nfl|top 2|secondary|all idle|>=$1000,2,selection,3,4014.08,73765.11,16.08
+nfl|top 2|secondary|all idle|>=$1000,3,selection,4,42.6,2438.1,-78.29
+nfl|top 2|secondary|all idle|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|>=$1000,5,test,2,68.0,1922.94,7.25
+nfl|top 2|secondary|all idle|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|all idle|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|all,1,selection,17,1700.39,14981.97,372.31
+nfl|top 2|secondary|pregame|all,2,selection,13,6067.95,76606.8,381.13
+nfl|top 2|secondary|pregame|all,3,selection,26,-6.03,4225.49,-147.85
+nfl|top 2|secondary|pregame|all,4,test,6,163.55,471.51,171.57
+nfl|top 2|secondary|pregame|all,5,test,5,184.82,2974.64,79.62
+nfl|top 2|secondary|pregame|all,6,test,3,3951.54,1291.38,363.97
+nfl|top 2|secondary|pregame|all,7,test,2,1975.95,1680.83,249.95
+nfl|top 2|secondary|pregame|all,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|all,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|<$100,1,selection,12,2380.87,8568.08,304.41
+nfl|top 2|secondary|pregame|<$100,2,selection,3,43.63,109.31,244.0
+nfl|top 2|secondary|pregame|<$100,3,selection,15,-75.07,1341.34,-248.92
+nfl|top 2|secondary|pregame|<$100,4,test,2,146.03,215.25,144.21
+nfl|top 2|secondary|pregame|<$100,5,test,2,98.24,892.69,60.69
+nfl|top 2|secondary|pregame|<$100,6,test,1,4.77,17.52,27.23
+nfl|top 2|secondary|pregame|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$100-500,2,selection,7,2010.24,2732.37,121.05
+nfl|top 2|secondary|pregame|$100-500,3,selection,5,6.84,136.1,160.48
+nfl|top 2|secondary|pregame|$100-500,4,test,4,17.52,256.25,27.35
+nfl|top 2|secondary|pregame|$100-500,5,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$100-500,6,test,2,3946.77,1273.86,336.74
+nfl|top 2|secondary|pregame|$100-500,7,test,1,24.43,18.43,132.56
+nfl|top 2|secondary|pregame|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$100-500,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,3,selection,2,19.6,309.95,18.87
+nfl|top 2|secondary|pregame|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,5,test,1,18.58,159.01,11.68
+nfl|top 2|secondary|pregame|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,7,test,1,1951.52,1662.4,117.39
+nfl|top 2|secondary|pregame|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|>=$1000,1,selection,5,-680.48,6413.89,67.9
+nfl|top 2|secondary|pregame|>=$1000,2,selection,3,4014.08,73765.11,16.08
+nfl|top 2|secondary|pregame|>=$1000,3,selection,4,42.6,2438.1,-78.29
+nfl|top 2|secondary|pregame|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|>=$1000,5,test,2,68.0,1922.94,7.25
+nfl|top 2|secondary|pregame|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 2|secondary|pregame|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|all idle|all,1,selection,123,4528.3,38119.29,868.58
+nfl|top 5|secondary|all idle|all,2,selection,65,18116.86,135072.35,1634.3
+nfl|top 5|secondary|all idle|all,3,selection,221,25889.59,56163.66,-1363.96
+nfl|top 5|secondary|all idle|all,4,test,81,3655.18,19754.07,125.74
+nfl|top 5|secondary|all idle|all,5,test,88,2145.76,24526.25,-819.39
+nfl|top 5|secondary|all idle|all,6,test,56,4300.52,6540.4,782.18
+nfl|top 5|secondary|all idle|all,7,test,38,1538.41,9336.81,290.8
+nfl|top 5|secondary|all idle|all,8,test,34,841.22,3018.12,459.0
+nfl|top 5|secondary|all idle|all,9,test,30,-1229.52,2525.76,-1031.61
+nfl|top 5|secondary|all idle|<$100,1,selection,89,2601.35,16748.49,250.34
+nfl|top 5|secondary|all idle|<$100,2,selection,36,2532.82,9293.04,569.59
+nfl|top 5|secondary|all idle|<$100,3,selection,164,-115.37,20166.17,-1523.25
+nfl|top 5|secondary|all idle|<$100,4,test,60,-1352.74,5352.53,-328.88
+nfl|top 5|secondary|all idle|<$100,5,test,67,-1137.59,9737.3,-840.4
+nfl|top 5|secondary|all idle|<$100,6,test,42,490.37,4208.47,327.75
+nfl|top 5|secondary|all idle|<$100,7,test,25,-215.88,2418.04,233.1
+nfl|top 5|secondary|all idle|<$100,8,test,31,865.83,2986.86,465.55
+nfl|top 5|secondary|all idle|<$100,9,test,23,-1016.87,1476.57,-1059.08
+nfl|top 5|secondary|all idle|$100-500,1,selection,26,1820.52,10819.98,467.07
+nfl|top 5|secondary|all idle|$100-500,2,selection,24,9097.75,11591.35,1007.91
+nfl|top 5|secondary|all idle|$100-500,3,selection,46,24215.5,29075.65,-333.07
+nfl|top 5|secondary|all idle|$100-500,4,test,19,4576.74,8786.69,439.83
+nfl|top 5|secondary|all idle|$100-500,5,test,15,2319.61,10468.13,10.78
+nfl|top 5|secondary|all idle|$100-500,6,test,10,3674.81,1918.8,332.39
+nfl|top 5|secondary|all idle|$100-500,7,test,8,-252.23,1918.42,-52.45
+nfl|top 5|secondary|all idle|$100-500,8,test,2,2.11,4.54,93.45
+nfl|top 5|secondary|all idle|$100-500,9,test,4,261.73,407.13,48.72
+nfl|top 5|secondary|all idle|$500-1000,1,selection,1,188.17,365.27,51.52
+nfl|top 5|secondary|all idle|$500-1000,2,selection,1,89.51,257.29,34.79
+nfl|top 5|secondary|all idle|$500-1000,3,selection,5,1454.51,4321.2,220.89
+nfl|top 5|secondary|all idle|$500-1000,4,test,1,360.62,4599.76,7.84
+nfl|top 5|secondary|all idle|$500-1000,5,test,2,21.43,164.55,63.2
+nfl|top 5|secondary|all idle|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|top 5|secondary|all idle|$500-1000,7,test,2,2417.41,2970.67,153.0
+nfl|top 5|secondary|all idle|$500-1000,8,test,1,-26.71,26.71,-100.0
+nfl|top 5|secondary|all idle|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|all idle|>=$1000,1,selection,7,-81.73,10185.55,99.65
+nfl|top 5|secondary|all idle|>=$1000,2,selection,4,6396.78,113930.67,22.01
+nfl|top 5|secondary|all idle|>=$1000,3,selection,6,334.95,2600.64,271.47
+nfl|top 5|secondary|all idle|>=$1000,4,test,1,70.57,1015.1,6.95
+nfl|top 5|secondary|all idle|>=$1000,5,test,4,942.31,4156.26,-52.97
+nfl|top 5|secondary|all idle|>=$1000,6,test,3,6.99,166.09,70.09
+nfl|top 5|secondary|all idle|>=$1000,7,test,3,-410.9,2029.68,-42.85
+nfl|top 5|secondary|all idle|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|all idle|>=$1000,9,test,3,-474.37,642.06,-21.25
+nfl|top 5|secondary|pregame|all,1,selection,123,4528.3,38119.29,868.58
+nfl|top 5|secondary|pregame|all,2,selection,65,18116.86,135072.35,1634.3
+nfl|top 5|secondary|pregame|all,3,selection,221,25889.59,56163.66,-1363.96
+nfl|top 5|secondary|pregame|all,4,test,81,3655.18,19754.07,125.74
+nfl|top 5|secondary|pregame|all,5,test,88,2145.76,24526.25,-819.39
+nfl|top 5|secondary|pregame|all,6,test,56,4300.52,6540.4,782.18
+nfl|top 5|secondary|pregame|all,7,test,38,1538.41,9336.81,290.8
+nfl|top 5|secondary|pregame|all,8,test,34,841.22,3018.12,459.0
+nfl|top 5|secondary|pregame|all,9,test,30,-1229.52,2525.76,-1031.61
+nfl|top 5|secondary|pregame|<$100,1,selection,89,2601.35,16748.49,250.34
+nfl|top 5|secondary|pregame|<$100,2,selection,36,2532.82,9293.04,569.59
+nfl|top 5|secondary|pregame|<$100,3,selection,164,-115.37,20166.17,-1523.25
+nfl|top 5|secondary|pregame|<$100,4,test,60,-1352.74,5352.53,-328.88
+nfl|top 5|secondary|pregame|<$100,5,test,67,-1137.59,9737.3,-840.4
+nfl|top 5|secondary|pregame|<$100,6,test,42,490.37,4208.47,327.75
+nfl|top 5|secondary|pregame|<$100,7,test,25,-215.88,2418.04,233.1
+nfl|top 5|secondary|pregame|<$100,8,test,31,865.83,2986.86,465.55
+nfl|top 5|secondary|pregame|<$100,9,test,23,-1016.87,1476.57,-1059.08
+nfl|top 5|secondary|pregame|$100-500,1,selection,26,1820.52,10819.98,467.07
+nfl|top 5|secondary|pregame|$100-500,2,selection,24,9097.75,11591.35,1007.91
+nfl|top 5|secondary|pregame|$100-500,3,selection,46,24215.5,29075.65,-333.07
+nfl|top 5|secondary|pregame|$100-500,4,test,19,4576.74,8786.69,439.83
+nfl|top 5|secondary|pregame|$100-500,5,test,15,2319.61,10468.13,10.78
+nfl|top 5|secondary|pregame|$100-500,6,test,10,3674.81,1918.8,332.39
+nfl|top 5|secondary|pregame|$100-500,7,test,8,-252.23,1918.42,-52.45
+nfl|top 5|secondary|pregame|$100-500,8,test,2,2.11,4.54,93.45
+nfl|top 5|secondary|pregame|$100-500,9,test,4,261.73,407.13,48.72
+nfl|top 5|secondary|pregame|$500-1000,1,selection,1,188.17,365.27,51.52
+nfl|top 5|secondary|pregame|$500-1000,2,selection,1,89.51,257.29,34.79
+nfl|top 5|secondary|pregame|$500-1000,3,selection,5,1454.51,4321.2,220.89
+nfl|top 5|secondary|pregame|$500-1000,4,test,1,360.62,4599.76,7.84
+nfl|top 5|secondary|pregame|$500-1000,5,test,2,21.43,164.55,63.2
+nfl|top 5|secondary|pregame|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|top 5|secondary|pregame|$500-1000,7,test,2,2417.41,2970.67,153.0
+nfl|top 5|secondary|pregame|$500-1000,8,test,1,-26.71,26.71,-100.0
+nfl|top 5|secondary|pregame|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|pregame|>=$1000,1,selection,7,-81.73,10185.55,99.65
+nfl|top 5|secondary|pregame|>=$1000,2,selection,4,6396.78,113930.67,22.01
+nfl|top 5|secondary|pregame|>=$1000,3,selection,6,334.95,2600.64,271.47
+nfl|top 5|secondary|pregame|>=$1000,4,test,1,70.57,1015.1,6.95
+nfl|top 5|secondary|pregame|>=$1000,5,test,4,942.31,4156.26,-52.97
+nfl|top 5|secondary|pregame|>=$1000,6,test,3,6.99,166.09,70.09
+nfl|top 5|secondary|pregame|>=$1000,7,test,3,-410.9,2029.68,-42.85
+nfl|top 5|secondary|pregame|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|pregame|>=$1000,9,test,3,-474.37,642.06,-21.25
+nfl|top 5|secondary|live play|all,1,selection,8,611.84,1429.54,-31.95
+nfl|top 5|secondary|live play|all,2,selection,4,4571.16,3065.23,136.51
+nfl|top 5|secondary|live play|all,3,selection,6,172.23,882.8,-5.07
+nfl|top 5|secondary|live play|all,4,test,3,-104.4,104.4,-300.0
+nfl|top 5|secondary|live play|all,5,test,2,-4560.34,4581.97,-21.43
+nfl|top 5|secondary|live play|all,6,test,1,2396.04,2238.47,107.04
+nfl|top 5|secondary|live play|all,7,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|all,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|all,9,test,1,-0.99,0.99,-100.0
+nfl|top 5|secondary|live play|<$100,1,selection,4,211.34,513.42,100.99
+nfl|top 5|secondary|live play|<$100,2,selection,2,-1.58,9.11,74.73
+nfl|top 5|secondary|live play|<$100,3,selection,4,402.03,441.92,75.6
+nfl|top 5|secondary|live play|<$100,4,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|<$100,5,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|<$100,6,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$100-500,1,selection,3,371.21,709.21,-147.09
+nfl|top 5|secondary|live play|$100-500,2,selection,2,4572.73,3056.12,61.78
+nfl|top 5|secondary|live play|$100-500,3,selection,2,-229.8,440.89,-80.67
+nfl|top 5|secondary|live play|$100-500,4,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$100-500,5,test,1,-4569.86,4569.86,-100.0
+nfl|top 5|secondary|live play|$100-500,6,test,1,2396.04,2238.47,107.04
+nfl|top 5|secondary|live play|$100-500,7,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$100-500,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,4,test,2,-102.61,102.61,-200.0
+nfl|top 5|secondary|live play|$500-1000,5,test,1,9.52,12.11,78.57
+nfl|top 5|secondary|live play|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,1,selection,1,29.29,206.9,14.16
+nfl|top 5|secondary|live play|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,4,test,1,-1.79,1.79,-100.0
+nfl|top 5|secondary|live play|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 5|secondary|live play|>=$1000,9,test,1,-0.99,0.99,-100.0
+nfl|top 15|secondary|all idle|all,1,selection,199,8367.47,78889.75,1453.82
+nfl|top 15|secondary|all idle|all,2,selection,202,46770.57,212558.92,5961.17
+nfl|top 15|secondary|all idle|all,3,selection,406,68184.35,126094.43,2287.99
+nfl|top 15|secondary|all idle|all,4,test,163,38084.41,72325.38,2241.98
+nfl|top 15|secondary|all idle|all,5,test,171,-1630.46,49196.7,-1631.61
+nfl|top 15|secondary|all idle|all,6,test,92,6856.52,14436.06,1692.17
+nfl|top 15|secondary|all idle|all,7,test,101,2278.25,27287.25,421.73
+nfl|top 15|secondary|all idle|all,8,test,61,2339.79,53989.99,586.64
+nfl|top 15|secondary|all idle|all,9,test,81,-16641.78,23917.09,-4002.6
+nfl|top 15|secondary|all idle|<$100,1,selection,140,-714.0,30395.29,438.35
+nfl|top 15|secondary|all idle|<$100,2,selection,145,10214.0,28353.56,4006.02
+nfl|top 15|secondary|all idle|<$100,3,selection,293,23648.42,59405.22,473.57
+nfl|top 15|secondary|all idle|<$100,4,test,119,30224.04,45203.68,1698.87
+nfl|top 15|secondary|all idle|<$100,5,test,109,-4090.72,17309.83,-1395.45
+nfl|top 15|secondary|all idle|<$100,6,test,68,1096.1,7529.93,776.78
+nfl|top 15|secondary|all idle|<$100,7,test,63,109.9,7927.34,341.25
+nfl|top 15|secondary|all idle|<$100,8,test,45,-383.24,12136.35,380.39
+nfl|top 15|secondary|all idle|<$100,9,test,60,-14511.58,17424.0,-3367.52
+nfl|top 15|secondary|all idle|$100-500,1,selection,44,7824.83,34192.4,619.51
+nfl|top 15|secondary|all idle|$100-500,2,selection,45,26705.73,34431.62,1726.94
+nfl|top 15|secondary|all idle|$100-500,3,selection,88,39068.43,54005.51,845.3
+nfl|top 15|secondary|all idle|$100-500,4,test,39,6099.5,14831.89,469.37
+nfl|top 15|secondary|all idle|$100-500,5,test,44,1946.28,15356.61,-217.49
+nfl|top 15|secondary|all idle|$100-500,6,test,19,5159.95,5666.09,737.1
+nfl|top 15|secondary|all idle|$100-500,7,test,25,98.01,8060.67,18.03
+nfl|top 15|secondary|all idle|$100-500,8,test,10,-1001.52,6943.13,110.84
+nfl|top 15|secondary|all idle|$100-500,9,test,12,-1614.69,4349.81,-434.3
+nfl|top 15|secondary|all idle|$500-1000,1,selection,7,1264.8,4040.55,199.46
+nfl|top 15|secondary|all idle|$500-1000,2,selection,6,2034.39,2971.2,201.06
+nfl|top 15|secondary|all idle|$500-1000,3,selection,18,4893.87,9130.13,672.6
+nfl|top 15|secondary|all idle|$500-1000,4,test,2,1327.63,6618.26,55.75
+nfl|top 15|secondary|all idle|$500-1000,5,test,12,-523.24,4716.26,-52.0
+nfl|top 15|secondary|all idle|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|top 15|secondary|all idle|$500-1000,7,test,7,2472.97,4764.28,167.85
+nfl|top 15|secondary|all idle|$500-1000,8,test,3,59.55,1313.17,-86.0
+nfl|top 15|secondary|all idle|$500-1000,9,test,2,-110.51,110.66,-93.2
+nfl|top 15|secondary|all idle|>=$1000,1,selection,8,-8.17,10261.5,196.51
+nfl|top 15|secondary|all idle|>=$1000,2,selection,6,7816.45,146802.55,27.15
+nfl|top 15|secondary|all idle|>=$1000,3,selection,7,573.63,3553.57,296.52
+nfl|top 15|secondary|all idle|>=$1000,4,test,3,433.25,5671.55,18.0
+nfl|top 15|secondary|all idle|>=$1000,5,test,6,1037.21,11814.0,33.33
+nfl|top 15|secondary|all idle|>=$1000,6,test,4,472.12,992.99,126.34
+nfl|top 15|secondary|all idle|>=$1000,7,test,6,-402.62,6534.96,-105.4
+nfl|top 15|secondary|all idle|>=$1000,8,test,3,3664.99,33597.33,181.41
+nfl|top 15|secondary|all idle|>=$1000,9,test,7,-405.0,2032.62,-107.59
+nfl|top 15|secondary|pregame|all,1,selection,199,8367.47,78889.75,1453.82
+nfl|top 15|secondary|pregame|all,2,selection,202,46770.57,212558.92,5961.17
+nfl|top 15|secondary|pregame|all,3,selection,406,68184.35,126094.43,2287.99
+nfl|top 15|secondary|pregame|all,4,test,162,38085.51,72324.28,2341.98
+nfl|top 15|secondary|pregame|all,5,test,171,-1630.46,49196.7,-1631.61
+nfl|top 15|secondary|pregame|all,6,test,92,6856.52,14436.06,1692.17
+nfl|top 15|secondary|pregame|all,7,test,101,2278.25,27287.25,421.73
+nfl|top 15|secondary|pregame|all,8,test,61,2339.79,53989.99,586.64
+nfl|top 15|secondary|pregame|all,9,test,80,-16640.21,23915.52,-3902.6
+nfl|top 15|secondary|pregame|<$100,1,selection,140,-714.0,30395.29,438.35
+nfl|top 15|secondary|pregame|<$100,2,selection,145,10214.0,28353.56,4006.02
+nfl|top 15|secondary|pregame|<$100,3,selection,293,23648.42,59405.22,473.57
+nfl|top 15|secondary|pregame|<$100,4,test,119,30224.04,45203.68,1698.87
+nfl|top 15|secondary|pregame|<$100,5,test,109,-4090.72,17309.83,-1395.45
+nfl|top 15|secondary|pregame|<$100,6,test,68,1096.1,7529.93,776.78
+nfl|top 15|secondary|pregame|<$100,7,test,63,109.9,7927.34,341.25
+nfl|top 15|secondary|pregame|<$100,8,test,45,-383.24,12136.35,380.39
+nfl|top 15|secondary|pregame|<$100,9,test,60,-14511.58,17424.0,-3367.52
+nfl|top 15|secondary|pregame|$100-500,1,selection,44,7824.83,34192.4,619.51
+nfl|top 15|secondary|pregame|$100-500,2,selection,45,26705.73,34431.62,1726.94
+nfl|top 15|secondary|pregame|$100-500,3,selection,88,39068.43,54005.51,845.3
+nfl|top 15|secondary|pregame|$100-500,4,test,38,6100.59,14830.8,569.37
+nfl|top 15|secondary|pregame|$100-500,5,test,44,1946.28,15356.61,-217.49
+nfl|top 15|secondary|pregame|$100-500,6,test,19,5159.95,5666.09,737.1
+nfl|top 15|secondary|pregame|$100-500,7,test,25,98.01,8060.67,18.03
+nfl|top 15|secondary|pregame|$100-500,8,test,10,-1001.52,6943.13,110.84
+nfl|top 15|secondary|pregame|$100-500,9,test,11,-1613.12,4348.24,-334.3
+nfl|top 15|secondary|pregame|$500-1000,1,selection,7,1264.8,4040.55,199.46
+nfl|top 15|secondary|pregame|$500-1000,2,selection,6,2034.39,2971.2,201.06
+nfl|top 15|secondary|pregame|$500-1000,3,selection,18,4893.87,9130.13,672.6
+nfl|top 15|secondary|pregame|$500-1000,4,test,2,1327.63,6618.26,55.75
+nfl|top 15|secondary|pregame|$500-1000,5,test,12,-523.24,4716.26,-52.0
+nfl|top 15|secondary|pregame|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|top 15|secondary|pregame|$500-1000,7,test,7,2472.97,4764.28,167.85
+nfl|top 15|secondary|pregame|$500-1000,8,test,3,59.55,1313.17,-86.0
+nfl|top 15|secondary|pregame|$500-1000,9,test,2,-110.51,110.66,-93.2
+nfl|top 15|secondary|pregame|>=$1000,1,selection,8,-8.17,10261.5,196.51
+nfl|top 15|secondary|pregame|>=$1000,2,selection,6,7816.45,146802.55,27.15
+nfl|top 15|secondary|pregame|>=$1000,3,selection,7,573.63,3553.57,296.52
+nfl|top 15|secondary|pregame|>=$1000,4,test,3,433.25,5671.55,18.0
+nfl|top 15|secondary|pregame|>=$1000,5,test,6,1037.21,11814.0,33.33
+nfl|top 15|secondary|pregame|>=$1000,6,test,4,472.12,992.99,126.34
+nfl|top 15|secondary|pregame|>=$1000,7,test,6,-402.62,6534.96,-105.4
+nfl|top 15|secondary|pregame|>=$1000,8,test,3,3664.99,33597.33,181.41
+nfl|top 15|secondary|pregame|>=$1000,9,test,7,-405.0,2032.62,-107.59
+nfl|top 15|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,4,test,1,-1.1,1.1,-100.0
+nfl|top 15|secondary|halftime|all,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|all,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,4,test,1,-1.1,1.1,-100.0
+nfl|top 15|secondary|halftime|$100-500,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$100-500,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|halftime|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|all,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|quarter breaks|$100-500,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|all,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|two-minute warnings|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,4,test,1,-1.1,1.1,-100.0
+nfl|top 15|secondary|any stoppage|all,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|all,9,test,1,-1.57,1.57,-100.0
+nfl|top 15|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|<$100,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,4,test,1,-1.1,1.1,-100.0
+nfl|top 15|secondary|any stoppage|$100-500,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$100-500,9,test,1,-1.57,1.57,-100.0
+nfl|top 15|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|any stoppage|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|top 15|secondary|live play|all,1,selection,44,-2541.22,9964.81,-705.42
+nfl|top 15|secondary|live play|all,2,selection,31,3393.96,28047.3,557.71
+nfl|top 15|secondary|live play|all,3,selection,30,1033.36,3490.58,-24.77
+nfl|top 15|secondary|live play|all,4,test,42,-12728.73,14714.37,-2249.02
+nfl|top 15|secondary|live play|all,5,test,33,-22801.12,30657.86,-1417.58
+nfl|top 15|secondary|live play|all,6,test,25,6818.57,10978.61,826.0
+nfl|top 15|secondary|live play|all,7,test,24,-3251.26,5584.12,-256.67
+nfl|top 15|secondary|live play|all,8,test,28,-4592.62,10874.29,700.24
+nfl|top 15|secondary|live play|all,9,test,39,-6095.47,6271.68,-3669.94
+nfl|top 15|secondary|live play|<$100,1,selection,19,-79.57,2075.77,-95.81
+nfl|top 15|secondary|live play|<$100,2,selection,19,-2961.43,12084.76,311.86
+nfl|top 15|secondary|live play|<$100,3,selection,21,870.94,2343.44,-169.78
+nfl|top 15|secondary|live play|<$100,4,test,19,-3289.58,4596.21,-434.68
+nfl|top 15|secondary|live play|<$100,5,test,14,-1138.12,8081.56,-566.44
+nfl|top 15|secondary|live play|<$100,6,test,11,2509.43,4825.73,241.84
+nfl|top 15|secondary|live play|<$100,7,test,12,-693.97,2405.18,155.58
+nfl|top 15|secondary|live play|<$100,8,test,19,-1770.05,6903.0,719.85
+nfl|top 15|secondary|live play|<$100,9,test,24,-1020.43,1100.84,-2271.25
+nfl|top 15|secondary|live play|$100-500,1,selection,18,-2519.28,6766.33,-611.81
+nfl|top 15|secondary|live play|$100-500,2,selection,9,6385.84,15788.36,180.05
+nfl|top 15|secondary|live play|$100-500,3,selection,7,113.19,918.27,116.97
+nfl|top 15|secondary|live play|$100-500,4,test,12,-1773.44,2417.54,-837.95
+nfl|top 15|secondary|live play|$100-500,5,test,11,-12586.86,13287.89,-533.75
+nfl|top 15|secondary|live play|$100-500,6,test,9,4088.86,5655.07,394.2
+nfl|top 15|secondary|live play|$100-500,7,test,7,-1276.91,1604.74,-298.01
+nfl|top 15|secondary|live play|$100-500,8,test,4,-11.46,483.17,-31.13
+nfl|top 15|secondary|live play|$100-500,9,test,7,-2094.34,2094.34,-700.0
+nfl|top 15|secondary|live play|$500-1000,1,selection,5,28.92,915.23,88.05
+nfl|top 15|secondary|live play|$500-1000,2,selection,1,-74.35,74.35,-100.0
+nfl|top 15|secondary|live play|$500-1000,3,selection,1,48.73,220.52,22.1
+nfl|top 15|secondary|live play|$500-1000,4,test,7,-7663.75,7663.75,-700.0
+nfl|top 15|secondary|live play|$500-1000,5,test,3,-4789.94,4896.07,-59.78
+nfl|top 15|secondary|live play|$500-1000,6,test,3,207.84,424.89,160.92
+nfl|top 15|secondary|live play|$500-1000,7,test,3,-772.98,1065.15,-31.69
+nfl|top 15|secondary|live play|$500-1000,8,test,3,12.74,97.51,111.03
+nfl|top 15|secondary|live play|$500-1000,9,test,4,-1893.53,1989.33,-298.69
+nfl|top 15|secondary|live play|>=$1000,1,selection,2,28.71,207.48,-85.84
+nfl|top 15|secondary|live play|>=$1000,2,selection,2,43.9,99.83,165.79
+nfl|top 15|secondary|live play|>=$1000,3,selection,1,0.5,8.35,5.95
+nfl|top 15|secondary|live play|>=$1000,4,test,4,-1.97,36.88,-276.4
+nfl|top 15|secondary|live play|>=$1000,5,test,5,-4286.2,4392.34,-257.62
+nfl|top 15|secondary|live play|>=$1000,6,test,2,12.44,72.91,29.04
+nfl|top 15|secondary|live play|>=$1000,7,test,2,-507.4,509.05,-82.55
+nfl|top 15|secondary|live play|>=$1000,8,test,2,-2823.85,3390.61,-99.5
+nfl|top 15|secondary|live play|>=$1000,9,test,4,-1087.16,1087.16,-400.0
+nfl|rolling top 5|secondary|all idle|all,4,test,81,3655.18,19754.07,125.74
+nfl|rolling top 5|secondary|all idle|all,5,test,51,498.13,9657.6,-530.46
+nfl|rolling top 5|secondary|all idle|all,6,test,56,4300.52,6540.4,782.18
+nfl|rolling top 5|secondary|all idle|all,7,test,36,1208.18,8017.69,238.01
+nfl|rolling top 5|secondary|all idle|all,8,test,34,841.22,3018.12,459.0
+nfl|rolling top 5|secondary|all idle|all,9,test,30,-1746.85,2969.85,-1361.64
+nfl|rolling top 5|secondary|all idle|<$100,4,test,60,-1352.74,5352.53,-328.88
+nfl|rolling top 5|secondary|all idle|<$100,5,test,40,-69.79,6458.93,-667.34
+nfl|rolling top 5|secondary|all idle|<$100,6,test,42,490.37,4208.47,327.75
+nfl|rolling top 5|secondary|all idle|<$100,7,test,24,-308.27,2099.82,204.07
+nfl|rolling top 5|secondary|all idle|<$100,8,test,31,865.83,2986.86,465.55
+nfl|rolling top 5|secondary|all idle|<$100,9,test,20,-1103.42,1489.88,-1089.11
+nfl|rolling top 5|secondary|all idle|$100-500,4,test,19,4576.74,8786.69,439.83
+nfl|rolling top 5|secondary|all idle|$100-500,5,test,6,488.61,1101.05,166.44
+nfl|rolling top 5|secondary|all idle|$100-500,6,test,10,3674.81,1918.8,332.39
+nfl|rolling top 5|secondary|all idle|$100-500,7,test,8,-252.23,1918.42,-52.45
+nfl|rolling top 5|secondary|all idle|$100-500,8,test,2,2.11,4.54,93.45
+nfl|rolling top 5|secondary|all idle|$100-500,9,test,6,-58.54,727.4,-151.28
+nfl|rolling top 5|secondary|all idle|$500-1000,4,test,1,360.62,4599.76,7.84
+nfl|rolling top 5|secondary|all idle|$500-1000,5,test,2,21.43,164.55,63.2
+nfl|rolling top 5|secondary|all idle|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|rolling top 5|secondary|all idle|$500-1000,7,test,2,2417.41,2970.67,153.0
+nfl|rolling top 5|secondary|all idle|$500-1000,8,test,1,-26.71,26.71,-100.0
+nfl|rolling top 5|secondary|all idle|$500-1000,9,test,1,-110.52,110.52,-100.0
+nfl|rolling top 5|secondary|all idle|>=$1000,4,test,1,70.57,1015.1,6.95
+nfl|rolling top 5|secondary|all idle|>=$1000,5,test,3,57.88,1933.06,-92.75
+nfl|rolling top 5|secondary|all idle|>=$1000,6,test,3,6.99,166.09,70.09
+nfl|rolling top 5|secondary|all idle|>=$1000,7,test,2,-648.73,1028.78,-66.61
+nfl|rolling top 5|secondary|all idle|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|all idle|>=$1000,9,test,3,-474.37,642.06,-21.25
+nfl|rolling top 5|secondary|pregame|all,4,test,81,3655.18,19754.07,125.74
+nfl|rolling top 5|secondary|pregame|all,5,test,51,498.13,9657.6,-530.46
+nfl|rolling top 5|secondary|pregame|all,6,test,56,4300.52,6540.4,782.18
+nfl|rolling top 5|secondary|pregame|all,7,test,36,1208.18,8017.69,238.01
+nfl|rolling top 5|secondary|pregame|all,8,test,34,841.22,3018.12,459.0
+nfl|rolling top 5|secondary|pregame|all,9,test,29,-1745.28,2968.28,-1261.64
+nfl|rolling top 5|secondary|pregame|<$100,4,test,60,-1352.74,5352.53,-328.88
+nfl|rolling top 5|secondary|pregame|<$100,5,test,40,-69.79,6458.93,-667.34
+nfl|rolling top 5|secondary|pregame|<$100,6,test,42,490.37,4208.47,327.75
+nfl|rolling top 5|secondary|pregame|<$100,7,test,24,-308.27,2099.82,204.07
+nfl|rolling top 5|secondary|pregame|<$100,8,test,31,865.83,2986.86,465.55
+nfl|rolling top 5|secondary|pregame|<$100,9,test,20,-1103.42,1489.88,-1089.11
+nfl|rolling top 5|secondary|pregame|$100-500,4,test,19,4576.74,8786.69,439.83
+nfl|rolling top 5|secondary|pregame|$100-500,5,test,6,488.61,1101.05,166.44
+nfl|rolling top 5|secondary|pregame|$100-500,6,test,10,3674.81,1918.8,332.39
+nfl|rolling top 5|secondary|pregame|$100-500,7,test,8,-252.23,1918.42,-52.45
+nfl|rolling top 5|secondary|pregame|$100-500,8,test,2,2.11,4.54,93.45
+nfl|rolling top 5|secondary|pregame|$100-500,9,test,5,-56.97,725.82,-51.28
+nfl|rolling top 5|secondary|pregame|$500-1000,4,test,1,360.62,4599.76,7.84
+nfl|rolling top 5|secondary|pregame|$500-1000,5,test,2,21.43,164.55,63.2
+nfl|rolling top 5|secondary|pregame|$500-1000,6,test,1,128.35,247.05,51.95
+nfl|rolling top 5|secondary|pregame|$500-1000,7,test,2,2417.41,2970.67,153.0
+nfl|rolling top 5|secondary|pregame|$500-1000,8,test,1,-26.71,26.71,-100.0
+nfl|rolling top 5|secondary|pregame|$500-1000,9,test,1,-110.52,110.52,-100.0
+nfl|rolling top 5|secondary|pregame|>=$1000,4,test,1,70.57,1015.1,6.95
+nfl|rolling top 5|secondary|pregame|>=$1000,5,test,3,57.88,1933.06,-92.75
+nfl|rolling top 5|secondary|pregame|>=$1000,6,test,3,6.99,166.09,70.09
+nfl|rolling top 5|secondary|pregame|>=$1000,7,test,2,-648.73,1028.78,-66.61
+nfl|rolling top 5|secondary|pregame|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|pregame|>=$1000,9,test,3,-474.37,642.06,-21.25
+nfl|rolling top 5|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|all,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|all,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|all,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|all,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|all,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|<$100,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|halftime|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|all,9,test,1,-1.57,1.57,-100.0
+nfl|rolling top 5|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|<$100,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|<$100,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|<$100,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|<$100,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|<$100,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$100-500,9,test,1,-1.57,1.57,-100.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|any stoppage|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|all,4,test,3,-104.4,104.4,-300.0
+nfl|rolling top 5|secondary|live play|all,5,test,2,-4560.34,4581.97,-21.43
+nfl|rolling top 5|secondary|live play|all,6,test,1,2396.04,2238.47,107.04
+nfl|rolling top 5|secondary|live play|all,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|all,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|all,9,test,8,-1091.92,1091.92,-800.0
+nfl|rolling top 5|secondary|live play|<$100,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|<$100,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|<$100,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|<$100,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|<$100,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|<$100,9,test,5,-238.44,238.44,-500.0
+nfl|rolling top 5|secondary|live play|$100-500,4,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$100-500,5,test,1,-4569.86,4569.86,-100.0
+nfl|rolling top 5|secondary|live play|$100-500,6,test,1,2396.04,2238.47,107.04
+nfl|rolling top 5|secondary|live play|$100-500,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$100-500,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$100-500,9,test,2,-851.17,851.17,-200.0
+nfl|rolling top 5|secondary|live play|$500-1000,4,test,2,-102.61,102.61,-200.0
+nfl|rolling top 5|secondary|live play|$500-1000,5,test,1,9.52,12.11,78.57
+nfl|rolling top 5|secondary|live play|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|>=$1000,4,test,1,-1.79,1.79,-100.0
+nfl|rolling top 5|secondary|live play|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|rolling top 5|secondary|live play|>=$1000,9,test,1,-2.32,2.32,-100.0
+nfl|other makers|secondary|all idle|all,1,selection,347,-7766.83,121637.09,115.74
+nfl|other makers|secondary|all idle|all,2,selection,213,41937.78,266916.83,3518.98
+nfl|other makers|secondary|all idle|all,3,selection,191,20436.77,95795.17,1280.64
+nfl|other makers|secondary|all idle|all,4,test,137,-4794.93,41232.34,-238.99
+nfl|other makers|secondary|all idle|all,5,test,270,1755.76,64500.48,-1718.0
+nfl|other makers|secondary|all idle|all,6,test,287,32715.86,66460.8,7051.4
+nfl|other makers|secondary|all idle|all,7,test,254,10123.42,63432.55,1542.97
+nfl|other makers|secondary|all idle|all,8,test,314,-8214.62,367448.22,-10528.07
+nfl|other makers|secondary|all idle|all,9,test,403,-185869.22,255393.06,-25175.77
+nfl|other makers|secondary|all idle|<$100,1,selection,283,-13529.32,78165.98,-389.67
+nfl|other makers|secondary|all idle|<$100,2,selection,183,28770.23,90975.34,3296.77
+nfl|other makers|secondary|all idle|<$100,3,selection,165,20223.29,91947.43,1103.93
+nfl|other makers|secondary|all idle|<$100,4,test,107,-2697.6,26129.21,795.45
+nfl|other makers|secondary|all idle|<$100,5,test,250,1468.01,60414.82,-1403.78
+nfl|other makers|secondary|all idle|<$100,6,test,254,32233.3,57412.29,6589.3
+nfl|other makers|secondary|all idle|<$100,7,test,238,9936.56,60879.2,1668.52
+nfl|other makers|secondary|all idle|<$100,8,test,285,-17947.29,281721.57,-10259.23
+nfl|other makers|secondary|all idle|<$100,9,test,370,-179379.47,241677.2,-23622.4
+nfl|other makers|secondary|all idle|$100-500,1,selection,58,4180.87,36780.36,342.62
+nfl|other makers|secondary|all idle|$100-500,2,selection,28,13147.1,174699.3,218.44
+nfl|other makers|secondary|all idle|$100-500,3,selection,23,122.3,3683.58,69.4
+nfl|other makers|secondary|all idle|$100-500,4,test,30,-2097.33,15103.14,-1034.44
+nfl|other makers|secondary|all idle|$100-500,5,test,20,287.75,4085.66,-314.23
+nfl|other makers|secondary|all idle|$100-500,6,test,27,860.13,7723.66,262.5
+nfl|other makers|secondary|all idle|$100-500,7,test,12,253.58,2241.13,-40.15
+nfl|other makers|secondary|all idle|$100-500,8,test,20,-279.08,5031.7,-334.91
+nfl|other makers|secondary|all idle|$100-500,9,test,29,-7165.08,11827.72,-1673.78
+nfl|other makers|secondary|all idle|$500-1000,1,selection,6,1581.63,6690.74,162.79
+nfl|other makers|secondary|all idle|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|$500-1000,3,selection,3,91.17,164.16,107.3
+nfl|other makers|secondary|all idle|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|$500-1000,6,test,6,-377.58,1324.85,199.6
+nfl|other makers|secondary|all idle|$500-1000,7,test,2,10.24,222.23,7.52
+nfl|other makers|secondary|all idle|$500-1000,8,test,7,4724.5,18574.47,49.04
+nfl|other makers|secondary|all idle|$500-1000,9,test,4,675.34,1888.14,120.4
+nfl|other makers|secondary|all idle|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|>=$1000,2,selection,2,20.45,1242.18,3.76
+nfl|other makers|secondary|all idle|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|all idle|>=$1000,7,test,2,-76.97,89.99,-92.92
+nfl|other makers|secondary|all idle|>=$1000,8,test,2,5287.26,62120.48,17.03
+nfl|other makers|secondary|all idle|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|all,1,selection,347,-7766.83,121637.09,115.74
+nfl|other makers|secondary|pregame|all,2,selection,198,42245.42,266013.53,4196.14
+nfl|other makers|secondary|pregame|all,3,selection,191,20436.77,95795.17,1280.64
+nfl|other makers|secondary|pregame|all,4,test,137,-4794.93,41232.34,-238.99
+nfl|other makers|secondary|pregame|all,5,test,269,1752.58,64132.09,-1718.87
+nfl|other makers|secondary|pregame|all,6,test,287,32715.86,66460.8,7051.4
+nfl|other makers|secondary|pregame|all,7,test,254,10123.42,63432.55,1542.97
+nfl|other makers|secondary|pregame|all,8,test,314,-8214.62,367448.22,-10528.07
+nfl|other makers|secondary|pregame|all,9,test,397,-185422.93,254757.72,-24690.14
+nfl|other makers|secondary|pregame|<$100,1,selection,283,-13529.32,78165.98,-389.67
+nfl|other makers|secondary|pregame|<$100,2,selection,170,28973.16,90364.91,3876.88
+nfl|other makers|secondary|pregame|<$100,3,selection,165,20223.29,91947.43,1103.93
+nfl|other makers|secondary|pregame|<$100,4,test,107,-2697.6,26129.21,795.45
+nfl|other makers|secondary|pregame|<$100,5,test,250,1468.01,60414.82,-1403.78
+nfl|other makers|secondary|pregame|<$100,6,test,254,32233.3,57412.29,6589.3
+nfl|other makers|secondary|pregame|<$100,7,test,238,9936.56,60879.2,1668.52
+nfl|other makers|secondary|pregame|<$100,8,test,285,-17947.29,281721.57,-10259.23
+nfl|other makers|secondary|pregame|<$100,9,test,364,-178933.19,241041.85,-23136.76
+nfl|other makers|secondary|pregame|$100-500,1,selection,58,4180.87,36780.36,342.62
+nfl|other makers|secondary|pregame|$100-500,2,selection,26,13251.81,174406.43,315.5
+nfl|other makers|secondary|pregame|$100-500,3,selection,23,122.3,3683.58,69.4
+nfl|other makers|secondary|pregame|$100-500,4,test,30,-2097.33,15103.14,-1034.44
+nfl|other makers|secondary|pregame|$100-500,5,test,19,284.56,3717.27,-315.09
+nfl|other makers|secondary|pregame|$100-500,6,test,27,860.13,7723.66,262.5
+nfl|other makers|secondary|pregame|$100-500,7,test,12,253.58,2241.13,-40.15
+nfl|other makers|secondary|pregame|$100-500,8,test,20,-279.08,5031.7,-334.91
+nfl|other makers|secondary|pregame|$100-500,9,test,29,-7165.08,11827.72,-1673.78
+nfl|other makers|secondary|pregame|$500-1000,1,selection,6,1581.63,6690.74,162.79
+nfl|other makers|secondary|pregame|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|$500-1000,3,selection,3,91.17,164.16,107.3
+nfl|other makers|secondary|pregame|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|$500-1000,6,test,6,-377.58,1324.85,199.6
+nfl|other makers|secondary|pregame|$500-1000,7,test,2,10.24,222.23,7.52
+nfl|other makers|secondary|pregame|$500-1000,8,test,7,4724.5,18574.47,49.04
+nfl|other makers|secondary|pregame|$500-1000,9,test,4,675.34,1888.14,120.4
+nfl|other makers|secondary|pregame|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|>=$1000,2,selection,2,20.45,1242.18,3.76
+nfl|other makers|secondary|pregame|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|pregame|>=$1000,7,test,2,-76.97,89.99,-92.92
+nfl|other makers|secondary|pregame|>=$1000,8,test,2,5287.26,62120.48,17.03
+nfl|other makers|secondary|pregame|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,5,test,1,3.18,368.39,0.86
+nfl|other makers|secondary|halftime|all,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|all,9,test,2,23.73,165.33,-85.64
+nfl|other makers|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|<$100,9,test,2,23.73,165.33,-85.64
+nfl|other makers|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,5,test,1,3.18,368.39,0.86
+nfl|other makers|secondary|halftime|$100-500,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$100-500,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|halftime|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,2,selection,15,-307.64,903.3,-677.17
+nfl|other makers|secondary|quarter breaks|all,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|all,9,test,3,-468.45,468.45,-300.0
+nfl|other makers|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,2,selection,13,-202.94,610.43,-580.11
+nfl|other makers|secondary|quarter breaks|<$100,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|<$100,9,test,3,-468.45,468.45,-300.0
+nfl|other makers|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,2,selection,2,-104.71,292.87,-97.05
+nfl|other makers|secondary|quarter breaks|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$100-500,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|quarter breaks|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|all,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|<$100,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|two-minute warnings|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,2,selection,15,-307.64,903.3,-677.17
+nfl|other makers|secondary|any stoppage|all,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,5,test,1,3.18,368.39,0.86
+nfl|other makers|secondary|any stoppage|all,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|all,9,test,6,-446.29,635.35,-485.64
+nfl|other makers|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,2,selection,13,-202.94,610.43,-580.11
+nfl|other makers|secondary|any stoppage|<$100,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|<$100,9,test,6,-446.29,635.35,-485.64
+nfl|other makers|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,2,selection,2,-104.71,292.87,-97.05
+nfl|other makers|secondary|any stoppage|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,5,test,1,3.18,368.39,0.86
+nfl|other makers|secondary|any stoppage|$100-500,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$100-500,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|any stoppage|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|all,1,selection,44,1941.56,12230.02,1605.29
+nfl|other makers|secondary|live play|all,2,selection,38,5112.97,6886.89,-542.91
+nfl|other makers|secondary|live play|all,3,selection,19,224.49,2450.98,-173.34
+nfl|other makers|secondary|live play|all,4,test,35,-3729.2,4316.74,-2435.03
+nfl|other makers|secondary|live play|all,5,test,79,-30991.35,43746.07,-2424.67
+nfl|other makers|secondary|live play|all,6,test,109,2720.22,57967.99,3947.43
+nfl|other makers|secondary|live play|all,7,test,72,-7801.53,16329.7,-2399.36
+nfl|other makers|secondary|live play|all,8,test,76,-1424.16,38579.83,834.04
+nfl|other makers|secondary|live play|all,9,test,190,-64145.12,65606.44,-15658.19
+nfl|other makers|secondary|live play|<$100,1,selection,36,975.19,9560.07,1592.75
+nfl|other makers|secondary|live play|<$100,2,selection,31,5414.14,5411.64,-253.18
+nfl|other makers|secondary|live play|<$100,3,selection,18,127.35,2062.43,-198.34
+nfl|other makers|secondary|live play|<$100,4,test,24,-2899.55,3167.57,-1707.39
+nfl|other makers|secondary|live play|<$100,5,test,63,-21753.89,27661.29,-1908.23
+nfl|other makers|secondary|live play|<$100,6,test,92,16652.54,35038.9,3524.73
+nfl|other makers|secondary|live play|<$100,7,test,69,-7763.36,15257.55,-2311.9
+nfl|other makers|secondary|live play|<$100,8,test,61,-1618.91,37818.45,1074.42
+nfl|other makers|secondary|live play|<$100,9,test,162,-60913.83,61998.98,-13426.36
+nfl|other makers|secondary|live play|$100-500,1,selection,5,621.3,1237.46,176.12
+nfl|other makers|secondary|live play|$100-500,2,selection,7,-301.17,1475.25,-289.73
+nfl|other makers|secondary|live play|$100-500,3,selection,1,97.14,388.55,25.0
+nfl|other makers|secondary|live play|$100-500,4,test,8,-276.51,596.02,-427.64
+nfl|other makers|secondary|live play|$100-500,5,test,11,-2791.97,9504.57,-179.72
+nfl|other makers|secondary|live play|$100-500,6,test,13,-11194.6,14750.01,242.97
+nfl|other makers|secondary|live play|$100-500,7,test,3,-38.17,1072.14,-87.46
+nfl|other makers|secondary|live play|$100-500,8,test,13,149.35,677.31,-348.39
+nfl|other makers|secondary|live play|$100-500,9,test,18,-2287.24,2557.38,-1450.26
+nfl|other makers|secondary|live play|$500-1000,1,selection,2,345.78,1431.79,-63.58
+nfl|other makers|secondary|live play|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|$500-1000,4,test,2,-461.86,461.86,-200.0
+nfl|other makers|secondary|live play|$500-1000,5,test,5,-6445.5,6580.21,-336.72
+nfl|other makers|secondary|live play|$500-1000,6,test,1,-5250.86,5250.86,-100.0
+nfl|other makers|secondary|live play|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|$500-1000,8,test,1,22.42,42.32,52.98
+nfl|other makers|secondary|live play|$500-1000,9,test,7,-941.23,1047.27,-481.57
+nfl|other makers|secondary|live play|>=$1000,1,selection,1,-0.7,0.7,-100.0
+nfl|other makers|secondary|live play|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|>=$1000,4,test,1,-91.29,91.29,-100.0
+nfl|other makers|secondary|live play|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|>=$1000,6,test,3,2513.13,2928.22,279.73
+nfl|other makers|secondary|live play|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|other makers|secondary|live play|>=$1000,8,test,1,22.98,41.76,55.04
+nfl|other makers|secondary|live play|>=$1000,9,test,3,-2.82,2.82,-300.0
+nfl|every maker|secondary|all idle|all,1,selection,546,600.64,200526.83,1569.57
+nfl|every maker|secondary|all idle|all,2,selection,415,88708.35,479475.75,9480.14
+nfl|every maker|secondary|all idle|all,3,selection,597,88621.11,221889.59,3568.62
+nfl|every maker|secondary|all idle|all,4,test,300,33289.49,113557.72,2003.0
+nfl|every maker|secondary|all idle|all,5,test,441,125.3,113697.17,-3349.61
+nfl|every maker|secondary|all idle|all,6,test,379,39572.38,80896.86,8743.56
+nfl|every maker|secondary|all idle|all,7,test,355,12401.67,90719.8,1964.7
+nfl|every maker|secondary|all idle|all,8,test,375,-5874.83,421438.2,-9941.43
+nfl|every maker|secondary|all idle|all,9,test,484,-202511.0,279310.16,-29178.38
+nfl|every maker|secondary|all idle|<$100,1,selection,423,-14243.32,108561.27,48.68
+nfl|every maker|secondary|all idle|<$100,2,selection,328,38984.22,119328.9,7302.79
+nfl|every maker|secondary|all idle|<$100,3,selection,458,43871.72,151352.65,1577.51
+nfl|every maker|secondary|all idle|<$100,4,test,226,27526.44,71332.88,2494.32
+nfl|every maker|secondary|all idle|<$100,5,test,359,-2622.7,77724.65,-2799.23
+nfl|every maker|secondary|all idle|<$100,6,test,322,33329.4,64942.22,7366.07
+nfl|every maker|secondary|all idle|<$100,7,test,301,10046.46,68806.54,2009.77
+nfl|every maker|secondary|all idle|<$100,8,test,330,-18330.53,293857.92,-9878.84
+nfl|every maker|secondary|all idle|<$100,9,test,430,-193891.06,259101.2,-26989.92
+nfl|every maker|secondary|all idle|$100-500,1,selection,102,12005.7,70972.77,962.13
+nfl|every maker|secondary|all idle|$100-500,2,selection,73,39852.83,209130.92,1945.38
+nfl|every maker|secondary|all idle|$100-500,3,selection,111,39190.72,57689.09,914.7
+nfl|every maker|secondary|all idle|$100-500,4,test,69,4002.17,29935.03,-565.06
+nfl|every maker|secondary|all idle|$100-500,5,test,64,2234.03,19442.26,-531.72
+nfl|every maker|secondary|all idle|$100-500,6,test,46,6020.08,13389.75,999.6
+nfl|every maker|secondary|all idle|$100-500,7,test,37,351.59,10301.81,-22.12
+nfl|every maker|secondary|all idle|$100-500,8,test,30,-1280.6,11974.83,-224.07
+nfl|every maker|secondary|all idle|$100-500,9,test,41,-8779.77,16177.53,-2108.08
+nfl|every maker|secondary|all idle|$500-1000,1,selection,13,2846.43,10731.29,362.25
+nfl|every maker|secondary|all idle|$500-1000,2,selection,6,2034.39,2971.2,201.06
+nfl|every maker|secondary|all idle|$500-1000,3,selection,21,4985.05,9294.28,779.9
+nfl|every maker|secondary|all idle|$500-1000,4,test,2,1327.63,6618.26,55.75
+nfl|every maker|secondary|all idle|$500-1000,5,test,12,-523.24,4716.26,-52.0
+nfl|every maker|secondary|all idle|$500-1000,6,test,7,-249.23,1571.9,251.55
+nfl|every maker|secondary|all idle|$500-1000,7,test,9,2483.21,4986.51,175.37
+nfl|every maker|secondary|all idle|$500-1000,8,test,10,4784.04,19887.64,-36.96
+nfl|every maker|secondary|all idle|$500-1000,9,test,6,564.83,1998.8,27.2
+nfl|every maker|secondary|all idle|>=$1000,1,selection,8,-8.17,10261.5,196.51
+nfl|every maker|secondary|all idle|>=$1000,2,selection,8,7836.9,148044.73,30.91
+nfl|every maker|secondary|all idle|>=$1000,3,selection,7,573.63,3553.57,296.52
+nfl|every maker|secondary|all idle|>=$1000,4,test,3,433.25,5671.55,18.0
+nfl|every maker|secondary|all idle|>=$1000,5,test,6,1037.21,11814.0,33.33
+nfl|every maker|secondary|all idle|>=$1000,6,test,4,472.12,992.99,126.34
+nfl|every maker|secondary|all idle|>=$1000,7,test,8,-479.59,6624.96,-198.32
+nfl|every maker|secondary|all idle|>=$1000,8,test,5,8952.25,95717.81,198.44
+nfl|every maker|secondary|all idle|>=$1000,9,test,7,-405.0,2032.62,-107.59
+nfl|every maker|secondary|pregame|all,1,selection,546,600.64,200526.83,1569.57
+nfl|every maker|secondary|pregame|all,2,selection,400,89016.0,478572.45,10157.31
+nfl|every maker|secondary|pregame|all,3,selection,597,88621.11,221889.59,3568.62
+nfl|every maker|secondary|pregame|all,4,test,299,33290.58,113556.63,2103.0
+nfl|every maker|secondary|pregame|all,5,test,440,122.12,113328.79,-3350.48
+nfl|every maker|secondary|pregame|all,6,test,379,39572.38,80896.86,8743.56
+nfl|every maker|secondary|pregame|all,7,test,355,12401.67,90719.8,1964.7
+nfl|every maker|secondary|pregame|all,8,test,375,-5874.83,421438.2,-9941.43
+nfl|every maker|secondary|pregame|all,9,test,477,-202063.14,278673.23,-28592.74
+nfl|every maker|secondary|pregame|<$100,1,selection,423,-14243.32,108561.27,48.68
+nfl|every maker|secondary|pregame|<$100,2,selection,315,39187.16,118718.47,7882.9
+nfl|every maker|secondary|pregame|<$100,3,selection,458,43871.72,151352.65,1577.51
+nfl|every maker|secondary|pregame|<$100,4,test,226,27526.44,71332.88,2494.32
+nfl|every maker|secondary|pregame|<$100,5,test,359,-2622.7,77724.65,-2799.23
+nfl|every maker|secondary|pregame|<$100,6,test,322,33329.4,64942.22,7366.07
+nfl|every maker|secondary|pregame|<$100,7,test,301,10046.46,68806.54,2009.77
+nfl|every maker|secondary|pregame|<$100,8,test,330,-18330.53,293857.92,-9878.84
+nfl|every maker|secondary|pregame|<$100,9,test,424,-193444.77,258465.85,-26504.28
+nfl|every maker|secondary|pregame|$100-500,1,selection,102,12005.7,70972.77,962.13
+nfl|every maker|secondary|pregame|$100-500,2,selection,71,39957.54,208838.05,2042.43
+nfl|every maker|secondary|pregame|$100-500,3,selection,111,39190.72,57689.09,914.7
+nfl|every maker|secondary|pregame|$100-500,4,test,68,4003.26,29933.93,-465.06
+nfl|every maker|secondary|pregame|$100-500,5,test,63,2230.85,19073.88,-532.58
+nfl|every maker|secondary|pregame|$100-500,6,test,46,6020.08,13389.75,999.6
+nfl|every maker|secondary|pregame|$100-500,7,test,37,351.59,10301.81,-22.12
+nfl|every maker|secondary|pregame|$100-500,8,test,30,-1280.6,11974.83,-224.07
+nfl|every maker|secondary|pregame|$100-500,9,test,40,-8778.2,16175.96,-2008.08
+nfl|every maker|secondary|pregame|$500-1000,1,selection,13,2846.43,10731.29,362.25
+nfl|every maker|secondary|pregame|$500-1000,2,selection,6,2034.39,2971.2,201.06
+nfl|every maker|secondary|pregame|$500-1000,3,selection,21,4985.05,9294.28,779.9
+nfl|every maker|secondary|pregame|$500-1000,4,test,2,1327.63,6618.26,55.75
+nfl|every maker|secondary|pregame|$500-1000,5,test,12,-523.24,4716.26,-52.0
+nfl|every maker|secondary|pregame|$500-1000,6,test,7,-249.23,1571.9,251.55
+nfl|every maker|secondary|pregame|$500-1000,7,test,9,2483.21,4986.51,175.37
+nfl|every maker|secondary|pregame|$500-1000,8,test,10,4784.04,19887.64,-36.96
+nfl|every maker|secondary|pregame|$500-1000,9,test,6,564.83,1998.8,27.2
+nfl|every maker|secondary|pregame|>=$1000,1,selection,8,-8.17,10261.5,196.51
+nfl|every maker|secondary|pregame|>=$1000,2,selection,8,7836.9,148044.73,30.91
+nfl|every maker|secondary|pregame|>=$1000,3,selection,7,573.63,3553.57,296.52
+nfl|every maker|secondary|pregame|>=$1000,4,test,3,433.25,5671.55,18.0
+nfl|every maker|secondary|pregame|>=$1000,5,test,6,1037.21,11814.0,33.33
+nfl|every maker|secondary|pregame|>=$1000,6,test,4,472.12,992.99,126.34
+nfl|every maker|secondary|pregame|>=$1000,7,test,8,-479.59,6624.96,-198.32
+nfl|every maker|secondary|pregame|>=$1000,8,test,5,8952.25,95717.81,198.44
+nfl|every maker|secondary|pregame|>=$1000,9,test,7,-405.0,2032.62,-107.59
+nfl|every maker|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,4,test,1,-1.1,1.1,-100.0
+nfl|every maker|secondary|halftime|all,5,test,1,3.18,368.39,0.86
+nfl|every maker|secondary|halftime|all,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|all,9,test,2,23.73,165.33,-85.64
+nfl|every maker|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|<$100,9,test,2,23.73,165.33,-85.64
+nfl|every maker|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,4,test,1,-1.1,1.1,-100.0
+nfl|every maker|secondary|halftime|$100-500,5,test,1,3.18,368.39,0.86
+nfl|every maker|secondary|halftime|$100-500,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$100-500,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|halftime|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,2,selection,15,-307.64,903.3,-677.17
+nfl|every maker|secondary|quarter breaks|all,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|all,9,test,3,-468.45,468.45,-300.0
+nfl|every maker|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,2,selection,13,-202.94,610.43,-580.11
+nfl|every maker|secondary|quarter breaks|<$100,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|<$100,9,test,3,-468.45,468.45,-300.0
+nfl|every maker|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,2,selection,2,-104.71,292.87,-97.05
+nfl|every maker|secondary|quarter breaks|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$100-500,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|quarter breaks|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|all,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|<$100,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|two-minute warnings|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,2,selection,15,-307.64,903.3,-677.17
+nfl|every maker|secondary|any stoppage|all,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,4,test,1,-1.1,1.1,-100.0
+nfl|every maker|secondary|any stoppage|all,5,test,1,3.18,368.39,0.86
+nfl|every maker|secondary|any stoppage|all,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|all,9,test,7,-447.86,636.92,-585.64
+nfl|every maker|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,2,selection,13,-202.94,610.43,-580.11
+nfl|every maker|secondary|any stoppage|<$100,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|<$100,9,test,6,-446.29,635.35,-485.64
+nfl|every maker|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$100-500,2,selection,2,-104.71,292.87,-97.05
+nfl|every maker|secondary|any stoppage|$100-500,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$100-500,4,test,1,-1.1,1.1,-100.0
+nfl|every maker|secondary|any stoppage|$100-500,5,test,1,3.18,368.39,0.86
+nfl|every maker|secondary|any stoppage|$100-500,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$100-500,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$100-500,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$100-500,9,test,1,-1.57,1.57,-100.0
+nfl|every maker|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|$500-1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,1,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,2,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,3,selection,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,4,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,5,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,6,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,7,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,8,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|any stoppage|>=$1000,9,test,0,0.0,0.0,0.0
+nfl|every maker|secondary|live play|all,1,selection,88,-599.66,22194.84,899.87
+nfl|every maker|secondary|live play|all,2,selection,69,8506.93,34934.19,14.81
+nfl|every maker|secondary|live play|all,3,selection,49,1257.85,5941.57,-198.11
+nfl|every maker|secondary|live play|all,4,test,77,-16457.94,19031.11,-4684.05
+nfl|every maker|secondary|live play|all,5,test,112,-53792.48,74403.93,-3842.25
+nfl|every maker|secondary|live play|all,6,test,134,9538.79,68946.59,4773.43
+nfl|every maker|secondary|live play|all,7,test,96,-11052.78,21913.81,-2656.03
+nfl|every maker|secondary|live play|all,8,test,104,-6016.78,49454.13,1534.28
+nfl|every maker|secondary|live play|all,9,test,229,-70240.58,71878.12,-19328.13
+nfl|every maker|secondary|live play|<$100,1,selection,55,895.62,11635.84,1496.94
+nfl|every maker|secondary|live play|<$100,2,selection,50,2452.71,17496.41,58.69
+nfl|every maker|secondary|live play|<$100,3,selection,39,998.29,4405.87,-368.12
+nfl|every maker|secondary|live play|<$100,4,test,43,-6189.13,7763.78,-2142.07
+nfl|every maker|secondary|live play|<$100,5,test,77,-22892.0,35742.85,-2474.66
+nfl|every maker|secondary|live play|<$100,6,test,103,19161.97,39864.63,3766.56
+nfl|every maker|secondary|live play|<$100,7,test,81,-8457.33,17662.74,-2156.32
+nfl|every maker|secondary|live play|<$100,8,test,80,-3388.96,44721.45,1794.27
+nfl|every maker|secondary|live play|<$100,9,test,186,-61934.26,63099.81,-15697.62
+nfl|every maker|secondary|live play|$100-500,1,selection,23,-1897.99,8003.78,-435.69
+nfl|every maker|secondary|live play|$100-500,2,selection,16,6084.67,17263.6,-109.67
+nfl|every maker|secondary|live play|$100-500,3,selection,8,210.33,1306.82,141.97
+nfl|every maker|secondary|live play|$100-500,4,test,20,-2049.94,3013.56,-1265.58
+nfl|every maker|secondary|live play|$100-500,5,test,22,-15378.83,22792.46,-713.46
+nfl|every maker|secondary|live play|$100-500,6,test,22,-7105.74,20405.08,637.17
+nfl|every maker|secondary|live play|$100-500,7,test,10,-1315.08,2676.88,-385.47
+nfl|every maker|secondary|live play|$100-500,8,test,17,137.89,1160.48,-379.53
+nfl|every maker|secondary|live play|$100-500,9,test,25,-4381.58,4651.73,-2150.26
+nfl|every maker|secondary|live play|$500-1000,1,selection,7,374.7,2347.02,24.47
+nfl|every maker|secondary|live play|$500-1000,2,selection,1,-74.35,74.35,-100.0
+nfl|every maker|secondary|live play|$500-1000,3,selection,1,48.73,220.52,22.1
+nfl|every maker|secondary|live play|$500-1000,4,test,9,-8125.6,8125.6,-900.0
+nfl|every maker|secondary|live play|$500-1000,5,test,8,-11235.44,11476.29,-396.5
+nfl|every maker|secondary|live play|$500-1000,6,test,4,-5043.02,5675.75,60.92
+nfl|every maker|secondary|live play|$500-1000,7,test,3,-772.98,1065.15,-31.69
+nfl|every maker|secondary|live play|$500-1000,8,test,4,35.15,139.83,164.01
+nfl|every maker|secondary|live play|$500-1000,9,test,11,-2834.76,3036.6,-780.26
+nfl|every maker|secondary|live play|>=$1000,1,selection,3,28.01,208.19,-185.84
+nfl|every maker|secondary|live play|>=$1000,2,selection,2,43.9,99.83,165.79
+nfl|every maker|secondary|live play|>=$1000,3,selection,1,0.5,8.35,5.95
+nfl|every maker|secondary|live play|>=$1000,4,test,5,-93.26,128.17,-376.4
+nfl|every maker|secondary|live play|>=$1000,5,test,5,-4286.2,4392.34,-257.62
+nfl|every maker|secondary|live play|>=$1000,6,test,5,2525.57,3001.14,308.77
+nfl|every maker|secondary|live play|>=$1000,7,test,2,-507.4,509.05,-82.55
+nfl|every maker|secondary|live play|>=$1000,8,test,3,-2800.87,3432.36,-44.46
+nfl|every maker|secondary|live play|>=$1000,9,test,7,-1089.98,1089.98,-700.0
+nba|top 2|secondary|all idle|all,1,selection,22,1542.87,8897.19,380.31
+nba|top 2|secondary|all idle|all,2,selection,71,5278.8,35187.83,1075.45
+nba|top 2|secondary|all idle|all,3,test,69,13968.32,55078.7,-954.6
+nba|top 2|secondary|all idle|all,4,test,41,1615.59,7182.7,142.38
+nba|top 2|secondary|all idle|<$100,1,selection,7,448.71,2027.6,159.55
+nba|top 2|secondary|all idle|<$100,2,selection,44,1417.42,7827.17,868.32
+nba|top 2|secondary|all idle|<$100,3,test,42,-372.87,2489.99,-822.33
+nba|top 2|secondary|all idle|<$100,4,test,28,-262.31,1593.83,-160.01
+nba|top 2|secondary|all idle|$100-500,1,selection,12,1189.51,6113.23,250.53
+nba|top 2|secondary|all idle|$100-500,2,selection,17,-5255.34,10034.7,-52.99
+nba|top 2|secondary|all idle|$100-500,3,test,19,3205.91,17648.58,4.16
+nba|top 2|secondary|all idle|$100-500,4,test,8,750.54,3736.66,22.84
+nba|top 2|secondary|all idle|$500-1000,1,selection,3,-95.35,756.36,-29.77
+nba|top 2|secondary|all idle|$500-1000,2,selection,3,871.91,2108.76,-8.83
+nba|top 2|secondary|all idle|$500-1000,3,test,3,-13.09,20.29,-154.27
+nba|top 2|secondary|all idle|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 2|secondary|all idle|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|all idle|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 2|secondary|all idle|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 2|secondary|all idle|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 2|secondary|pregame|all,1,selection,22,1542.87,8897.19,380.31
+nba|top 2|secondary|pregame|all,2,selection,71,5278.8,35187.83,1075.45
+nba|top 2|secondary|pregame|all,3,test,68,14074.84,54972.17,-854.6
+nba|top 2|secondary|pregame|all,4,test,41,1615.59,7182.7,142.38
+nba|top 2|secondary|pregame|<$100,1,selection,7,448.71,2027.6,159.55
+nba|top 2|secondary|pregame|<$100,2,selection,44,1417.42,7827.17,868.32
+nba|top 2|secondary|pregame|<$100,3,test,41,-266.34,2383.46,-722.33
+nba|top 2|secondary|pregame|<$100,4,test,28,-262.31,1593.83,-160.01
+nba|top 2|secondary|pregame|$100-500,1,selection,12,1189.51,6113.23,250.53
+nba|top 2|secondary|pregame|$100-500,2,selection,17,-5255.34,10034.7,-52.99
+nba|top 2|secondary|pregame|$100-500,3,test,19,3205.91,17648.58,4.16
+nba|top 2|secondary|pregame|$100-500,4,test,8,750.54,3736.66,22.84
+nba|top 2|secondary|pregame|$500-1000,1,selection,3,-95.35,756.36,-29.77
+nba|top 2|secondary|pregame|$500-1000,2,selection,3,871.91,2108.76,-8.83
+nba|top 2|secondary|pregame|$500-1000,3,test,3,-13.09,20.29,-154.27
+nba|top 2|secondary|pregame|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 2|secondary|pregame|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|pregame|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 2|secondary|pregame|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 2|secondary|pregame|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 2|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|all,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|<$100,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|all,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|all,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|<$100,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|all,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|all,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|all,3,test,1,-106.53,106.53,-100.0
+nba|top 2|secondary|timeouts|all,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|<$100,3,test,1,-106.53,106.53,-100.0
+nba|top 2|secondary|timeouts|<$100,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|all,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|all,3,test,1,-106.53,106.53,-100.0
+nba|top 2|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|<$100,3,test,1,-106.53,106.53,-100.0
+nba|top 2|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 2|secondary|live play|all,1,selection,20,679.06,12839.79,69.69
+nba|top 2|secondary|live play|all,2,selection,24,-825.95,1701.85,-241.58
+nba|top 2|secondary|live play|all,3,test,28,178.01,7441.89,-614.99
+nba|top 2|secondary|live play|all,4,test,16,-3907.33,4177.78,-713.57
+nba|top 2|secondary|live play|<$100,1,selection,16,347.36,2110.42,50.64
+nba|top 2|secondary|live play|<$100,2,selection,23,-816.49,1692.39,-141.58
+nba|top 2|secondary|live play|<$100,3,test,24,69.98,5642.34,-534.41
+nba|top 2|secondary|live play|<$100,4,test,15,-3907.51,4167.1,-715.18
+nba|top 2|secondary|live play|$100-500,1,selection,4,331.71,10729.37,19.06
+nba|top 2|secondary|live play|$100-500,2,selection,1,-9.46,9.46,-100.0
+nba|top 2|secondary|live play|$100-500,3,test,4,108.03,1799.55,-80.58
+nba|top 2|secondary|live play|$100-500,4,test,1,0.17,10.68,1.61
+nba|top 2|secondary|live play|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|live play|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|top 2|secondary|live play|$500-1000,3,test,0,0.0,0.0,0.0
+nba|top 2|secondary|live play|$500-1000,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|all idle|all,1,selection,83,5680.27,29798.57,1563.48
+nba|top 5|secondary|all idle|all,2,selection,116,2160.4,63657.23,1288.75
+nba|top 5|secondary|all idle|all,3,test,77,17239.62,74142.38,-1010.39
+nba|top 5|secondary|all idle|all,4,test,46,753.89,8399.31,67.64
+nba|top 5|secondary|all idle|<$100,1,selection,30,1550.95,5259.73,873.86
+nba|top 5|secondary|all idle|<$100,2,selection,60,2114.84,10383.44,1181.35
+nba|top 5|secondary|all idle|<$100,3,test,45,-1386.0,3507.14,-1002.28
+nba|top 5|secondary|all idle|<$100,4,test,33,-1124.01,2810.43,-234.76
+nba|top 5|secondary|all idle|$100-500,1,selection,42,3526.76,18630.91,621.87
+nba|top 5|secondary|all idle|$100-500,2,selection,39,-6162.31,16865.32,-56.06
+nba|top 5|secondary|all idle|$100-500,3,test,21,3325.4,18301.14,37.55
+nba|top 5|secondary|all idle|$100-500,4,test,8,750.54,3736.66,22.84
+nba|top 5|secondary|all idle|$500-1000,1,selection,11,602.56,5907.93,67.75
+nba|top 5|secondary|all idle|$500-1000,2,selection,10,-2036.95,21191.27,-105.48
+nba|top 5|secondary|all idle|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|top 5|secondary|all idle|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 5|secondary|all idle|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|all idle|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 5|secondary|all idle|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 5|secondary|all idle|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 5|secondary|pregame|all,1,selection,83,5680.27,29798.57,1563.48
+nba|top 5|secondary|pregame|all,2,selection,116,2160.4,63657.23,1288.75
+nba|top 5|secondary|pregame|all,3,test,76,17346.15,74035.85,-910.39
+nba|top 5|secondary|pregame|all,4,test,46,753.89,8399.31,67.64
+nba|top 5|secondary|pregame|<$100,1,selection,30,1550.95,5259.73,873.86
+nba|top 5|secondary|pregame|<$100,2,selection,60,2114.84,10383.44,1181.35
+nba|top 5|secondary|pregame|<$100,3,test,44,-1279.48,3400.61,-902.28
+nba|top 5|secondary|pregame|<$100,4,test,33,-1124.01,2810.43,-234.76
+nba|top 5|secondary|pregame|$100-500,1,selection,42,3526.76,18630.91,621.87
+nba|top 5|secondary|pregame|$100-500,2,selection,39,-6162.31,16865.32,-56.06
+nba|top 5|secondary|pregame|$100-500,3,test,21,3325.4,18301.14,37.55
+nba|top 5|secondary|pregame|$100-500,4,test,8,750.54,3736.66,22.84
+nba|top 5|secondary|pregame|$500-1000,1,selection,11,602.56,5907.93,67.75
+nba|top 5|secondary|pregame|$500-1000,2,selection,10,-2036.95,21191.27,-105.48
+nba|top 5|secondary|pregame|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|top 5|secondary|pregame|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 5|secondary|pregame|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|pregame|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 5|secondary|pregame|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 5|secondary|pregame|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 5|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|all,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|<$100,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|all,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|all,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|<$100,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|all,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|all,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|all,3,test,1,-106.53,106.53,-100.0
+nba|top 5|secondary|timeouts|all,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|<$100,3,test,1,-106.53,106.53,-100.0
+nba|top 5|secondary|timeouts|<$100,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|all,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|all,3,test,1,-106.53,106.53,-100.0
+nba|top 5|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|<$100,3,test,1,-106.53,106.53,-100.0
+nba|top 5|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 5|secondary|live play|all,1,selection,20,679.06,12839.79,69.69
+nba|top 5|secondary|live play|all,2,selection,24,-825.95,1701.85,-241.58
+nba|top 5|secondary|live play|all,3,test,28,178.01,7441.89,-614.99
+nba|top 5|secondary|live play|all,4,test,16,-3907.33,4177.78,-713.57
+nba|top 5|secondary|live play|<$100,1,selection,16,347.36,2110.42,50.64
+nba|top 5|secondary|live play|<$100,2,selection,23,-816.49,1692.39,-141.58
+nba|top 5|secondary|live play|<$100,3,test,24,69.98,5642.34,-534.41
+nba|top 5|secondary|live play|<$100,4,test,15,-3907.51,4167.1,-715.18
+nba|top 5|secondary|live play|$100-500,1,selection,4,331.71,10729.37,19.06
+nba|top 5|secondary|live play|$100-500,2,selection,1,-9.46,9.46,-100.0
+nba|top 5|secondary|live play|$100-500,3,test,4,108.03,1799.55,-80.58
+nba|top 5|secondary|live play|$100-500,4,test,1,0.17,10.68,1.61
+nba|top 5|secondary|live play|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|live play|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|top 5|secondary|live play|$500-1000,3,test,0,0.0,0.0,0.0
+nba|top 5|secondary|live play|$500-1000,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|all idle|all,1,selection,201,13093.65,69417.85,3548.53
+nba|top 15|secondary|all idle|all,2,selection,221,-14616.73,142114.95,1675.47
+nba|top 15|secondary|all idle|all,3,test,142,53508.78,172336.49,-2688.04
+nba|top 15|secondary|all idle|all,4,test,66,636.35,9349.52,-290.95
+nba|top 15|secondary|all idle|<$100,1,selection,119,6062.3,32536.65,2399.2
+nba|top 15|secondary|all idle|<$100,2,selection,119,-3335.53,27769.85,1583.11
+nba|top 15|secondary|all idle|<$100,3,test,83,9491.47,22347.82,-2404.48
+nba|top 15|secondary|all idle|<$100,4,test,48,-1315.87,3526.92,-731.65
+nba|top 15|secondary|all idle|$100-500,1,selection,71,6428.8,30973.27,1081.59
+nba|top 15|secondary|all idle|$100-500,2,selection,82,-8286.33,68579.67,-96.72
+nba|top 15|secondary|all idle|$100-500,3,test,48,28717.08,97654.56,-237.89
+nba|top 15|secondary|all idle|$100-500,4,test,13,824.85,3970.38,161.14
+nba|top 15|secondary|all idle|$500-1000,1,selection,11,602.56,5907.93,67.75
+nba|top 15|secondary|all idle|$500-1000,2,selection,13,-11239.69,30548.22,-79.85
+nba|top 15|secondary|all idle|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|top 15|secondary|all idle|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 15|secondary|all idle|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|all idle|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 15|secondary|all idle|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 15|secondary|all idle|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 15|secondary|pregame|all,1,selection,201,13093.65,69417.85,3548.53
+nba|top 15|secondary|pregame|all,2,selection,220,-14617.09,142113.09,1656.37
+nba|top 15|secondary|pregame|all,3,test,140,53428.24,170986.83,-2603.08
+nba|top 15|secondary|pregame|all,4,test,66,636.35,9349.52,-290.95
+nba|top 15|secondary|pregame|<$100,1,selection,119,6062.3,32536.65,2399.2
+nba|top 15|secondary|pregame|<$100,2,selection,118,-3335.89,27767.98,1564.0
+nba|top 15|secondary|pregame|<$100,3,test,81,9410.93,20998.17,-2319.53
+nba|top 15|secondary|pregame|<$100,4,test,48,-1315.87,3526.92,-731.65
+nba|top 15|secondary|pregame|$100-500,1,selection,71,6428.8,30973.27,1081.59
+nba|top 15|secondary|pregame|$100-500,2,selection,82,-8286.33,68579.67,-96.72
+nba|top 15|secondary|pregame|$100-500,3,test,48,28717.08,97654.56,-237.89
+nba|top 15|secondary|pregame|$100-500,4,test,13,824.85,3970.38,161.14
+nba|top 15|secondary|pregame|$500-1000,1,selection,11,602.56,5907.93,67.75
+nba|top 15|secondary|pregame|$500-1000,2,selection,13,-11239.69,30548.22,-79.85
+nba|top 15|secondary|pregame|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|top 15|secondary|pregame|$500-1000,4,test,3,1105.52,1764.67,192.79
+nba|top 15|secondary|pregame|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|pregame|>=$1000,2,selection,7,8244.82,15217.21,268.94
+nba|top 15|secondary|pregame|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|top 15|secondary|pregame|>=$1000,4,test,2,21.84,87.54,86.76
+nba|top 15|secondary|halftime|all,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|all,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|all,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|<$100,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|all,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|all,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|all,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|<$100,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|<$100,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|all,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|all,2,selection,1,0.36,1.87,19.1
+nba|top 15|secondary|timeouts|all,3,test,1,-106.53,106.53,-100.0
+nba|top 15|secondary|timeouts|all,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|<$100,2,selection,1,0.36,1.87,19.1
+nba|top 15|secondary|timeouts|<$100,3,test,1,-106.53,106.53,-100.0
+nba|top 15|secondary|timeouts|<$100,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$500-1000,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|timeouts|$500-1000,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|all,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|all,2,selection,1,0.36,1.87,19.1
+nba|top 15|secondary|any stoppage|all,3,test,2,80.54,1349.65,-84.95
+nba|top 15|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|<$100,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|<$100,2,selection,1,0.36,1.87,19.1
+nba|top 15|secondary|any stoppage|<$100,3,test,2,80.54,1349.65,-84.95
+nba|top 15|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$100-500,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$100-500,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$100-500,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$500-1000,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|all,1,selection,25,-7991.56,21759.16,341.56
+nba|top 15|secondary|live play|all,2,selection,36,-1200.95,3564.17,-632.83
+nba|top 15|secondary|live play|all,3,test,54,5606.7,22323.4,-818.51
+nba|top 15|secondary|live play|all,4,test,25,-3282.7,6405.31,-1203.51
+nba|top 15|secondary|live play|<$100,1,selection,20,-8336.68,11005.0,268.43
+nba|top 15|secondary|live play|<$100,2,selection,32,-1186.62,3499.84,-353.06
+nba|top 15|secondary|live play|<$100,3,test,44,5243.5,17132.83,-479.23
+nba|top 15|secondary|live play|<$100,4,test,24,-3282.87,6394.62,-1205.12
+nba|top 15|secondary|live play|$100-500,1,selection,5,345.11,10754.16,73.14
+nba|top 15|secondary|live play|$100-500,2,selection,2,-1.05,51.05,-79.78
+nba|top 15|secondary|live play|$100-500,3,test,8,290.32,4425.86,-371.65
+nba|top 15|secondary|live play|$100-500,4,test,1,0.17,10.68,1.61
+nba|top 15|secondary|live play|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|$500-1000,2,selection,2,-13.28,13.28,-200.0
+nba|top 15|secondary|live play|$500-1000,3,test,2,72.89,764.71,32.37
+nba|top 15|secondary|live play|$500-1000,4,test,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|>=$1000,3,test,0,0.0,0.0,0.0
+nba|top 15|secondary|live play|>=$1000,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|all idle|all,3,test,77,17239.62,74142.38,-1010.39
+nba|rolling top 5|secondary|all idle|all,4,test,119,11005.2,46701.01,1307.09
+nba|rolling top 5|secondary|all idle|<$100,3,test,45,-1386.0,3507.14,-1002.28
+nba|rolling top 5|secondary|all idle|<$100,4,test,79,1021.42,8990.17,825.51
+nba|rolling top 5|secondary|all idle|$100-500,3,test,21,3325.4,18301.14,37.55
+nba|rolling top 5|secondary|all idle|$100-500,4,test,24,719.98,6237.36,-155.64
+nba|rolling top 5|secondary|all idle|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|rolling top 5|secondary|all idle|$500-1000,4,test,8,8409.64,24795.72,386.58
+nba|rolling top 5|secondary|all idle|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|rolling top 5|secondary|all idle|>=$1000,4,test,8,854.17,6677.75,250.64
+nba|rolling top 5|secondary|pregame|all,3,test,76,17346.15,74035.85,-910.39
+nba|rolling top 5|secondary|pregame|all,4,test,119,11005.2,46701.01,1307.09
+nba|rolling top 5|secondary|pregame|<$100,3,test,44,-1279.48,3400.61,-902.28
+nba|rolling top 5|secondary|pregame|<$100,4,test,79,1021.42,8990.17,825.51
+nba|rolling top 5|secondary|pregame|$100-500,3,test,21,3325.4,18301.14,37.55
+nba|rolling top 5|secondary|pregame|$100-500,4,test,24,719.98,6237.36,-155.64
+nba|rolling top 5|secondary|pregame|$500-1000,3,test,6,4151.85,17414.27,-63.5
+nba|rolling top 5|secondary|pregame|$500-1000,4,test,8,8409.64,24795.72,386.58
+nba|rolling top 5|secondary|pregame|>=$1000,3,test,5,11148.37,34919.83,17.84
+nba|rolling top 5|secondary|pregame|>=$1000,4,test,8,854.17,6677.75,250.64
+nba|rolling top 5|secondary|halftime|all,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|halftime|all,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|halftime|<$100,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|halftime|<$100,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|timeouts|all,3,test,1,-106.53,106.53,-100.0
+nba|rolling top 5|secondary|timeouts|all,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|timeouts|<$100,3,test,1,-106.53,106.53,-100.0
+nba|rolling top 5|secondary|timeouts|<$100,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|any stoppage|all,3,test,1,-106.53,106.53,-100.0
+nba|rolling top 5|secondary|any stoppage|all,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|any stoppage|<$100,3,test,1,-106.53,106.53,-100.0
+nba|rolling top 5|secondary|any stoppage|<$100,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|any stoppage|$100-500,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|any stoppage|$100-500,4,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|live play|all,3,test,28,178.01,7441.89,-614.99
+nba|rolling top 5|secondary|live play|all,4,test,7,-895.06,895.06,-700.0
+nba|rolling top 5|secondary|live play|<$100,3,test,24,69.98,5642.34,-534.41
+nba|rolling top 5|secondary|live play|<$100,4,test,4,-792.57,792.57,-400.0
+nba|rolling top 5|secondary|live play|$100-500,3,test,4,108.03,1799.55,-80.58
+nba|rolling top 5|secondary|live play|$100-500,4,test,1,-12.78,12.78,-100.0
+nba|rolling top 5|secondary|live play|$500-1000,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|live play|$500-1000,4,test,2,-89.7,89.7,-200.0
+nba|rolling top 5|secondary|live play|>=$1000,3,test,0,0.0,0.0,0.0
+nba|rolling top 5|secondary|live play|>=$1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|all idle|all,1,selection,1369,-11621.77,348205.49,-19362.01
+nba|other makers|secondary|all idle|all,2,selection,1765,-363038.68,1050745.97,-18010.94
+nba|other makers|secondary|all idle|all,3,test,2028,323082.97,2014014.34,-23710.68
+nba|other makers|secondary|all idle|all,4,test,926,14860.3,206904.71,-3939.28
+nba|other makers|secondary|all idle|<$100,1,selection,1130,-11304.2,265848.88,-17242.11
+nba|other makers|secondary|all idle|<$100,2,selection,1457,-150826.83,642696.07,-11236.41
+nba|other makers|secondary|all idle|<$100,3,test,1770,224615.94,1468039.34,-23552.53
+nba|other makers|secondary|all idle|<$100,4,test,813,2091.8,132523.49,-4297.61
+nba|other makers|secondary|all idle|$100-500,1,selection,187,141.64,62255.22,-1776.28
+nba|other makers|secondary|all idle|$100-500,2,selection,203,-49958.36,128336.83,-1780.98
+nba|other makers|secondary|all idle|$100-500,3,test,176,33501.76,178575.47,-1038.44
+nba|other makers|secondary|all idle|$100-500,4,test,91,4558.2,42610.58,252.9
+nba|other makers|secondary|all idle|$500-1000,1,selection,41,-693.85,18375.48,-399.01
+nba|other makers|secondary|all idle|$500-1000,2,selection,51,-65191.38,107983.73,-2514.17
+nba|other makers|secondary|all idle|$500-1000,3,test,38,16389.25,85333.98,374.11
+nba|other makers|secondary|all idle|$500-1000,4,test,10,7445.78,25087.15,121.86
+nba|other makers|secondary|all idle|>=$1000,1,selection,11,234.64,1725.91,55.39
+nba|other makers|secondary|all idle|>=$1000,2,selection,54,-97062.12,171729.35,-2479.39
+nba|other makers|secondary|all idle|>=$1000,3,test,44,48576.02,282065.54,506.19
+nba|other makers|secondary|all idle|>=$1000,4,test,12,764.53,6683.49,-16.43
+nba|other makers|secondary|pregame|all,1,selection,1348,-12105.23,345607.97,-19601.85
+nba|other makers|secondary|pregame|all,2,selection,1742,-362697.91,1049552.03,-17378.62
+nba|other makers|secondary|pregame|all,3,test,2002,323042.32,2010435.0,-22645.01
+nba|other makers|secondary|pregame|all,4,test,914,18362.0,203403.02,-2739.28
+nba|other makers|secondary|pregame|<$100,1,selection,1112,-11749.61,263312.61,-17300.02
+nba|other makers|secondary|pregame|<$100,2,selection,1438,-150466.57,641751.3,-10747.06
+nba|other makers|secondary|pregame|<$100,3,test,1748,224759.89,1465705.6,-22771.35
+nba|other makers|secondary|pregame|<$100,4,test,804,5482.25,129133.03,-3397.61
+nba|other makers|secondary|pregame|$100-500,1,selection,184,103.58,62193.96,-1958.2
+nba|other makers|secondary|pregame|$100-500,2,selection,200,-49996.2,128106.02,-1738.0
+nba|other makers|secondary|pregame|$100-500,3,test,173,33509.26,178567.98,-738.44
+nba|other makers|secondary|pregame|$100-500,4,test,90,4600.15,42568.63,352.9
+nba|other makers|secondary|pregame|$500-1000,1,selection,41,-693.85,18375.48,-399.01
+nba|other makers|secondary|pregame|$500-1000,2,selection,50,-65173.01,107965.36,-2414.17
+nba|other makers|secondary|pregame|$500-1000,3,test,37,16197.15,84095.88,358.59
+nba|other makers|secondary|pregame|$500-1000,4,test,10,7445.78,25087.15,121.86
+nba|other makers|secondary|pregame|>=$1000,1,selection,11,234.64,1725.91,55.39
+nba|other makers|secondary|pregame|>=$1000,2,selection,54,-97062.12,171729.35,-2479.39
+nba|other makers|secondary|pregame|>=$1000,3,test,44,48576.02,282065.54,506.19
+nba|other makers|secondary|pregame|>=$1000,4,test,10,833.81,6614.21,183.57
+nba|other makers|secondary|halftime|all,1,selection,6,615.42,1312.49,388.27
+nba|other makers|secondary|halftime|all,2,selection,3,59.2,250.43,149.11
+nba|other makers|secondary|halftime|all,3,test,2,33.16,102.19,50.57
+nba|other makers|secondary|halftime|all,4,test,4,-23.77,23.77,-400.0
+nba|other makers|secondary|halftime|<$100,1,selection,6,615.42,1312.49,388.27
+nba|other makers|secondary|halftime|<$100,2,selection,2,30.24,64.87,133.5
+nba|other makers|secondary|halftime|<$100,3,test,2,33.16,102.19,50.57
+nba|other makers|secondary|halftime|<$100,4,test,4,-23.77,23.77,-400.0
+nba|other makers|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$100-500,2,selection,1,28.96,185.56,15.61
+nba|other makers|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$500-1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|>=$1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|halftime|>=$1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|all,1,selection,3,-19.12,23.62,48.46
+nba|other makers|secondary|quarter breaks|all,2,selection,1,-102.21,102.21,-100.0
+nba|other makers|secondary|quarter breaks|all,3,test,2,3.37,10.57,63.82
+nba|other makers|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|<$100,1,selection,2,-20.08,22.33,-26.31
+nba|other makers|secondary|quarter breaks|<$100,2,selection,1,-102.21,102.21,-100.0
+nba|other makers|secondary|quarter breaks|<$100,3,test,2,3.37,10.57,63.82
+nba|other makers|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$100-500,1,selection,1,0.96,1.29,74.77
+nba|other makers|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$100-500,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$500-1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|$500-1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|>=$1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|quarter breaks|>=$1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|all,1,selection,9,26.31,1122.27,103.1
+nba|other makers|secondary|timeouts|all,2,selection,9,12.09,345.23,-148.73
+nba|other makers|secondary|timeouts|all,3,test,8,-183.37,785.33,-448.61
+nba|other makers|secondary|timeouts|all,4,test,3,-29.47,29.47,-300.0
+nba|other makers|secondary|timeouts|<$100,1,selection,7,-10.78,1062.3,-4.04
+nba|other makers|secondary|timeouts|<$100,2,selection,8,-3.76,306.95,-190.14
+nba|other makers|secondary|timeouts|<$100,3,test,8,-183.37,785.33,-448.61
+nba|other makers|secondary|timeouts|<$100,4,test,2,-2.0,2.0,-200.0
+nba|other makers|secondary|timeouts|$100-500,1,selection,2,37.09,59.97,107.15
+nba|other makers|secondary|timeouts|$100-500,2,selection,1,15.85,38.28,41.41
+nba|other makers|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|$500-1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|$500-1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|>=$1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|timeouts|>=$1000,4,test,1,-27.47,27.47,-100.0
+nba|other makers|secondary|any stoppage|all,1,selection,21,483.46,2597.52,239.83
+nba|other makers|secondary|any stoppage|all,2,selection,23,-340.77,1193.93,-632.33
+nba|other makers|secondary|any stoppage|all,3,test,26,40.65,3579.34,-1065.67
+nba|other makers|secondary|any stoppage|all,4,test,12,-3501.69,3501.69,-1200.0
+nba|other makers|secondary|any stoppage|<$100,1,selection,18,445.41,2536.27,57.91
+nba|other makers|secondary|any stoppage|<$100,2,selection,19,-360.26,944.77,-489.34
+nba|other makers|secondary|any stoppage|<$100,3,test,22,-143.95,2333.75,-781.19
+nba|other makers|secondary|any stoppage|<$100,4,test,9,-3390.46,3390.46,-900.0
+nba|other makers|secondary|any stoppage|$100-500,1,selection,3,38.05,61.26,181.92
+nba|other makers|secondary|any stoppage|$100-500,2,selection,3,37.85,230.8,-42.98
+nba|other makers|secondary|any stoppage|$100-500,3,test,3,-7.5,7.5,-300.0
+nba|other makers|secondary|any stoppage|$100-500,4,test,1,-41.95,41.95,-100.0
+nba|other makers|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|any stoppage|$500-1000,2,selection,1,-18.36,18.36,-100.0
+nba|other makers|secondary|any stoppage|$500-1000,3,test,1,192.1,1238.1,15.52
+nba|other makers|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nba|other makers|secondary|any stoppage|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|any stoppage|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|other makers|secondary|any stoppage|>=$1000,3,test,0,0.0,0.0,0.0
+nba|other makers|secondary|any stoppage|>=$1000,4,test,2,-69.28,69.28,-200.0
+nba|other makers|secondary|live play|all,1,selection,403,-78299.41,124746.72,-7065.58
+nba|other makers|secondary|live play|all,2,selection,369,-1504.54,66334.41,-5530.15
+nba|other makers|secondary|live play|all,3,test,723,-39502.66,250087.66,-15770.43
+nba|other makers|secondary|live play|all,4,test,195,-84442.12,113103.32,-12823.26
+nba|other makers|secondary|live play|<$100,1,selection,320,-27526.7,67807.83,-4778.56
+nba|other makers|secondary|live play|<$100,2,selection,297,-1317.24,55993.69,-4806.66
+nba|other makers|secondary|live play|<$100,3,test,575,-16036.4,193676.71,-12694.63
+nba|other makers|secondary|live play|<$100,4,test,151,-85398.45,99750.58,-10167.07
+nba|other makers|secondary|live play|$100-500,1,selection,60,-15019.53,19905.32,-851.83
+nba|other makers|secondary|live play|$100-500,2,selection,50,-906.93,8104.7,-526.53
+nba|other makers|secondary|live play|$100-500,3,test,105,-7384.1,26882.83,-2576.74
+nba|other makers|secondary|live play|$100-500,4,test,22,1347.3,8724.73,-774.01
+nba|other makers|secondary|live play|$500-1000,1,selection,7,-271.11,303.75,-462.37
+nba|other makers|secondary|live play|$500-1000,2,selection,15,727.83,1818.96,166.34
+nba|other makers|secondary|live play|$500-1000,3,test,23,-6765.74,8265.47,-500.79
+nba|other makers|secondary|live play|$500-1000,4,test,9,-460.94,460.94,-900.0
+nba|other makers|secondary|live play|>=$1000,1,selection,16,-35482.07,36729.82,-972.82
+nba|other makers|secondary|live play|>=$1000,2,selection,7,-8.21,417.06,-363.29
+nba|other makers|secondary|live play|>=$1000,3,test,20,-9316.42,21262.65,1.73
+nba|other makers|secondary|live play|>=$1000,4,test,13,69.97,4167.07,-982.18
+nba|every maker|secondary|all idle|all,1,selection,1570,1471.88,417623.35,-15813.48
+nba|every maker|secondary|all idle|all,2,selection,1986,-377655.42,1192860.92,-16335.47
+nba|every maker|secondary|all idle|all,3,test,2170,376591.75,2186350.83,-26398.72
+nba|every maker|secondary|all idle|all,4,test,992,15496.65,216254.23,-4230.23
+nba|every maker|secondary|all idle|<$100,1,selection,1249,-5241.9,298385.53,-14842.91
+nba|every maker|secondary|all idle|<$100,2,selection,1576,-154162.36,670465.91,-9653.3
+nba|every maker|secondary|all idle|<$100,3,test,1853,234107.41,1490387.17,-25957.01
+nba|every maker|secondary|all idle|<$100,4,test,861,775.93,136050.41,-5029.26
+nba|every maker|secondary|all idle|$100-500,1,selection,258,6570.43,93228.49,-694.69
+nba|every maker|secondary|all idle|$100-500,2,selection,285,-58244.68,196916.5,-1877.71
+nba|every maker|secondary|all idle|$100-500,3,test,224,62218.85,276230.04,-1276.34
+nba|every maker|secondary|all idle|$100-500,4,test,104,5383.05,46580.96,414.04
+nba|every maker|secondary|all idle|$500-1000,1,selection,52,-91.29,24283.42,-331.27
+nba|every maker|secondary|all idle|$500-1000,2,selection,64,-76431.07,138531.95,-2594.02
+nba|every maker|secondary|all idle|$500-1000,3,test,44,20541.1,102748.25,310.6
+nba|every maker|secondary|all idle|$500-1000,4,test,13,8551.31,26851.82,314.65
+nba|every maker|secondary|all idle|>=$1000,1,selection,11,234.64,1725.91,55.39
+nba|every maker|secondary|all idle|>=$1000,2,selection,61,-88817.3,186946.56,-2210.45
+nba|every maker|secondary|all idle|>=$1000,3,test,49,59724.39,316985.37,524.03
+nba|every maker|secondary|all idle|>=$1000,4,test,14,786.37,6771.04,70.34
+nba|every maker|secondary|pregame|all,1,selection,1549,988.42,415025.82,-16053.32
+nba|every maker|secondary|pregame|all,2,selection,1962,-377315.0,1191665.12,-15722.25
+nba|every maker|secondary|pregame|all,3,test,2142,376470.56,2181421.83,-25248.1
+nba|every maker|secondary|pregame|all,4,test,980,18998.35,212752.54,-3030.23
+nba|every maker|secondary|pregame|<$100,1,selection,1231,-5687.31,295849.27,-14900.83
+nba|every maker|secondary|pregame|<$100,2,selection,1556,-153802.46,669519.28,-9183.06
+nba|every maker|secondary|pregame|<$100,3,test,1829,234170.82,1486703.77,-25090.87
+nba|every maker|secondary|pregame|<$100,4,test,852,4166.39,132659.95,-4129.26
+nba|every maker|secondary|pregame|$100-500,1,selection,255,6532.38,93167.23,-876.61
+nba|every maker|secondary|pregame|$100-500,2,selection,282,-58282.53,196685.7,-1834.72
+nba|every maker|secondary|pregame|$100-500,3,test,221,62226.34,276222.54,-976.34
+nba|every maker|secondary|pregame|$100-500,4,test,103,5425.0,46539.01,514.04
+nba|every maker|secondary|pregame|$500-1000,1,selection,52,-91.29,24283.42,-331.27
+nba|every maker|secondary|pregame|$500-1000,2,selection,63,-76412.7,138513.59,-2494.02
+nba|every maker|secondary|pregame|$500-1000,3,test,43,20349.0,101510.15,295.09
+nba|every maker|secondary|pregame|$500-1000,4,test,13,8551.31,26851.82,314.65
+nba|every maker|secondary|pregame|>=$1000,1,selection,11,234.64,1725.91,55.39
+nba|every maker|secondary|pregame|>=$1000,2,selection,61,-88817.3,186946.56,-2210.45
+nba|every maker|secondary|pregame|>=$1000,3,test,49,59724.39,316985.37,524.03
+nba|every maker|secondary|pregame|>=$1000,4,test,12,855.65,6701.76,270.34
+nba|every maker|secondary|halftime|all,1,selection,6,615.42,1312.49,388.27
+nba|every maker|secondary|halftime|all,2,selection,3,59.2,250.43,149.11
+nba|every maker|secondary|halftime|all,3,test,2,33.16,102.19,50.57
+nba|every maker|secondary|halftime|all,4,test,4,-23.77,23.77,-400.0
+nba|every maker|secondary|halftime|<$100,1,selection,6,615.42,1312.49,388.27
+nba|every maker|secondary|halftime|<$100,2,selection,2,30.24,64.87,133.5
+nba|every maker|secondary|halftime|<$100,3,test,2,33.16,102.19,50.57
+nba|every maker|secondary|halftime|<$100,4,test,4,-23.77,23.77,-400.0
+nba|every maker|secondary|halftime|$100-500,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$100-500,2,selection,1,28.96,185.56,15.61
+nba|every maker|secondary|halftime|$100-500,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$100-500,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$500-1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|$500-1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|>=$1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|halftime|>=$1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|all,1,selection,3,-19.12,23.62,48.46
+nba|every maker|secondary|quarter breaks|all,2,selection,1,-102.21,102.21,-100.0
+nba|every maker|secondary|quarter breaks|all,3,test,2,3.37,10.57,63.82
+nba|every maker|secondary|quarter breaks|all,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|<$100,1,selection,2,-20.08,22.33,-26.31
+nba|every maker|secondary|quarter breaks|<$100,2,selection,1,-102.21,102.21,-100.0
+nba|every maker|secondary|quarter breaks|<$100,3,test,2,3.37,10.57,63.82
+nba|every maker|secondary|quarter breaks|<$100,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$100-500,1,selection,1,0.96,1.29,74.77
+nba|every maker|secondary|quarter breaks|$100-500,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$100-500,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$100-500,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$500-1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|$500-1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|>=$1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|quarter breaks|>=$1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|all,1,selection,9,26.31,1122.27,103.1
+nba|every maker|secondary|timeouts|all,2,selection,10,12.45,347.1,-129.62
+nba|every maker|secondary|timeouts|all,3,test,9,-289.9,891.85,-548.61
+nba|every maker|secondary|timeouts|all,4,test,3,-29.47,29.47,-300.0
+nba|every maker|secondary|timeouts|<$100,1,selection,7,-10.78,1062.3,-4.04
+nba|every maker|secondary|timeouts|<$100,2,selection,9,-3.41,308.81,-171.03
+nba|every maker|secondary|timeouts|<$100,3,test,9,-289.9,891.85,-548.61
+nba|every maker|secondary|timeouts|<$100,4,test,2,-2.0,2.0,-200.0
+nba|every maker|secondary|timeouts|$100-500,1,selection,2,37.09,59.97,107.15
+nba|every maker|secondary|timeouts|$100-500,2,selection,1,15.85,38.28,41.41
+nba|every maker|secondary|timeouts|$100-500,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|$100-500,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|$500-1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|$500-1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|$500-1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|>=$1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|timeouts|>=$1000,4,test,1,-27.47,27.47,-100.0
+nba|every maker|secondary|any stoppage|all,1,selection,21,483.46,2597.52,239.83
+nba|every maker|secondary|any stoppage|all,2,selection,24,-340.42,1195.8,-613.22
+nba|every maker|secondary|any stoppage|all,3,test,28,121.19,4929.0,-1150.62
+nba|every maker|secondary|any stoppage|all,4,test,12,-3501.69,3501.69,-1200.0
+nba|every maker|secondary|any stoppage|<$100,1,selection,18,445.41,2536.27,57.91
+nba|every maker|secondary|any stoppage|<$100,2,selection,20,-359.9,946.64,-470.24
+nba|every maker|secondary|any stoppage|<$100,3,test,24,-63.41,3683.4,-866.14
+nba|every maker|secondary|any stoppage|<$100,4,test,9,-3390.46,3390.46,-900.0
+nba|every maker|secondary|any stoppage|$100-500,1,selection,3,38.05,61.26,181.92
+nba|every maker|secondary|any stoppage|$100-500,2,selection,3,37.85,230.8,-42.98
+nba|every maker|secondary|any stoppage|$100-500,3,test,3,-7.5,7.5,-300.0
+nba|every maker|secondary|any stoppage|$100-500,4,test,1,-41.95,41.95,-100.0
+nba|every maker|secondary|any stoppage|$500-1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|any stoppage|$500-1000,2,selection,1,-18.36,18.36,-100.0
+nba|every maker|secondary|any stoppage|$500-1000,3,test,1,192.1,1238.1,15.52
+nba|every maker|secondary|any stoppage|$500-1000,4,test,0,0.0,0.0,0.0
+nba|every maker|secondary|any stoppage|>=$1000,1,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|any stoppage|>=$1000,2,selection,0,0.0,0.0,0.0
+nba|every maker|secondary|any stoppage|>=$1000,3,test,0,0.0,0.0,0.0
+nba|every maker|secondary|any stoppage|>=$1000,4,test,2,-69.28,69.28,-200.0
+nba|every maker|secondary|live play|all,1,selection,428,-86290.97,146505.88,-6724.01
+nba|every maker|secondary|live play|all,2,selection,405,-2705.49,69898.59,-6162.99
+nba|every maker|secondary|live play|all,3,test,777,-33895.96,272411.06,-16588.94
+nba|every maker|secondary|live play|all,4,test,220,-87724.82,119508.63,-14026.77
+nba|every maker|secondary|live play|<$100,1,selection,340,-35863.37,78812.84,-4510.13
+nba|every maker|secondary|live play|<$100,2,selection,329,-2503.85,59493.53,-5159.72
+nba|every maker|secondary|live play|<$100,3,test,619,-10792.9,210809.54,-13173.86
+nba|every maker|secondary|live play|<$100,4,test,175,-88681.32,106145.2,-11372.19
+nba|every maker|secondary|live play|$100-500,1,selection,65,-14674.42,30659.48,-778.69
+nba|every maker|secondary|live play|$100-500,2,selection,52,-907.98,8155.76,-606.31
+nba|every maker|secondary|live play|$100-500,3,test,113,-7093.78,31308.69,-2948.39
+nba|every maker|secondary|live play|$100-500,4,test,23,1347.47,8735.41,-772.4
+nba|every maker|secondary|live play|$500-1000,1,selection,7,-271.11,303.75,-462.37
+nba|every maker|secondary|live play|$500-1000,2,selection,17,714.55,1832.24,-33.66
+nba|every maker|secondary|live play|$500-1000,3,test,25,-6692.85,9030.18,-468.42
+nba|every maker|secondary|live play|$500-1000,4,test,9,-460.94,460.94,-900.0
+nba|every maker|secondary|live play|>=$1000,1,selection,16,-35482.07,36729.82,-972.82
+nba|every maker|secondary|live play|>=$1000,2,selection,7,-8.21,417.06,-363.29
+nba|every maker|secondary|live play|>=$1000,3,test,20,-9316.42,21262.65,1.73
+nba|every maker|secondary|live play|>=$1000,4,test,13,69.97,4167.07,-982.18

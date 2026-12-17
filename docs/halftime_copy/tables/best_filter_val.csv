@@ -1,0 +1,2 @@
+name,period,trades,wallets,pnl,roi,roi_lo,roi_hi,win_rate,mm_only,min_hist_ht,min_score_ht,ht_bucket,min_edge,max_legs,min_usd
+G_final_5m_eNone_n8,val,16,7,-1.2287418475908538,-0.0007679636547442747,-0.06132839766748624,0.4303495508344988,0.6875,true,8,0.0,final_5m,,5,5

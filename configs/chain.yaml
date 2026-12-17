@@ -1,0 +1,25 @@
+# On-chain ingestion of Polymarket Combos (Polygon PoS mainnet).
+# Contract addresses: https://docs.polymarket.com/resources/contracts.md (retrieved 2026-10-27)
+# Event definitions: github.com/Polymarket/polymarket-v2-external
+#   src/exchange/Exchange.sol, src/modules/CombinatorialModule.sol
+rpc_url_template: "https://polygon-mainnet.g.alchemy.com/v2/{key}"
+rpc_key_env: ALCHEMY_API_KEY
+
+contracts:
+  exchange_v3: "0xe3333700cA9d93003F00f0F71f8515005F6c00Aa"
+  position_manager: "0x006F54F7f9A22e0000CC2AB60031000000ae9fEF"
+  combinatorial_module: "0x30000034706C7d8e12009DAB006Be20000c031A8"
+
+# Alchemy compute-unit (CU) cost per method. Used only to *estimate* quota use;
+# the Alchemy dashboard is the source of truth. Values are assumptions.
+cu_cost:
+  alchemy_getAssetTransfers: 120
+  eth_getTransactionReceipt: 20
+  eth_call: 26
+  eth_getBlockByNumber: 16
+  eth_blockNumber: 10
+
+max_workers: 8
+max_retries: 10
+# client-side throttle; Alchemy free tier throughput is lower than its burst limit
+max_cu_per_second: 350

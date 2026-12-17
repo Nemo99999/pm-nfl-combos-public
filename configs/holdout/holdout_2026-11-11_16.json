@@ -1,0 +1,31 @@
+{
+  "name": "holdout_2026-11-11_16",
+  "frozen_at_utc": "2026-11-17T01:35:00Z",
+  "why": "Sunney (2026-11-17): score our best candidate rules on a week nobody has looked at, for a presentation today. Chain data for 2026-11-11..16 had not been downloaded when these rules were frozen and committed.",
+  "holdout_days_utc": [
+    "2026-11-11",
+    "2026-11-16"
+  ],
+  "universe": "single-sport combos (NFL or NBA), requester buys YES, maker fill placed pregame (before every leg's kickoff), real (secondary) fills only, exactly as src/research/scenarios/run.py and filters.py; settled combos only (combos with a leg still unplayed when scored are reported as open)",
+  "stake": "equal stake: every copy counts the same, return = mean of (P - YES settlement) / (1 - P); also reported weighted by money at risk, for comparison only",
+  "rules": {
+    "A_nfl_top15": "NFL, maker in the top 15 picked on NFL weeks 1-3 (reports/scenarios/picked.csv, unchanged)",
+    "B_nfl_longshot": "NFL, any maker, YES price P < 0.10",
+    "C_nfl_8legs": "NFL, any maker, 8 or more legs",
+    "D_nfl_500plus": "NFL, any maker, maker's money at risk S x (1 - P) >= $500 (Vijay's signal size, scored with our real-fill rule, not his Polymarket US rules)",
+    "E_nba_every": "NBA, any maker",
+    "baseline_nfl_every": "NFL, any maker (for comparison)"
+  },
+  "pass_bar": "a rule passes if its equal-stake return is above zero AND its 95% interval (resampling game days) is above zero. With about four NFL game days in the holdout, a pass is unlikely even for a real edge; a clearly negative result still counts against a rule.",
+  "not_changed_after_freeze": "rules, wallet list, fill rule, pass bar",
+  "addendum": {
+    "added_at_utc": "2026-11-17T01:44:00Z",
+    "why": "Sunney asked to look beyond Vijay's rule; these came out on top of the equal-stake leaderboard (src/research/scenarios/leaderboard.py, data through 2026-11-10). Added after the first freeze but before the holdout week's chain data finished downloading or was processed; nobody has seen holdout results.",
+    "rules": {
+      "F_nfl_top5_100_500": "NFL, maker in the top 5 picked on NFL weeks 1-3, maker's money at risk $100-500",
+      "G_nfl_top5_30_60c": "NFL, maker in the top 5 picked on NFL weeks 1-3, YES price 0.30-0.60",
+      "H_nba_every_10_30c": "NBA, any maker, YES price 0.10-0.30"
+    },
+    "same_scoring_and_pass_bar": true
+  }
+}

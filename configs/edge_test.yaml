@@ -1,0 +1,47 @@
+# Edge test: do calibrated NFL models beat Polymarket prices (moneyline, totals, player props)?
+# Every value here is an analysis choice; docs/assumptions.md says why. Do not tune on the test period.
+
+seed: 20261029
+
+market_data:
+  # pmxt's archive (archive.pmxt.dev, r2v2.pmxt.dev) ends 2026-08-10T00, before the season.
+  # Order books come from the PendulumFlow v3 capture (archive.pendulumflow.com, CC BY 4.0)
+  # and, from week 8, from our own snapshots (branch raw-books).
+  source: pendulumflow_v3
+  decision_offsets_minutes: [1440, 360, 60, 15]   # kickoff - 24h, 6h, 1h, 15min
+  lag_seconds: 30            # only book events with venue time <= decision time - lag are used
+  primary_offset_minutes: 60 # the decision time used for mode thresholds
+
+# "Usable" book at a decision time: both sides quoted and the spread no wider than this.
+usable_book:
+  max_spread: 0.10
+
+# Mode thresholds (per market family). "auto" applies the thresholds; "on"/"off" override.
+modes:
+  game_level: auto
+  props: auto
+  min_games: 100             # games with a usable book at the primary decision time
+  min_player_games: 100      # player-games with a usable prop book and settlement
+
+# Taker fee = shares * rate * p * (1 - p), makers pay nothing (docs.polymarket.com/trading/fees.md,
+# retrieved 2026-10-29). Rate is per market (Gamma `feeSchedule.rate`, fixed at listing):
+# 0.05 week 1, 0 for most week 2-3 markets, 0.03 from week 4. Taker rebates are ignored.
+fees:
+  model: per_market_fee_schedule
+  fallback_rate: 0.05        # official Sports rate, used only if a market has no schedule
+
+# Paper taker (team decision 2026-10-30: walk the book, $100 per bet, 30 s latency, listed fees)
+taker:
+  bet_usd: 100               # spend per bet, filled level by level from the ask side
+  skip_if_depth_below: true  # no partial fills: skip when the book holds less than bet_usd
+  margins: [0.0, 0.01, 0.02, 0.03, 0.05, 0.08, 0.10]   # reported as a sweep, never tuned
+naive_model:
+  noise_sd: 0.2              # logit(mid) + N(0, sd): ~5 cents near 0.5; must show no edge
+primary_models:              # chosen on 2021-2025 only (lowest log loss / CRPS), never on 2026
+  win_prob: lgbm_margin
+  totals: ridge_normal       # no weather: observed weather would be lookahead
+  props: props_model
+liquidity_buckets_usd: [100, 500, 5000]   # ask depth at the decision time
+bootstrap:
+  reps: 2000
+  cluster: game_id

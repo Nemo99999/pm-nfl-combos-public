@@ -1,0 +1,17 @@
+family,strategy,period,n,roi,roi_lo,roi_hi,unit
+"Combos, all game times","Combo requesters, top 10 by ROI",weeks 6-9,79,0.553,-0.663,2.243,copies
+"Combos, all game times","Combo requesters, all qualifying",weeks 6-9,692,0.414,-0.233,1.531,copies
+"Combos, all game times","Combo makers, top 10 by P&L",weeks 6-9,2506,0.005,-0.088,0.078,copies
+"Combos, all game times","Combo makers, every maker",weeks 6-9,16126,-0.081,-0.265,0.071,copies
+"Single markets, pregame","Single markets, top 25 by P&L",weeks 6-9,1684,-0.0541,-0.1155,0.0172,copies
+"Single markets, pregame","Single markets, top 100 by P&L",weeks 6-9,5894,-0.0229,-0.0722,0.0291,copies
+"Single markets, pregame","Single markets, every wallet",weeks 6-9,79962,0.0206,-0.0145,0.0579,copies
+"Single markets, halftime","Halftime makers, top 10",weeks 6-9,298,0.1676,-0.0126,0.3739,copies
+"Single markets, halftime","Halftime makers, every maker",weeks 6-9,2640,0.3052,-0.0534,0.938,copies
+"Single markets, halftime","Halftime, every wallet",weeks 6-9,5508,0.1448,-0.0941,0.4871,copies
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, 15 picked makers",weeks 4-8,4506,0.0579,0.0154,0.1018,fills
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, other makers",weeks 4-8,10253,0.0012,-0.0565,0.0552,fills
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, 15 picked makers",week 9,686,-0.2054,-0.4833,-0.0837,fills
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, other makers",week 9,2717,-0.4353,-0.6604,-0.2673,fills
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, 15 picked makers",weeks 4-9,5192,0.0207,-0.0349,0.0674,fills
+"Combos, pregame maker-follow (Vijay)","Pregame maker-follow, other makers",weeks 4-9,12970,-0.1505,-0.2908,-0.0065,fills

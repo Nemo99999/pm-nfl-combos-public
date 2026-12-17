@@ -1,0 +1,7 @@
+book,weekly_cap,window,paper_fills,settled,open,staked_settled,pnl,ret_per_risk,won,staked_open
+every_maker,true,all,3,3,0,21.36,1.38,0.0646067415730337,2,0.0
+every_maker,true,pregame,3,3,0,21.36,1.38,0.0646067415730337,2,0.0
+every_maker,true,halftime,0,0,0,0.0,0.0,,0,0.0
+every_maker,false,all,3,3,0,21.36,1.38,0.0646067415730337,2,0.0
+every_maker,false,pregame,3,3,0,21.36,1.38,0.0646067415730337,2,0.0
+every_maker,false,halftime,0,0,0,0.0,0.0,,0,0.0

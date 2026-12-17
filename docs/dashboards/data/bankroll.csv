@@ -1,0 +1,97 @@
+sport,wallets,fill,stake,week,equity,trades,pnl
+nfl,top 2,secondary,1% per copy,4,1017.16,6,17.16
+nfl,top 2,secondary,1% per copy,5,1025.26,5,8.1
+nfl,top 2,secondary,1% per copy,6,1062.57,3,37.32
+nfl,top 2,secondary,1% per copy,7,1089.13,2,26.56
+nfl,top 2,secondary,1% per copy,8,1089.13,0,0.0
+nfl,top 2,secondary,1% per copy,9,1089.13,0,0.0
+nfl,top 2,secondary,5% per copy,4,1040.3,4,40.3
+nfl,top 2,secondary,5% per copy,5,1079.78,4,39.48
+nfl,top 2,secondary,5% per copy,6,1276.28,3,196.5
+nfl,top 2,secondary,5% per copy,7,1435.78,2,159.5
+nfl,top 2,secondary,5% per copy,8,1435.78,0,0.0
+nfl,top 2,secondary,5% per copy,9,1435.78,0,0.0
+nfl,top 5,secondary,1% per copy,4,1057.12,20,57.12
+nfl,top 5,secondary,1% per copy,5,1071.94,20,14.82
+nfl,top 5,secondary,1% per copy,6,1145.21,20,73.26
+nfl,top 5,secondary,1% per copy,7,1135.36,20,-9.85
+nfl,top 5,secondary,1% per copy,8,1205.43,20,70.07
+nfl,top 5,secondary,1% per copy,9,1164.29,20,-41.14
+nfl,top 5,secondary,5% per copy,4,1171.06,4,171.06
+nfl,top 5,secondary,5% per copy,5,1132.01,4,-39.05
+nfl,top 5,secondary,5% per copy,6,1181.58,4,49.57
+nfl,top 5,secondary,5% per copy,7,1021.23,4,-160.35
+nfl,top 5,secondary,5% per copy,8,1059.34,4,38.11
+nfl,top 5,secondary,5% per copy,9,905.74,4,-153.6
+nfl,top 15,secondary,1% per copy,4,1073.22,20,73.22
+nfl,top 15,secondary,1% per copy,5,1128.26,20,55.04
+nfl,top 15,secondary,1% per copy,6,1165.59,20,37.33
+nfl,top 15,secondary,1% per copy,7,1130.04,20,-35.55
+nfl,top 15,secondary,1% per copy,8,1186.81,20,56.78
+nfl,top 15,secondary,1% per copy,9,1050.4,20,-136.41
+nfl,top 15,secondary,5% per copy,4,1142.72,4,142.72
+nfl,top 15,secondary,5% per copy,5,1104.61,4,-38.1
+nfl,top 15,secondary,5% per copy,6,1142.88,4,38.27
+nfl,top 15,secondary,5% per copy,7,1036.23,4,-106.65
+nfl,top 15,secondary,5% per copy,8,1121.45,4,85.23
+nfl,top 15,secondary,5% per copy,9,897.16,4,-224.29
+nfl,rolling top 5,secondary,1% per copy,4,1057.12,20,57.12
+nfl,rolling top 5,secondary,1% per copy,5,1088.4,20,31.28
+nfl,rolling top 5,secondary,1% per copy,6,1162.79,20,74.39
+nfl,rolling top 5,secondary,1% per copy,7,1152.79,20,-10.0
+nfl,rolling top 5,secondary,1% per copy,8,1223.93,20,71.14
+nfl,rolling top 5,secondary,1% per copy,9,1141.77,20,-82.16
+nfl,rolling top 5,secondary,5% per copy,4,1171.06,4,171.06
+nfl,rolling top 5,secondary,5% per copy,5,1215.51,4,44.45
+nfl,rolling top 5,secondary,5% per copy,6,1268.73,4,53.22
+nfl,rolling top 5,secondary,5% per copy,7,1096.55,4,-172.18
+nfl,rolling top 5,secondary,5% per copy,8,1137.47,4,40.92
+nfl,rolling top 5,secondary,5% per copy,9,909.98,4,-227.49
+nfl,other makers,secondary,1% per copy,4,1038.95,20,38.95
+nfl,other makers,secondary,1% per copy,5,1051.14,20,12.19
+nfl,other makers,secondary,1% per copy,6,1133.98,20,82.84
+nfl,other makers,secondary,1% per copy,7,1093.15,20,-40.83
+nfl,other makers,secondary,1% per copy,8,990.79,20,-102.36
+nfl,other makers,secondary,1% per copy,9,834.78,20,-156.01
+nfl,other makers,secondary,5% per copy,4,996.83,4,-3.17
+nfl,other makers,secondary,5% per copy,5,1010.61,4,13.78
+nfl,other makers,secondary,5% per copy,6,1148.09,4,137.47
+nfl,other makers,secondary,5% per copy,7,1043.48,4,-104.61
+nfl,other makers,secondary,5% per copy,8,1060.4,4,16.92
+nfl,other makers,secondary,5% per copy,9,848.32,4,-212.08
+nfl,every maker,secondary,1% per copy,4,1061.68,20,61.68
+nfl,every maker,secondary,1% per copy,5,1087.75,20,26.07
+nfl,every maker,secondary,1% per copy,6,1181.08,20,93.33
+nfl,every maker,secondary,1% per copy,7,1129.56,20,-51.52
+nfl,every maker,secondary,1% per copy,8,1062.04,20,-67.52
+nfl,every maker,secondary,1% per copy,9,894.78,20,-167.26
+nfl,every maker,secondary,5% per copy,4,1142.72,4,142.72
+nfl,every maker,secondary,5% per copy,5,1104.61,4,-38.1
+nfl,every maker,secondary,5% per copy,6,1192.97,4,88.35
+nfl,every maker,secondary,5% per copy,7,1084.27,4,-108.7
+nfl,every maker,secondary,5% per copy,8,1117.68,4,33.41
+nfl,every maker,secondary,5% per copy,9,894.14,4,-223.54
+nba,top 2,secondary,1% per copy,3,1003.32,20,3.32
+nba,top 2,secondary,1% per copy,4,994.66,20,-8.65
+nba,top 2,secondary,5% per copy,3,1037.47,4,37.47
+nba,top 2,secondary,5% per copy,4,954.68,4,-82.79
+nba,top 5,secondary,1% per copy,3,1003.02,20,3.02
+nba,top 5,secondary,1% per copy,4,994.38,20,-8.65
+nba,top 5,secondary,5% per copy,3,1037.47,4,37.47
+nba,top 5,secondary,5% per copy,4,954.68,4,-82.79
+nba,top 15,secondary,1% per copy,3,949.17,20,-50.83
+nba,top 15,secondary,1% per copy,4,918.83,20,-30.35
+nba,top 15,secondary,5% per copy,3,951.83,4,-48.17
+nba,top 15,secondary,5% per copy,4,911.96,4,-39.87
+nba,rolling top 5,secondary,1% per copy,3,1003.02,20,3.02
+nba,rolling top 5,secondary,1% per copy,4,1046.32,20,43.29
+nba,rolling top 5,secondary,5% per copy,3,1037.47,4,37.47
+nba,rolling top 5,secondary,5% per copy,4,934.64,4,-102.83
+nba,other makers,secondary,1% per copy,3,994.76,20,-5.24
+nba,other makers,secondary,1% per copy,4,950.33,20,-44.43
+nba,other makers,secondary,5% per copy,3,963.69,4,-36.31
+nba,other makers,secondary,5% per copy,4,853.12,4,-110.57
+nba,every maker,secondary,1% per copy,3,1010.5,20,10.5
+nba,every maker,secondary,1% per copy,4,965.36,20,-45.14
+nba,every maker,secondary,5% per copy,3,963.69,4,-36.31
+nba,every maker,secondary,5% per copy,4,853.12,4,-110.57

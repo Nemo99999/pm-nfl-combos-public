@@ -1,0 +1,30 @@
+# Shadow market maker backtest (docs/shadow_maker.md).
+# Fair value: independence (product of leg mids at trade time). Correlation-aware FV: Milestone II.
+fair_value: indep_fv
+
+# Requests quoted: all-NFL, requester buying YES, every leg pregame at trade time.
+pregame_only: true
+
+# Fill rule: "A" = displace every maker fill priced worse than our quote (quote stack);
+#            "B" = win the whole request only if we beat the best maker quote.
+fill_rule: A
+# Minimum improvement over a maker quote to displace it (0 = strict improvement).
+min_improvement: 0.0
+
+# Spread grid. additive: quote = fv + s.  per_leg: quote = fv * (1 + m) ** n_legs.
+spreads:
+  additive: [0.0, 0.0025, 0.005, 0.01, 0.02, 0.03, 0.05]
+  per_leg: [0.0, 0.005, 0.01, 0.015, 0.02, 0.03, 0.05]
+
+# Time-based split by NFL week of the combo's latest leg: spreads are chosen on train weeks only.
+train_weeks: [1, 2, 3, 4]
+test_weeks: [5, 6, 7]
+
+# Settlement time for exposure accounting: latest leg kickoff + this many hours.
+hold_hours_after_kickoff: 4
+
+# Risk caps on capital at risk (max loss = shares x (1 - quote)), in USD. Reported alongside an
+# uncapped run. A cross-game combo counts in full against every game it has a leg in.
+caps:
+  per_request: 500
+  per_game: 5000

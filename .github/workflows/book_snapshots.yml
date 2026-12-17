@@ -1,0 +1,38 @@
+# Snapshots Polymarket order books for NFL games kicking off within 26 h and appends the raw
+# responses to the `raw-books` branch. Started by workflow_dispatch at kickoff -24h/-6h/-1h/-15min
+# (times: python -m src.ingest.book_snapshots plan) from Claude scheduled tasks, because GitHub's
+# own schedule trigger started runs 2.5-4.5 h late on 2026-10-29 (team decision #19).
+name: book-snapshots
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: book-snapshots
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e .
+      - name: NFL schedule
+        # retried: a github.com read timeout here skipped the 2026-11-08 12:00 snapshot
+        run: |
+          for i in 1 2 3 4; do
+            python -m src.ingest.nflverse --seasons 2026-2026 --tables schedules --refresh-current && exit 0
+            sleep $((15 * i))
+          done
+          exit 1
+      - name: Snapshot books and archive
+        run: python -m src.ingest.book_snapshots snap --horizon 26 --archive

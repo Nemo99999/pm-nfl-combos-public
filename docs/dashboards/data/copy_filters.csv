@@ -1,0 +1,48 @@
+id,filter,filter_name,value,pick_n,pick_ret,pick_lo,pick_hi,test_n,test_ret,test_lo,test_hi
+size|$100-500,size,Maker's stake,$100-500,283,0.138,0.062,0.244,284,-0.075,-0.217,0.066
+size|$1k-5k,size,Maker's stake,$1k-5k,16,0.251,0.048,0.437,32,0.019,-0.217,0.204
+size|$500-1k,size,Maker's stake,$500-1k,40,0.336,0.106,0.452,45,0.086,-0.052,0.223
+size|<$100,size,Maker's stake,<$100,1197,0.079,-0.025,0.2,1967,-0.14,-0.313,0.03
+size|>=$5k,size,Maker's stake,>=$5k,7,0.175,0.052,0.414,1,0.086,,
+price|10-30c,price,YES price,10-30c,637,0.083,-0.058,0.165,679,-0.151,-0.282,-0.022
+price|30-60c,price,YES price,30-60c,478,0.236,0.078,0.385,838,-0.187,-0.417,0.067
+price|<10c,price,YES price,<10c,315,0.059,0.053,0.066,693,-0.014,-0.052,0.018
+price|>=60c,price,YES price,>=60c,113,-0.277,-0.591,1.557,119,-0.194,-0.771,1.289
+legs|2,legs,Legs,2,859,-0.01,-0.152,0.18,1123,-0.154,-0.365,0.032
+legs|3-4,legs,Legs,3-4,350,0.333,0.19,0.43,745,-0.136,-0.315,0.074
+legs|5-7,legs,Legs,5-7,259,0.162,0.139,0.179,443,-0.042,-0.116,0.03
+legs|8+,legs,Legs,8+,75,0.034,0.028,0.038,18,0.014,0.007,0.023
+markup|0.9-1.0x,markup,Price vs fair value,0.9-1.0x,63,0.3,0.129,0.402,127,-0.461,-0.7,-0.017
+markup|1.0-1.1x,markup,Price vs fair value,1.0-1.1x,887,0.111,0.016,0.243,1718,-0.122,-0.302,0.063
+markup|1.1-1.3x,markup,Price vs fair value,1.1-1.3x,208,0.116,0.036,0.179,291,-0.031,-0.142,0.048
+markup|<0.9x fair,markup,Price vs fair value,<0.9x fair,288,0.017,-0.349,0.237,91,-0.085,-0.345,0.088
+markup|>=1.3x,markup,Price vs fair value,>=1.3x,72,0.056,-0.024,0.104,93,-0.096,-0.293,0.083
+hours|1-6h,hours,Hours to last kickoff,1-6h,355,0.132,0.055,0.249,527,-0.117,-0.291,0.088
+hours|6-24h,hours,Hours to last kickoff,6-24h,489,0.04,-0.053,0.185,614,-0.238,-0.472,0.054
+hours|<1h,hours,Hours to last kickoff,<1h,125,0.176,-0.082,0.45,297,-0.155,-0.505,0.246
+hours|>=24h,hours,Hours to last kickoff,>=24h,574,0.113,-0.033,0.221,891,-0.044,-0.145,0.048
+delay|1-24 h,delay,Wait for the later request,1-24 h,565,0.156,0.063,0.25,1056,-0.061,-0.202,0.068
+delay|5-60 min,delay,Wait for the later request,5-60 min,432,0.147,0.084,0.223,621,-0.18,-0.407,0.063
+delay|<5 min,delay,Wait for the later request,<5 min,438,-0.024,-0.274,0.249,461,-0.161,-0.361,0.082
+delay|>=24 h,delay,Wait for the later request,>=24 h,108,0.113,-0.111,0.307,191,-0.218,-0.37,-0.049
+makers|1 maker,makers,Makers on the request,1 maker,884,0.119,0.007,0.22,860,-0.118,-0.297,0.036
+makers|2+ makers,makers,Makers on the request,2+ makers,659,0.072,-0.047,0.194,1469,-0.13,-0.296,0.05
+maker_n|10-99,maker_n,Maker's settled bets,10-99,289,0.248,0.14,0.313,500,-0.265,-0.401,-0.088
+maker_n|100+,maker_n,Maker's settled bets,100+,638,0.092,-0.01,0.235,1416,-0.108,-0.247,0.031
+maker_n|<10 settled,maker_n,Maker's settled bets,<10 settled,616,0.036,-0.123,0.161,413,-0.018,-0.291,0.21
+maker_roi|-5..+5%,maker_roi,Maker's ROI so far,-5..+5%,192,0.197,0.109,0.279,798,-0.235,-0.375,-0.075
+maker_roi|<= -5%,maker_roi,Maker's ROI so far,<= -5%,97,0.282,0.159,0.356,264,-0.296,-0.571,0.037
+maker_roi|> +5%,maker_roi,Maker's ROI so far,> +5%,646,0.104,0.033,0.233,858,-0.023,-0.123,0.086
+maker_roi|maker <10 settled,maker_roi,Maker's ROI so far,maker <10 settled,608,0.034,-0.132,0.159,409,-0.019,-0.289,0.215
+requester|requester <= -20%,requester,Requester's record,requester <= -20%,117,0.2,0.121,0.251,687,-0.201,-0.372,-0.017
+requester|requester > -20%,requester,Requester's record,requester > -20%,90,0.356,0.15,0.496,438,-0.083,-0.237,0.077
+requester|requester new (<5 settled),requester,Requester's record,requester new (<5 settled),1336,0.073,-0.031,0.191,1204,-0.098,-0.264,0.057
+same_game|multi-game,same_game,Same game?,multi-game,1147,0.104,-0.027,0.231,1892,-0.144,-0.321,0.044
+same_game|same-game,same_game,Same game?,same-game,396,0.084,-0.01,0.165,437,-0.046,-0.2,0.095
+props|has props,props,Player props?,has props,51,0.112,-0.11,0.362,255,-0.103,-0.321,0.083
+props|lines only,props,Player props?,lines only,1492,0.099,0.012,0.206,2074,-0.128,-0.309,0.047
+top15|other maker,top15,Wallet,other maker,736,0.076,-0.05,0.178,1661,-0.173,-0.357,0.025
+top15|top-15 maker,top15,Wallet,top-15 maker,807,0.12,0.049,0.235,668,-0.009,-0.116,0.093
+window|halftime,window,When placed,halftime,0,,,,4,-0.462,-1.0,0.076
+window|pregame,window,When placed,pregame,1543,0.099,0.012,0.197,2325,-0.125,-0.292,0.04
+all|all,all,All,all,1543,0.099,0.013,0.196,2329,-0.126,-0.289,0.036

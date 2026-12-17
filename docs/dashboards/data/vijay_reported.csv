@@ -1,0 +1,10 @@
+id,test,variant,settled,posted,pnl,roi,won_lost,median_p,open
+pmus|whole,Polymarket US week 10 (dry-run replay),Deployed rules (whole RFQ only),28,498.36,3.21,0.0064,28/0,0.0055,"10 open, $115.17"
+pmus|partial,Polymarket US week 10 (dry-run replay),What-if: partial fills,14,495.94,1.97,0.004,14/0,0.004,0
+pmus|sunday_whole,Polymarket US week 10 (dry-run replay),"Sunday games only, whole",30,499.61,5.0,0.01,30/0,0.0119,0
+pmus|sunday_partial,Polymarket US week 10 (dry-run replay),"Sunday games only, partial",17,500.0,4.85,0.0097,17/0,0.01,0
+pmus|pool_eligible_fills,Polymarket US week 10 (dry-run replay),"Pool: eligible fills, no bankroll",1572,1463757.0,28400.0,0.0194,1572/0,0.0124,"533 open, $316,655"
+pmus|pool_source_signals,Polymarket US week 10 (dry-run replay),Pool: the $500+ maker prints,1195,2079075.0,32808.0,0.0158,1195/0,0.0056,250 open
+intl|w1-9,"International, after his 7:52 PM rebuild","Pool, weeks 1-9",126,211814.0,26098.0,0.12321187456919751,113/13,,""
+intl|w1-10,"International, after his 7:52 PM rebuild","Pool, weeks 1-10",130,215275.0,22879.0,0.10627801649053537,114/16,,""
+intl|book,"International, after his 7:52 PM rebuild","$1,000 book, deployed rules: $1,393.23 final, 109 of 130 taken, max drop 17.6%",109,,393.23,,"",,""

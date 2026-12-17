@@ -1,0 +1,16 @@
+sport,window,rfqs,rfqs_test,maker_fills,picked_fills
+nfl,pregame,15752,9813,26434,9212
+nfl,live,3953,2687,,
+nfl,halftime,97,81,174,31
+nfl,q1_break,35,11,43,4
+nfl,q3_break,16,12,37,7
+nfl,two_min_h2,12,9,24,5
+nfl,two_min_h1,8,7,13,5
+nfl,multi,7,6,16,4
+nba,pregame,18875,9654,34626,4666
+nba,live,6667,3322,,
+nba,timeout,399,185,682,66
+nba,multi,191,98,330,22
+nba,halftime,169,64,278,23
+nba,q1_break,38,18,70,1
+nba,q3_break,16,8,26,2

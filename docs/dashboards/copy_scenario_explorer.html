@@ -1,0 +1,934 @@
+<meta name="dash-one-writer">
+<style>
+  .sx { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .sx h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .sx h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .sx h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .sx p { margin: 0; max-width: 72ch; line-height: 1.5; }
+  .sx .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sx .num { font-variant-numeric: tabular-nums; }
+  .sx section { display: grid; gap: var(--cds-gap-sm); min-width: 0; }
+  .sx .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; display: grid; gap: var(--cds-gap-sm); }
+  .sx .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3;
+                  background: var(--color-bg); padding-block: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+  .sx .controls label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 0; }
+  .sx .chart { position: relative; min-height: 200px; width: 100%; }
+  .sx .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .sx .chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+  .sx .chart .lab { fill: var(--color-fg); }
+  .sx .chart .cell-t { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+  .sx .axis path, .sx .axis line { stroke: var(--cds-chart-axis); }
+  .sx .grid line { stroke: var(--cds-chart-grid); }
+  .sx .zero { stroke: var(--cds-chart-reference); stroke-width: 1.5; }
+  .sx .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border);
+             box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md);
+             font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 280px; line-height: 1.4; z-index: 4; }
+  .sx .tip b { font-weight: var(--cds-font-weight-medium); }
+  .sx .tip span { color: var(--cds-text-secondary); }
+  .sx .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); }
+  .sx .legend button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; color: var(--color-fg); padding: 2px 4px; border-radius: 4px; }
+  .sx .legend button:focus-visible { outline: 2px solid var(--color-fg-muted); }
+  .sx .legend button.off { color: var(--color-fg-muted); text-decoration: line-through; }
+  .sx .legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; }
+  .sx .two { display: grid; gap: var(--cds-gap-lg); grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .sx .tablewrap { overflow-x: auto; }
+  .sx table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .sx th, .sx td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .sx th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .sx td.r, .sx th.r { text-align: right; }
+  .sx td.flag { color: var(--color-warn); }
+  .sx .kpis { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+  .sx .kpi { display: grid; gap: 4px; }
+  .sx .kpi .v { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .sx details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sx details[open] { display: grid; gap: var(--cds-gap-sm); }
+  [data-dash-source-state=refreshing] { opacity: .5; }
+</style>
+
+<div class="sx">
+  <header id="top" style="display:grid;gap:var(--cds-gap-sm)">
+    <h1>Copy scenario explorer</h1>
+    <p data-read lang="en">Every way we tested copying Polymarket combo market makers: which wallets, which fill rule, when the trade was
+      placed, and how big it was. Wallets are picked on early weeks (NFL 1-3, NBA 1-2) and judged on the weeks after.
+      On those later weeks, Vijay's top 2 made <b class="num" data-draw="k-top2" data-source="summary" data-field="roi_cap" data-where="id=nfl%7Ctop%202%7Csecondary%7Call%20idle%7Call&amp;period=test">—</b>
+      on only <b class="num" data-draw="k-top2n" data-source="summary" data-field="copies" data-where="id=nfl%7Ctop%202%7Csecondary%7Call%20idle%7Call&amp;period=test">—</b> fills;
+      the top 15 made <b class="num" data-draw="k-top15" data-source="summary" data-field="roi_cap" data-where="id=nfl%7Ctop%2015%7Csecondary%7Call%20idle%7Call&amp;period=test">—</b>,
+      and copying every maker <b class="num" data-draw="k-all" data-source="summary" data-field="roi_cap" data-where="id=nfl%7Cevery%20maker%7Csecondary%7Call%20idle%7Call&amp;period=test">—</b>
+      (NFL, real fills only).</p>
+    <p class="muted">Data through 2026-11-10: NFL weeks 1-9, NBA weeks 1-4 (week 4 partial). Every number counts real fills only: a copy is filled only when a later request for the same combo shows our quote at the maker's price would have been taken, and only for the shares that request actually had room for. Returns are P&amp;L divided by money at risk. Further down: which trades to copy (one filter at a time), sizing rules for copying every $500+ or $1,000+ trade,, the two live paper trades, and whether simple risk limits help.</p>
+  </header>
+
+  <section id="sized-sec">
+    <h2>Best strategies, copying at the maker's size</h2>
+    <p data-read lang="en">Each copy takes the maker's own trade size, up to what the next bettor's request had room for, so big trades count more: this is the P&amp;L we would actually have made.
+      Every combination of wallets, timing, the maker's stake, the YES price and the number of legs.
+      Of the <b class="num" data-draw="lbs-n" data-source="lbs_count">—</b> rules with enough test-week copies (30 or more, on 20 or more combos),
+      <b class="num" data-draw="lbs-k" data-source="lbs_count">—</b> have a test-week 95% interval above zero; about <b class="num" data-draw="lbs-e" data-source="lbs_count">—</b> would by luck.</p>
+    <div class="controls" style="position:static;border:0;padding:0">
+      <label for="c-lbssport">Sport<select class="dash-select" id="c-lbssport"><option value="nfl">NFL</option><option value="nba">NBA</option></select></label>
+      <label for="c-lbstime">When placed<select class="dash-select" id="c-lbstime"><option value="pregame">Pregame</option><option value="pregame + stoppages">Pregame + stoppages</option></select></label>
+      <label for="c-lbssort">Rank by<select class="dash-select" id="c-lbssort"><option value="test_ret">Test-week return</option><option value="test_pnl">Test-week P&amp;L</option><option value="sel_ret">Selection-week return (picked blind)</option></select></label>
+      <label for="c-lbswal">Wallets<select class="dash-select" id="c-lbswal"><option value="all">All groups</option><option value="top 2">Top 2</option><option value="top 5">Top 5</option><option value="top 15">Top 15</option>
+        <option value="rolling top 5">Rolling top 5</option><option value="other makers">Other makers</option><option value="every maker">Every maker</option></select></label>
+    </div>
+    <div class="tablewrap">
+      <table id="lbs" data-source="leaderboard_sized" data-row-key="id">
+        <thead><tr><th data-field="wallets">Wallets</th><th data-field="stake">Maker stake</th><th data-field="price">YES price</th><th data-field="legs">Legs</th>
+          <th class="r" data-field="sel_ret">Selection weeks</th><th class="r" data-field="test_ret">Test weeks</th><th class="r" data-field="test_lo">95% low</th><th class="r" data-field="test_hi">95% high</th>
+          <th class="r" data-field="test_pnl">Test P&amp;L</th><th class="r" data-field="test_risk">Risked</th><th class="r" data-field="test_copies">Copies</th><th class="r" data-field="test_combos">Combos</th>
+          <th class="r" data-field="test_top5_share">From 5 biggest fills</th><th class="r" data-field="test_top_req_share">From top bettor</th></tr></thead>
+        <tbody data-draw="lbs"></tbody>
+      </table>
+    </div>
+    <p class="muted">Top 25 rules with enough test copies. Selection weeks: NFL 1-3, NBA 1-2; test weeks: NFL 4-9, NBA 3-4. Bold rows: 95% interval above zero.
+      The last two columns show how much of the test P&amp;L came from the five largest fills and from the single biggest bettor; near or above 100% means a handful of trades carried the result.
+      Ranking by selection weeks shows what we would have picked without hindsight.</p>
+    <div class="card" id="sw-card">
+      <h3>Week by week: NFL top-5 makers, pregame, maker stake $100-500, at the maker's size</h3>
+      <div class="chart" id="sw" data-draw="sw" data-source="strategy_weekly" role="img" aria-label="Weekly return and money at risk for NFL top-5 makers, pregame, maker stake $100-500"></div>
+      <p class="muted">Bars: the week's return (P&amp;L over money at risk); the label under each week is the money at risk. Shaded weeks 1-3 are where the 5 wallets were picked.
+        Week 10 is the live paper trade (only the requests our watcher saw). Copyable fills fell from 20-46 a week early on to 2-8 by weeks 7-9.</p>
+    </div>
+  </section>
+
+  <section id="best-sec">
+    <h2>Best strategies, counted fairly: equal stake on every copy</h2>
+    <p data-read lang="en">Every copy rule we can define (sport, wallets, when the trade was placed, and one filter on the maker's stake, the YES price or the number of legs), each copy counted the same, real fills only.
+      Of the <b class="num" data-draw="lb-n" data-source="lb_count">—</b> rules with enough test-week copies (50 or more, on 30 or more combos),
+      <b class="num" data-draw="lb-k" data-source="lb_count">—</b> have a test-week 95% interval above zero; about
+      <b class="num" data-draw="lb-e" data-source="lb_count">—</b> would by luck alone, and many rules overlap, so treat the top of this list as leads to test, not results.</p>
+    <div class="controls" style="position:static;border:0;padding:0">
+      <label for="c-lbsport">Sport<select class="dash-select" id="c-lbsport"><option value="all">NFL and NBA</option><option value="nfl">NFL</option><option value="nba">NBA</option></select></label>
+      <label for="c-lbtime">When placed<select class="dash-select" id="c-lbtime"><option value="pregame">Pregame</option><option value="halftime">Halftime</option><option value="pregame + stoppages">Pregame + stoppages</option></select></label>
+      <label for="c-lbmin">Rules shown<select class="dash-select" id="c-lbmin"><option value="enough">Enough copies only</option><option value="all">All, even thin ones</option></select></label>
+    </div>
+    <div class="tablewrap">
+      <table id="lb" data-source="leaderboard" data-row-key="id">
+        <thead><tr><th data-field="sport">Sport</th><th data-field="wallets">Wallets</th><th data-field="value">Filter</th>
+          <th class="r" data-field="sel_ret">Selection weeks</th><th class="r" data-field="test_ret">Test weeks</th><th class="r" data-field="test_lo">95% low</th><th class="r" data-field="test_hi">95% high</th>
+          <th class="r" data-field="test_copies">Copies</th><th class="r" data-field="test_combos">Combos</th><th class="r" data-field="test_weeks_up">Weeks up</th><th class="r" data-field="test_weighted">Weighted by size</th></tr></thead>
+        <tbody data-draw="lb"></tbody>
+      </table>
+    </div>
+    <p class="muted">Ranked by test-week return (NFL weeks 4-9, NBA weeks 3-4); top 25 shown. Selection weeks: NFL 1-3, NBA 1-2 (rolling top 5 has none). Bold rows: 95% interval above zero.
+      "Weighted by size" is the return the charts further down show, where big fills count more; it can flatter a rule that a few large trades carry.</p>
+  </section>
+
+  <section id="vijay-sec">
+    <h2>Vijay's strategy: copy $500+ NFL maker trades</h2>
+    <p data-read lang="en">When a maker sells YES on an all-NFL combo before kickoff with at least $500 at risk, quote the same combo at the same price P to the next bettor who asks before kickoff,
+      and count it only if P beats every maker who filled that request. Sizing on a $1,000 bankroll: 4% of equity per ticket, at most 50% of the week's starting equity in new risk,
+      50% of equity open, 25% on one slate; no new risk after a 15% weekly loss, stakes halved 15% below the peak, and a permanent stop at $600.</p>
+    <div class="kpis">
+      <div class="card kpi"><span class="muted">$1,000 book, NFL weeks 1-9</span><span class="v" data-draw="v-final" data-source="vijay_book" data-field="bankroll" data-where="id=total">—</span></div>
+      <div class="card kpi"><span class="muted">Tickets taken of signals</span><span class="v"><span data-draw="v-taken" data-source="vijay_book" data-field="taken" data-where="id=total">—</span> of <span data-draw="v-sig" data-source="vijay_book" data-field="signals" data-where="id=total">—</span></span></div>
+      <div class="card kpi"><span class="muted">Largest drop from a peak</span><span class="v" data-draw="v-dd" data-source="vijay_book" data-field="max_drawdown" data-where="id=total">—</span></div>
+      <div class="card kpi"><span class="muted">Worst week</span><span class="v" data-draw="v-worst" data-source="vijay_book" data-field="worst_week" data-where="id=total">—</span></div>
+    </div>
+    <div class="card"><h3>Weekly P&amp;L and bankroll</h3><div class="chart" id="vijay-book" data-draw="vijay-book" data-source="vijay_book" role="img" aria-label="Weekly profit and bankroll of Vijay's $1,000 book"></div></div>
+    <p class="muted">Without a bankroll limit (every signal's first winnable request, at full size), the
+      <span class="num" data-draw="v-pool-n" data-source="vijay_pool" data-field="fills" data-where="id=total">—</span> fills put up
+      <span class="num" data-draw="v-pool-posted" data-source="vijay_pool" data-field="posted" data-where="id=total">—</span> and made
+      <span class="num" data-draw="v-pool-pnl" data-source="vijay_pool" data-field="pnl" data-where="id=total">—</span>
+      (<span class="num" data-draw="v-pool-w" data-source="vijay_pool" data-field="wins" data-where="id=total">—</span> won,
+      <span class="num" data-draw="v-pool-l" data-source="vijay_pool" data-field="losses" data-where="id=total">—</span> lost).
+      Rerun here with Vijay's code, unchanged, on our chain data through Nov 10 (NFL weeks 1-9); it matches his figures from before his Nov 16 rebuild.</p>
+    <h3>Reported by Vijay on Nov 16, not rerun here</h3>
+    <div class="tablewrap">
+      <table id="vijay-rep" data-source="vijay_reported" data-row-key="id">
+        <thead><tr><th data-field="test">Test</th><th data-field="variant">Variant</th><th class="r" data-field="settled">Settled</th><th class="r" data-field="posted">Posted</th>
+          <th class="r" data-field="pnl">P&amp;L</th><th class="r" data-field="roi">Return</th><th class="r" data-field="won_lost">Won / lost</th><th class="r" data-field="median_p">Median P</th><th data-field="open">Open</th></tr></thead>
+        <tbody data-draw="vijay-rep"></tbody>
+      </table>
+    </div>
+    <p class="muted">Polymarket US numbers are a dry-run replay: the bot sent no quotes. They cover only the 84 combos the bot logged, and every settled combo resolved NO, so they show premium collected, not how often a combo hits.
+      His rebuilt international data adds week 10: 4 fills, 3 lost. These rows are copied from his handoff because his week-10 replay script and data snapshot aren't pushed to GitHub yet.</p>
+  </section>
+
+  <div class="controls" id="controls">
+    <label for="c-sport">Sport<select class="dash-select" id="c-sport"><option value="nfl">NFL</option><option value="nba">NBA</option></select></label>
+    <label for="c-timing">When placed<select class="dash-select" id="c-timing">
+      <option value="all idle">Pregame + stoppages</option><option value="pregame">Pregame</option><option value="any stoppage">Any stoppage</option>
+      <option value="halftime">Halftime</option><option value="quarter breaks">Quarter breaks</option><option value="two-minute warnings">Two-minute warnings (NFL)</option>
+      <option value="timeouts">Timeouts (NBA)</option><option value="live play">Live play</option></select></label>
+    <label for="c-size">Copied trade size<select class="dash-select" id="c-size">
+      <option value="all">Any size</option><option value="&lt;$100">Under $100</option><option value="$100-500">$100-500</option>
+      <option value="$500-1000">$500-1,000</option><option value="&gt;=$1000">$1,000 and up</option></select></label>
+    <label for="c-metric">Path shows<select class="dash-select" id="c-metric">
+      <option value="flat">$100 risked per copy</option><option value="size">Copying at the maker's size</option><option value="roi">Running return</option></select></label>
+  </div>
+
+  <section id="paths-sec">
+    <h2>Cumulative result by wallet group</h2>
+    <p class="muted">Shaded weeks are where the wallets were picked, so results there are flattering by construction. Rolling top 5 starts in the first test week. Click a group to hide it.</p>
+    <div class="legend" data-draw="legend"></div>
+    <div class="card"><div class="chart" id="paths" data-draw="paths" data-source="weekly" role="img" aria-label="Cumulative copy result by week for each wallet group"></div></div>
+  </section>
+
+  <section id="groups-sec">
+    <h2>Test-week return by wallet group, with 95% interval</h2>
+    <div class="card"><div class="chart" id="groups" data-draw="groups" data-source="summary" role="img" aria-label="Test-week return by wallet group with 95% intervals"></div></div>
+  </section>
+
+  <section id="heat-sec">
+    <h2>Where it works and where it doesn't (test weeks)</h2>
+    <p class="muted">Each cell is the pooled return; green makes money, red loses, stronger color is bigger. A bold border means the 95% interval clears zero. Pale text means fewer than 30 copies.</p>
+    <div class="two">
+      <div class="card"><h3>By when the trade was placed</h3><div class="chart" id="heat-timing" data-draw="heat-timing" data-source="summary" role="img" aria-label="Return by timing and wallet group"></div></div>
+      <div class="card"><h3>By size of the copied trade</h3><div class="chart" id="heat-size" data-draw="heat-size" data-source="summary" role="img" aria-label="Return by copied trade size and wallet group"></div></div>
+    </div>
+  </section>
+
+  <section id="bank-sec">
+    <h2>A $1,000 bankroll over the test weeks</h2>
+    <p class="muted">Stake a fixed share of equity on each copied fill, in time order, until 20% of the week's starting equity is committed (Vijay's weekly cap); held to settlement. Pregame + stoppages, any size.</p>
+    <label for="c-stake" class="muted" style="display:grid;gap:4px;max-width:220px">Stake per copy<select class="dash-select" id="c-stake"><option value="1% per copy">1% of equity</option><option value="5% per copy">5% of equity (Vijay's policy)</option></select></label>
+    <div class="card"><div class="chart" id="bank" data-draw="bank" data-source="bankroll" role="img" aria-label="Bankroll paths by wallet group over test weeks"></div></div>
+  </section>
+
+  <section id="persist-sec">
+    <h2>Does a good selection-week result predict a good test-week result?</h2>
+    <p class="muted">Every scenario with at least 30 real-fill copies in both periods (rolling top 5 excluded). Points on the dashed line did equally well in both.
+      Rank correlation: <b class="num" data-draw="rho" data-source="persistence">—</b> across <b class="num" data-draw="rho-n" data-source="persistence">—</b> scenarios.</p>
+    <div class="card"><div class="chart" id="persist" data-draw="persist" data-source="summary" role="img" aria-label="Selection-week return against test-week return for every scenario"></div></div>
+  </section>
+
+  <section id="fill-sec">
+    <h2>How often a copier would really get filled</h2>
+    <p class="muted">Share of the makers' fills followed by a later request where our quote at their price would have been taken (test weeks, current sport and trade size).</p>
+    <div class="card"><div class="chart" id="fillrate" data-draw="fillrate" data-source="summary" role="img" aria-label="Real-fill rate by timing for each wallet group"></div></div>
+  </section>
+
+  <section id="board-sec">
+    <h2>Scenario leaderboard (test weeks)</h2>
+    <p class="muted">All sports, timings and sizes (real fills only), ranked by return. Only scenarios with enough copies are listed; "thin" marks fewer than 100.</p>
+    <label for="c-min" class="muted" style="display:grid;gap:4px;max-width:220px">Minimum copies<select class="dash-select" id="c-min"><option value="30">30</option><option value="100" selected>100</option><option value="500">500</option></select></label>
+    <div class="tablewrap">
+      <table id="board" data-source="summary" data-row-key="id,period">
+        <thead><tr><th data-field="sport">Sport</th><th data-field="wallets">Wallets</th><th data-field="timing">When</th><th data-field="size">Size</th>
+          <th class="r" data-field="copies">Copies</th><th class="r" data-field="roi_cap">Return</th><th class="r" data-field="roi_lo">95% low</th><th class="r" data-field="roi_hi">95% high</th><th class="r" data-field="pnl">P&amp;L at maker size</th><th data-field="days">Days</th></tr></thead>
+        <tbody data-draw="board"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="filters-sec">
+    <h2>Which trades to copy? Picked on NFL weeks 1-3, checked on weeks 4-9</h2>
+    <p data-read lang="en">One filter at a time on every real-fill copy (any maker, pregame or halftime, $100 risked each). Of the
+      <b class="num" data-draw="f-picked" data-source="filter_holdout" data-field="picked" data-row="0">—</b> groups whose 95% interval was above zero on weeks 1-3,
+      <b class="num" data-draw="f-held" data-source="filter_holdout" data-field="held" data-row="0">—</b> were still positive on weeks 4-9 and
+      <b class="num" data-draw="f-sig" data-source="filter_holdout" data-field="held_ci" data-row="0">—</b> still had their interval above zero.
+      Copying every fill went from <b class="num" data-draw="f-all-pick" data-source="filters" data-field="pick_ret" data-where="id=all%7Call">—</b>
+      to <b class="num" data-draw="f-all-test" data-source="filters" data-field="test_ret" data-where="id=all%7Call">—</b>.</p>
+    <p class="muted">Hollow dot: weeks 1-3 (where the filter was chosen). Filled dot and bar: weeks 4-9 with its 95% interval (game days resampled). Green or red only when the interval clears zero.</p>
+    <label for="c-filter" class="muted" style="display:grid;gap:4px;max-width:280px">Show<select class="dash-select" id="c-filter">
+      <option value="picked">Groups that looked good on weeks 1-3</option><option value="Maker's stake">Maker's stake</option><option value="YES price">YES price</option>
+      <option value="Legs">Legs</option><option value="Price vs fair value">Price vs fair value</option><option value="Hours to last kickoff">Hours to last kickoff</option>
+      <option value="Wait for the later request">Wait for the later request</option><option value="Makers on the request">Makers on the request</option>
+      <option value="Maker's settled bets">Maker's settled bets</option><option value="Maker's ROI so far">Maker's ROI so far</option><option value="Requester's record">Requester's record</option>
+      <option value="Same game?">Same game?</option><option value="Player props?">Player props?</option><option value="Wallet">Wallet (top 15 or not)</option><option value="When placed">When placed</option></select></label>
+    <div class="card"><div class="chart" id="filters" data-draw="filters" data-source="filters" role="img" aria-label="Return on weeks 1-3 and weeks 4-9 for each copy filter"></div></div>
+    <p class="muted">Trying several picking windows is itself a way to find a lucky number; the weeks 1-5 / 6-9 split gave the same answer.</p>
+  </section>
+
+  <section id="big-sec">
+    <h2>Copy every big maker trade: sizing rules on a $10,000 bankroll</h2>
+    <p class="muted">No wallet picking: every maker fill with at least the chosen amount at risk, pregame or halftime, real fills only, at most 20% of the week's starting equity committed. Uses the sport chosen above; all weeks count as out of sample.</p>
+    <label for="c-minrisk" class="muted" style="display:grid;gap:4px;max-width:220px">Copy maker trades of<select class="dash-select" id="c-minrisk"><option value="500">$500 and up</option><option value="1000" selected>$1,000 and up</option></select></label>
+    <div class="card"><div class="chart" id="big" data-draw="big" data-source="big_trades" role="img" aria-label="Final return of each sizing rule for copying big maker trades"></div></div>
+  </section>
+
+  <section id="paper-sec">
+    <h2>Live paper trades</h2>
+    <p data-read lang="en">Rules frozen and committed before each window; nothing was sent to Polymarket. Over the week-10 weekend, with the weekly cap, copying every maker returned
+      <b class="num" data-draw="p-all" data-source="paper_books" data-field="ret_per_risk" data-where="id=paper_2026-11-15_NFL_week10%7Cevery_maker%7Ccap">—</b>
+      per dollar risked, long-shot sells <b class="num" data-draw="p-long" data-source="paper_books" data-field="ret_per_risk" data-where="id=paper_2026-11-15_NFL_week10%7Clongshot_lt10c%7Ccap">—</b>
+      and the top 15 <b class="num" data-draw="p-top15" data-source="paper_books" data-field="ret_per_risk" data-where="id=paper_2026-11-15_NFL_week10%7Ctop15%7Ccap">—</b>.
+      Fills on the same combo and the same few games move together, so this is a handful of game outcomes, not hundreds of bets.</p>
+    <label for="c-cap" class="muted" style="display:grid;gap:4px;max-width:280px">Sizing<select class="dash-select" id="c-cap"><option value="cap">With the 20% weekly cap (frozen rule)</option><option value="nocap">No cap: every paper fill at the flat stake</option></select></label>
+    <div class="tablewrap">
+      <table id="paper" data-source="paper_books" data-row-key="id">
+        <thead><tr><th data-field="trade">Paper trade</th><th data-field="book">Book</th><th class="r" data-field="signals">Maker fills seen</th><th class="r" data-field="paper_fills">Paper fills</th>
+          <th class="r" data-field="staked_settled">Risked (settled)</th><th class="r" data-field="pnl">P&amp;L</th><th class="r" data-field="ret_per_risk">Return</th><th class="r" data-field="won">Won</th><th class="r" data-field="staked_open">Still open</th></tr></thead>
+        <tbody data-draw="paper"></tbody>
+      </table>
+    </div>
+    <p class="muted">Thursday: $10 risked per paper fill on $1,000. Week 10: $50 risked per paper fill on $10,000. A fill never risks more than the later request had room for. All paper fills were pregame: halftime trades never got a later request before play resumed.</p>
+  </section>
+
+  <section id="risk-sec">
+    <h2>Do risk limits help?</h2>
+    <p data-read lang="en">Three limits on top of the paper-trade rule ($10,000 bankroll, 0.5% risked per copy, 20% weekly cap): copy each combo once,
+      at most 3% of equity on any one game per week, and no new copies once the week's settled losses pass 10%. On the week-10 paper trade, copying every maker
+      would have returned <b class="num" data-draw="r-base" data-source="risk_limits" data-field="bankroll_return" data-where="id=paper%7Cevery_maker%7Cbase">—</b>
+      on the bankroll without them and <b class="num" data-draw="r-all" data-source="risk_limits" data-field="bankroll_return" data-where="id=paper%7Cevery_maker%7Call_three">—</b>
+      with all three, because it would have placed fewer bets: the return per dollar risked got no better.</p>
+    <div class="controls" style="position:static;border:0;padding:0">
+      <label for="c-rset">Test<select class="dash-select" id="c-rset"><option value="backtest">Backtest: NFL weeks 4-9</option><option value="paper">Week-10 paper trade (scored after the fact)</option></select></label>
+      <label for="c-rbook">Book<select class="dash-select" id="c-rbook"><option value="every_maker">Every maker</option><option value="top15">Top 15</option><option value="top2">Top 2 (Vijay's)</option>
+        <option value="longshot_lt10c">Long-shot sells (&lt;10c)</option><option value="legs_8plus">8+ legs</option><option value="stake_500plus">$500+ maker stakes</option><option value="stake_1000plus">$1,000+ maker stakes</option></select></label>
+    </div>
+    <div class="card"><div class="chart" id="risk" data-draw="risk" data-source="risk_limits" role="img" aria-label="Bankroll return and largest drop for each set of risk limits"></div></div>
+    <p class="muted">Bars: return on the $10,000 bankroll over the test. Right: return per dollar risked, largest drop from a peak, and copies taken. The loss stop never triggers: the weekly cap is used up before kickoff, so no losses have settled yet when the money goes in. With the weekly cap, a limit that skips a copy frees room for a later one, so the backtest swings both ways.</p>
+  </section>
+
+  <details id="picked-sec">
+    <summary>The 15 wallets picked on early weeks, per sport</summary>
+    <div class="tablewrap">
+      <table data-source="picked" data-row-key="sport,rank">
+        <thead><tr><th data-field="sport">Sport</th><th class="r" data-field="rank">Rank</th><th data-field="maker">Wallet</th></tr></thead>
+        <tbody data-draw="picked"></tbody>
+      </table>
+    </div>
+  </details>
+</div>
+
+<script>
+  // shared state and helpers
+  window.SX = { sport: 'nfl', fill: 'secondary', timing: 'all idle', size: 'all', metric: 'flat', stake: '1% per copy', min: 100, hidden: new Set() };
+  window.SX.groups = ['top 2', 'top 5', 'top 15', 'rolling top 5', 'other makers', 'every maker'];
+  window.SX.timings = [['pregame', 'Pregame'], ['halftime', 'Halftime'], ['quarter breaks', 'Quarter breaks'], ['two-minute warnings', '2-min warnings'], ['timeouts', 'Timeouts'], ['any stoppage', 'Any stoppage'], ['live play', 'Live play'], ['all idle', 'Pregame + stoppages']];
+  window.SX.sizes = [['<$100', 'Under $100'], ['$100-500', '$100-500'], ['$500-1000', '$500-1,000'], ['>=$1000', '$1,000+'], ['all', 'Any size']];
+  window.SX.color = (g) => dash.colors[window.SX.groups.indexOf(g) % dash.colors.length];
+  window.SX.pct = (v) => (v == null || v === '' || isNaN(+v)) ? '—' : `${+v >= 0 ? '+' : ''}${(100 * +v).toFixed(1)}%`;
+  window.SX.usd = (v) => (v == null || isNaN(+v)) ? '—' : `${+v < 0 ? '−' : ''}$${d3.format(',.0f')(Math.abs(+v))}`;
+  window.SX.num = (v) => (v === '' || v == null) ? null : +v;
+  window.SX.id = (o) => `${o.sport}|${o.wallets}|${o.fill}|${o.timing}|${o.size}`;
+  window.SX.ok = (el, ...ids) => {
+    const bad = ids.map((i) => dash.data(i)).find((s) => s.status !== 'ok');
+    if (!bad) return true;
+    el.replaceChildren(document.createTextNode(bad.status === 'error' || bad.status === 'missing' ? 'Failed to load' : '—'));
+    return false;
+  };
+  window.SX.index = (rows) => { const m = new Map(); rows.forEach((r, i) => m.set(`${r.id}#${r.period}`, { ...r, _i: i })); return m; };
+  window.SX.tip = (box) => {
+    let t = box.querySelector(':scope > .tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; box.appendChild(t); }
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map(([k, v], i) => { const d = document.createElement('div');
+          if (i === 0) { const b = document.createElement('b'); b.textContent = k; d.appendChild(b); }
+          else { const s = document.createElement('span'); s.textContent = `${k} `; d.append(s, document.createTextNode(v)); } return d; }));
+        t.hidden = false;
+        const r = box.getBoundingClientRect(); let x = ev.clientX - r.left + 12; const y = ev.clientY - r.top + 12;
+        if (x + t.offsetWidth > r.width) x = Math.max(0, ev.clientX - r.left - t.offsetWidth - 12);
+        t.style.left = `${x}px`; t.style.top = `${y}px`;
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+  // spread end labels so none sit closer than `gap` px vertically
+  window.SX.dodge = (items, gap = 13, lo = -Infinity, hi = Infinity) => {
+    const o = items.slice().sort((a, b) => a.y - b.y);
+    for (let i = 1; i < o.length; i++) if (o[i].y - o[i - 1].y < gap) o[i].y = o[i - 1].y + gap;
+    const over = o.length ? o[o.length - 1].y - hi : 0;
+    if (over > 0) o.forEach((d) => { d.y -= over; });
+    for (let i = o.length - 2; i >= 0; i--) if (o[i + 1].y - o[i].y < gap) o[i].y = o[i + 1].y - gap;
+    o.forEach((d) => { d.y = Math.max(lo, d.y); });
+    return o;
+  };
+  window.SX.redraw = () => ['legend', 'paths', 'groups', 'heat-timing', 'heat-size', 'bank', 'fillrate', 'board', 'big'].forEach((n) => dash.draw(n));
+</script>
+
+<script>
+  // controls: listen, keep state, redraw
+  const bind = (id, key, conv = (v) => v) => document.querySelectorAll(`#${id}`).forEach((el) => {
+    el.value = String(window.SX[key]);
+    el.addEventListener('change', () => { window.SX[key] = conv(el.value); window.SX.redraw(); });
+  });
+  bind('c-sport', 'sport'); bind('c-timing', 'timing'); bind('c-size', 'size'); bind('c-metric', 'metric');
+  bind('c-stake', 'stake'); bind('c-min', 'min', Number);
+</script>
+
+<script>
+  dash.calc('persistence', {
+    title: 'Selection vs test rank correlation',
+    description: 'Spearman correlation between selection-week and test-week pooled return, real-fill scenarios with 30+ copies in both periods (rolling top 5 excluded).',
+    inputs: ['summary'],
+    fn: (summary) => {
+      const sel = new Map(), out = [];
+      summary.forEach((r) => { if (r.fill === 'secondary' && r.period === 'selection' && +r.copies >= 30 && r.roi_cap !== '' && r.roi_cap != null) sel.set(r.id, +r.roi_cap); });
+      summary.forEach((r) => { if (r.fill === 'secondary' && r.period === 'test' && +r.copies >= 30 && sel.has(r.id) && r.roi_cap !== '' && r.roi_cap != null) out.push([sel.get(r.id), +r.roi_cap]); });
+      const rank = (a) => { const o = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]); const r = Array(a.length); o.forEach(([, i], k) => { r[i] = k; }); return r; };
+      if (out.length < 3) return [{ rho: null, n: out.length }];
+      const ra = rank(out.map((p) => p[0])), rb = rank(out.map((p) => p[1])), n = out.length, ma = d3.mean(ra), mb = d3.mean(rb);
+      const cov = d3.sum(ra.map((v, i) => (v - ma) * (rb[i] - mb))), va = d3.sum(ra.map((v) => (v - ma) ** 2)), vb = d3.sum(rb.map((v) => (v - mb) ** 2));
+      return [{ rho: cov / Math.sqrt(va * vb), n }];
+    },
+  });
+
+  const kpi = (name, id, field, fmt) => dash.draw(name, (el) => {
+    const s = dash.data('summary'); if (s.status !== 'ok') { el.textContent = '—'; return; }
+    const r = s.data.find((d) => d.id === id && d.period === 'test'); el.textContent = r ? fmt(r[field]) : '—';
+  });
+  kpi('k-top2', 'nfl|top 2|secondary|all idle|all', 'roi_cap', window.SX.pct);
+  kpi('k-top2n', 'nfl|top 2|secondary|all idle|all', 'copies', (v) => d3.format(',')(+v));
+  kpi('k-top15', 'nfl|top 15|secondary|all idle|all', 'roi_cap', window.SX.pct);
+  kpi('k-all', 'nfl|every maker|secondary|all idle|all', 'roi_cap', window.SX.pct);
+  dash.draw('rho', (el) => { const s = dash.data('persistence'); el.textContent = s.status === 'ok' && s.data && s.data[0].rho != null ? (s.data[0].rho >= 0 ? '+' : '') + s.data[0].rho.toFixed(2) : '—'; });
+  dash.draw('rho-n', (el) => { const s = dash.data('persistence'); el.textContent = s.status === 'ok' && s.data ? String(s.data[0].n) : '—'; });
+
+  dash.draw('legend', (el) => {
+    const S = window.SX;
+    el.replaceChildren(...S.groups.map((g) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = S.hidden.has(g) ? 'off' : '';
+      b.setAttribute('aria-pressed', String(!S.hidden.has(g)));
+      const i = document.createElement('i'); i.style.background = S.color(g); b.append(i, document.createTextNode(g));
+      b.addEventListener('click', () => { S.hidden.has(g) ? S.hidden.delete(g) : S.hidden.add(g); dash.draw('legend'); dash.draw('paths'); });
+      return b;
+    }));
+  });
+
+  dash.draw('paths', (el) => {
+    const S = window.SX; if (!S.ok(el, 'weekly')) return;
+    const wk = dash.data('weekly').data;
+    const by = new Map(); wk.forEach((r, i) => { if (!by.has(r.id)) by.set(r.id, []); by.get(r.id).push({ ...r, _i: i }); });
+    const series = S.groups.filter((g) => !S.hidden.has(g)).map((g) => {
+      const rows = (by.get(S.id({ ...S, wallets: g })) || []).map((r) => ({ ...r, week: +r.week, pnl: +r.pnl, risk: +r.risk, flat: +r.flat100, copies: +r.copies })).sort((a, b) => a.week - b.week);
+      let cp = 0, cr = 0, cf = 0, cn = 0;
+      return { g, pts: rows.map((r) => { cp += r.pnl; cr += r.risk; cf += r.flat; cn += r.copies;
+        return { ...r, cum: S.metric === 'flat' ? cf : S.metric === 'size' ? cp : (cr > 0 ? cp / cr : null), cn, cp, cr, cf }; }).filter((p) => p.cum != null) };
+    }).filter((s) => s.pts.length);
+    const W = Math.max(300, el.clientWidth), H = Math.max(240, Math.min(380, W * 0.5)), m = { t: 18, r: 70, b: 30, l: 64 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    if (!series.length) { svg.append('text').attr('x', W / 2).attr('y', H / 2).attr('text-anchor', 'middle').text('No copies for this combination'); return; }
+    const weeks = [...new Set(series.flatMap((s) => s.pts.map((p) => p.week)))].sort((a, b) => a - b);
+    const x = d3.scalePoint().domain(weeks).range([m.l + 8, W - m.r - 8]);
+    const vals = series.flatMap((s) => s.pts.map((p) => p.cum)).concat([0]);
+    const y = d3.scaleLinear().domain(d3.extent(vals)).nice().range([H - m.b, m.t]);
+    const fmt = S.metric === 'roi' ? d3.format('+.0%') : (v) => S.usd(v);
+    const sel = series.flatMap((s) => s.pts).filter((p) => p.period === 'selection').map((p) => p.week);
+    if (sel.length) {
+      const xe = x(d3.max(sel)) + x.step() / 2;
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', Math.max(0, xe - m.l)).attr('height', H - m.b - m.t).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.55);
+      svg.append('text').attr('x', m.l + 6).attr('y', m.t + 12).text('wallets picked here');
+    }
+    svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((w) => `Wk ${w}`).tickSizeOuter(0));
+    const field = S.metric === 'flat' ? 'flat100' : S.metric === 'size' ? 'pnl' : 'pnl';
+    series.forEach((s) => {
+      svg.append('path').datum(s.pts).attr('d', d3.line().x((p) => x(p.week)).y((p) => y(p.cum))).style('fill', 'none').style('stroke', S.color(s.g)).attr('stroke-width', 2.25);
+      svg.append('g').selectAll('circle').data(s.pts).join('circle').attr('cx', (p) => x(p.week)).attr('cy', (p) => y(p.cum)).attr('r', 3)
+        .style('fill', S.color(s.g)).attr('data-source', 'weekly').attr('data-field', field).attr('data-row', (p) => String(p._i));
+    });
+    S.dodge(series.map((s) => { const last = s.pts[s.pts.length - 1]; return { s, last, y: y(last.cum) }; }), 13, m.t + 6, H - m.b - 14)
+      .forEach(({ s, last, y: ly }) => svg.append('text').attr('x', x(last.week) + 8).attr('y', ly + 4).style('fill', S.color(s.g)).text(fmt(last.cum)));
+    const tip = S.tip(el);
+    svg.append('g').selectAll('rect').data(weeks).join('rect').attr('x', (w) => x(w) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', H - m.b - m.t).style('fill', 'transparent')
+      .on('mousemove', (ev, w) => tip.show(ev, [[`Week ${w}`], ...series.map((s) => { const p = s.pts.find((q) => q.week === w);
+        return [s.g, p ? `${fmt(p.cum)} (${d3.format(',')(p.cn)} copies so far)` : 'no copies']; })]))
+      .on('mouseleave', () => tip.hide());
+  });
+
+  // forest of groups for current filters, test period
+  dash.draw('groups', (el) => {
+    const S = window.SX; if (!S.ok(el, 'summary')) return;
+    const ix = S.index(dash.data('summary').data);
+    const rows = S.groups.map((g) => ix.get(`${S.id({ ...S, wallets: g })}#test`)).filter(Boolean).map((r) => ({ ...r, roi: S.num(r.roi_cap), lo: S.num(r.roi_lo), hi: S.num(r.roi_hi) })).filter((r) => r.roi != null);
+    const W = Math.max(300, el.clientWidth), rowH = 30, narrow = W < 520, left = narrow ? 8 : 150, right = 120, H = 16 + rows.length * (rowH + (narrow ? 16 : 0)) + 30;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    if (!rows.length) { svg.append('text').attr('x', W / 2).attr('y', 40).attr('text-anchor', 'middle').text('No copies for this combination'); return; }
+    const all = rows.flatMap((r) => [r.roi, r.lo, r.hi]).filter((v) => v != null && isFinite(v)).concat([0]);
+    const x = d3.scaleLinear().domain([Math.max(-1, d3.min(all)), Math.min(3, d3.max(all))]).nice().range([left, W - right]);
+    const [d0, d1] = x.domain();
+    svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(5)).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 8).attr('y2', H - 26);
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 8).attr('y2', H - 26);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 26})`).call(d3.axisBottom(x).ticks(5).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    rows.forEach((r, k) => {
+      const yy = 20 + k * (rowH + (narrow ? 16 : 0)) + (narrow ? 14 : 0);
+      const g = svg.append('g').attr('data-source', 'summary').attr('data-field', 'roi_cap').attr('data-row', String(r._i));
+      const c = r.lo != null && r.lo > 0 ? 'var(--color-ok)' : r.hi != null && r.hi < 0 ? 'var(--color-bad)' : S.color(r.wallets);
+      if (narrow) g.append('text').attr('class', 'lab').attr('x', 8).attr('y', yy - 12).text(r.wallets);
+      else g.append('text').attr('class', 'lab').attr('x', left - 10).attr('y', yy + 4).attr('text-anchor', 'end').text(r.wallets);
+      if (r.lo != null && r.hi != null) g.append('line').attr('x1', x(Math.max(d0, r.lo))).attr('x2', x(Math.min(d1, r.hi))).attr('y1', yy).attr('y2', yy).style('stroke', c).attr('stroke-width', 3).attr('stroke-linecap', 'round');
+      g.append('circle').attr('cx', x(Math.max(d0, Math.min(d1, r.roi)))).attr('cy', yy).attr('r', 5.5).style('fill', c).style('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+      g.append('text').attr('x', W - right + 8).attr('y', yy + 4).text(`${S.pct(r.roi)} · ${d3.format(',')(+r.copies)} copies`);
+      g.append('rect').attr('x', 0).attr('y', yy - rowH / 2).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[r.wallets], ['Return', S.pct(r.roi)], ['95% interval', `${S.pct(r.lo)} to ${S.pct(r.hi)}`], ['Copies', d3.format(',')(+r.copies)],
+          ['Real-fill rate', r.fill_rate === '' ? '—' : S.pct(r.fill_rate).replace('+', '')], ['Wallets copied', r.wallets_n], ['Game days', r.days], ['P&L at maker size', S.usd(r.pnl)], ['$100 per copy', S.usd(r.flat100)]]))
+        .on('mouseleave', () => tip.hide());
+    });
+  });
+
+  // heatmap helper
+  window.SX.heat = (el, rowsDef, key, fixed) => {
+    const S = window.SX; if (!S.ok(el, 'summary')) return;
+    const ix = S.index(dash.data('summary').data);
+    const cols = S.groups, W = Math.max(300, el.clientWidth), narrow = W < 520;
+    const left = narrow ? 92 : 128, top = 30, cw = (W - left - 4) / cols.length, ch = 34, H = top + rowsDef.length * ch + 6;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const short = { 'top 2': 'top 2', 'top 5': 'top 5', 'top 15': 'top 15', 'rolling top 5': 'rolling', 'other makers': 'others', 'every maker': 'all' };
+    cols.forEach((g, j) => svg.append('text').attr('x', left + j * cw + cw / 2).attr('y', top - 8).attr('text-anchor', 'middle').text(cw < 80 ? short[g] : g));
+    const tip = S.tip(el);
+    rowsDef.forEach(([val, label], i) => {
+      svg.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', top + i * ch + ch / 2 + 4).attr('text-anchor', 'end').text(label);
+      cols.forEach((g, j) => {
+        const r = ix.get(`${S.id({ ...S, ...fixed, wallets: g, [key]: val })}#test`);
+        const gx = left + j * cw, gy = top + i * ch;
+        const cell = svg.append('g');
+        const roi = r ? S.num(r.roi_cap) : null, lo = r ? S.num(r.roi_lo) : null, hi = r ? S.num(r.roi_hi) : null, n = r ? +r.copies : 0;
+        if (r) cell.attr('data-source', 'summary').attr('data-field', 'roi_cap').attr('data-row', String(r._i));
+        const sig = (lo != null && lo > 0) || (hi != null && hi < 0);
+        cell.append('rect').attr('x', gx + 1).attr('y', gy + 1).attr('width', cw - 2).attr('height', ch - 2).attr('rx', 3)
+          .style('fill', roi == null ? 'var(--cds-chart-grid)' : roi >= 0 ? 'var(--color-ok)' : 'var(--color-bad)')
+          .style('fill-opacity', roi == null ? 0.4 : 0.12 + 0.7 * Math.min(1, Math.abs(roi) / 0.5))
+          .style('stroke', sig ? 'var(--color-fg)' : 'none').attr('stroke-width', sig ? 2 : 0);
+        cell.append('text').attr('class', 'cell-t').attr('x', gx + cw / 2).attr('y', gy + ch / 2 + 4).attr('text-anchor', 'middle')
+          .style('opacity', n >= 30 ? 1 : 0.45).text(roi == null ? '·' : (cw < 58 ? `${Math.round(100 * roi)}%` : S.pct(roi)));
+        cell.append('rect').attr('x', gx).attr('y', gy).attr('width', cw).attr('height', ch).style('fill', 'transparent')
+          .on('mousemove', (ev) => tip.show(ev, [[`${g} · ${label}`], ['Return', S.pct(roi)], ['95% interval', `${S.pct(lo)} to ${S.pct(hi)}`], ['Copies', d3.format(',')(n)],
+            ['P&L at maker size', r ? S.usd(r.pnl) : '—']]))
+          .on('mouseleave', () => tip.hide());
+      });
+    });
+  };
+  dash.draw('heat-timing', (el) => window.SX.heat(el, window.SX.timings.filter(([v]) => !(window.SX.sport === 'nfl' && v === 'timeouts') && !(window.SX.sport === 'nba' && v === 'two-minute warnings')), 'timing', {}));
+  dash.draw('heat-size', (el) => window.SX.heat(el, window.SX.sizes, 'size', {}));
+
+  dash.draw('bank', (el) => {
+    const S = window.SX; if (!S.ok(el, 'bankroll')) return;
+    const rows = dash.data('bankroll').data.map((r, i) => ({ ...r, _i: i, week: +r.week, equity: +r.equity, trades: +r.trades }))
+      .filter((r) => r.sport === S.sport && r.fill === S.fill && r.stake === S.stake);
+    const W = Math.max(300, el.clientWidth), H = Math.max(220, Math.min(340, W * 0.45)), m = { t: 16, r: 70, b: 30, l: 64 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    if (!rows.length) { svg.append('text').attr('x', W / 2).attr('y', H / 2).attr('text-anchor', 'middle').text('No bankroll path for this combination'); return; }
+    const weeks = [...new Set(rows.map((r) => r.week))].sort((a, b) => a - b);
+    const start = weeks[0] - 1, xs = [start, ...weeks];
+    const x = d3.scalePoint().domain(xs).range([m.l + 8, W - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent(rows.map((r) => r.equity).concat([1000]))).nice().range([H - m.b, m.t]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(1000)).attr('y2', y(1000));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => S.usd(v)).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((w) => w === start ? 'Start' : `Wk ${w}`).tickSizeOuter(0));
+    const tip = S.tip(el), ends = [];
+    S.groups.forEach((g) => {
+      const pts = [{ week: start, equity: 1000, trades: 0 }, ...rows.filter((r) => r.wallets === g).sort((a, b) => a.week - b.week)];
+      if (pts.length < 2) return;
+      svg.append('path').datum(pts).attr('d', d3.line().x((p) => x(p.week)).y((p) => y(p.equity))).style('fill', 'none').style('stroke', S.color(g)).attr('stroke-width', 2.25);
+      svg.append('g').selectAll('circle').data(pts.slice(1)).join('circle').attr('cx', (p) => x(p.week)).attr('cy', (p) => y(p.equity)).attr('r', 3).style('fill', S.color(g))
+        .attr('data-source', 'bankroll').attr('data-field', 'equity').attr('data-row', (p) => String(p._i))
+        .on('mousemove', (ev, p) => tip.show(ev, [[`${g}, week ${p.week}`], ['Equity', S.usd(p.equity)], ['Copies taken that week', String(p.trades)]]))
+        .on('mouseleave', () => tip.hide());
+      ends.push({ g, last: pts[pts.length - 1], y: y(pts[pts.length - 1].equity) });
+    });
+    S.dodge(ends, 13, m.t + 6, H - m.b - 14).forEach(({ g, last, y: ly }) => svg.append('text').attr('x', x(last.week) + 8).attr('y', ly + 4).style('fill', S.color(g)).text(S.usd(last.equity)));
+  });
+
+  dash.draw('persist', (el) => {
+    const S = window.SX; if (!S.ok(el, 'summary')) return;
+    const data = dash.data('summary').data, sel = new Map();
+    data.forEach((r) => { if (r.fill === 'secondary' && r.period === 'selection' && +r.copies >= 30 && r.roi_cap !== '' && r.roi_cap != null) sel.set(r.id, +r.roi_cap); });
+    const pts = []; data.forEach((r, i) => { if (r.fill === 'secondary' && r.period === 'test' && +r.copies >= 30 && sel.has(r.id) && r.roi_cap !== '' && r.roi_cap != null) pts.push({ ...r, _i: i, a: sel.get(r.id), b: +r.roi_cap }); });
+    const W = Math.max(300, el.clientWidth), H = Math.max(260, Math.min(420, W * 0.6)), m = { t: 12, r: 14, b: 40, l: 56 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const clip = (v) => Math.max(-1, Math.min(2, v));
+    const x = d3.scaleLinear().domain([-1, 2]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([-1, 2]).range([H - m.b, m.t]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(6)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b);
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('line').attr('x1', x(-1)).attr('y1', y(-1)).attr('x2', x(2)).attr('y2', y(2)).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    svg.append('text').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('Selection weeks →');
+    svg.append('text').attr('x', m.l + 4).attr('y', m.t + 10).text('↑ Test weeks');
+    const tip = S.tip(el);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(clip(p.a))).attr('cy', (p) => y(clip(p.b))).attr('r', 3.5)
+      .style('fill', dash.colors[0]).style('fill-opacity', 0.65)
+      .attr('data-source', 'summary').attr('data-field', 'roi_cap').attr('data-row', (p) => String(p._i))
+      .on('mousemove', (ev, p) => tip.show(ev, [[`${p.sport.toUpperCase()} · ${p.wallets}`], ['When', p.timing], ['Size', p.size],
+        ['Selection weeks', S.pct(p.a)], ['Test weeks', S.pct(p.b)], ['Test copies', d3.format(',')(+p.copies)]]))
+      .on('mouseleave', () => tip.hide());
+  });
+
+  dash.draw('fillrate', (el) => {
+    const S = window.SX; if (!S.ok(el, 'summary')) return;
+    const ix = S.index(dash.data('summary').data);
+    const tim = S.timings.filter(([v]) => !(S.sport === 'nfl' && v === 'timeouts') && !(S.sport === 'nba' && v === 'two-minute warnings'));
+    const gs = ['top 15', 'every maker'];
+    const W = Math.max(300, el.clientWidth), left = W < 520 ? 100 : 140, H = 10 + tim.length * gs.length * 19 / 0.75 + 54;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const y0 = d3.scaleBand().domain(tim.map((t) => t[0])).range([10, H - 44]).padding(0.25), y1 = d3.scaleBand().domain(gs).range([0, y0.bandwidth()]).padding(0.1);
+    const x = d3.scaleLinear().domain([0, 0.3]).range([left, W - 60]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(4)).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 10).attr('y2', H - 44);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 44})`).call(d3.axisBottom(x).ticks(4).tickFormat(d3.format('.0%')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    tim.forEach(([v, label]) => {
+      svg.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', y0(v) + y0.bandwidth() / 2 + 4).attr('text-anchor', 'end').text(label);
+      gs.forEach((g) => {
+        const r = ix.get(`${S.id({ ...S, fill: 'secondary', timing: v, wallets: g })}#test`);
+        if (!r || r.fill_rate === '' || r.fill_rate == null) return;
+        const fr = +r.fill_rate, yy = y0(v) + y1(g);
+        const b = svg.append('g').attr('data-source', 'summary').attr('data-field', 'fill_rate').attr('data-row', String(r._i));
+        b.append('rect').attr('x', left).attr('y', yy).attr('height', y1.bandwidth()).attr('width', Math.max(1, x(Math.min(0.3, fr)) - left)).style('fill', S.color(g)).attr('rx', 2);
+        b.append('text').attr('x', x(Math.min(0.3, fr)) + 5).attr('y', yy + y1.bandwidth() / 2 + 4).text(`${(100 * fr).toFixed(0)}% of ${d3.format(',')(+r.signals)}`);
+        b.append('rect').attr('x', 0).attr('y', yy).attr('width', W).attr('height', y1.bandwidth()).style('fill', 'transparent')
+          .on('mousemove', (ev) => tip.show(ev, [[`${g} · ${label}`], ['Real-fill rate', `${(100 * fr).toFixed(1)}%`], ['Maker fills (signals)', d3.format(',')(+r.signals)], ['Copies we would get', d3.format(',')(+r.copies)]]))
+          .on('mouseleave', () => tip.hide());
+      });
+    });
+    const lg = svg.append('g').attr('transform', `translate(${left},${H - 8})`);
+    gs.forEach((g, k) => { lg.append('rect').attr('x', k * 110).attr('y', -9).attr('width', 10).attr('height', 10).style('fill', S.color(g)); lg.append('text').attr('x', k * 110 + 14).attr('y', 0).text(g); });
+  });
+
+  dash.draw('board', (tb) => {
+    const S = window.SX, s = dash.data('summary');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    const rows = s.data.filter((r) => r.fill === 'secondary' && r.period === 'test' && +r.copies >= S.min && r.roi_cap !== '' && r.roi_cap != null).sort((a, b) => +b.roi_cap - +a.roi_cap).slice(0, 40);
+    const names = Object.fromEntries([...S.timings, ...S.sizes]);
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = `${encodeURIComponent(r.id)},${encodeURIComponent(r.period)}`;
+      const lo = S.num(r.roi_lo), hi = S.num(r.roi_hi);
+      [[r.sport.toUpperCase()], [r.wallets], [names[r.timing] || r.timing], [names[r.size] || r.size],
+        [d3.format(',')(+r.copies) + (+r.copies < 100 ? ' (thin)' : ''), +r.copies < 100 ? 'r flag' : 'r'], [S.pct(r.roi_cap), 'r'], [S.pct(lo), 'r'], [S.pct(hi), 'r'], [S.usd(r.pnl), 'r'], [r.days]]
+        .forEach(([v, c]) => { const td = document.createElement('td'); td.textContent = v; if (c) td.className = c; tr.appendChild(td); });
+      return tr;
+    }));
+  });
+
+  dash.draw('picked', (tb) => {
+    const s = dash.data('picked');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...s.data.map((r) => { const tr = document.createElement('tr');
+      [[r.sport.toUpperCase()], [r.rank, 'r'], [r.maker]].forEach(([v, c]) => { const td = document.createElement('td'); td.textContent = v; if (c) td.className = c; tr.appendChild(td); });
+      return tr; }));
+  });
+</script>
+
+<script>
+  // filters, big trades, paper trades
+  window.SX.filter = 'picked'; window.SX.cap = 'cap'; window.SX.minRisk = '1000';
+  document.querySelectorAll('#c-minrisk').forEach((el) => { el.value = window.SX.minRisk; el.addEventListener('change', () => { window.SX.minRisk = el.value; dash.draw('big'); }); });
+  document.querySelectorAll('#c-filter').forEach((el) => { el.value = window.SX.filter; el.addEventListener('change', () => { window.SX.filter = el.value; dash.draw('filters'); }); });
+  document.querySelectorAll('#c-cap').forEach((el) => { el.value = window.SX.cap; el.addEventListener('change', () => { window.SX.cap = el.value; dash.draw('paper'); }); });
+  window.SX.bookName = { top2: "Top 2 (Vijay's)", top15: 'Top 15', longshot_lt10c: 'Long-shot sells (<10c)', legs_8plus: '8+ legs', stake_500plus: '$500+ maker stakes', stake_1000plus: '$1,000+ maker stakes', every_maker: 'Every maker' };
+  window.SX.ruleName = { 'flat_0.25': 'Flat 0.25%', 'flat_0.5': 'Flat 0.5%', flat_1: 'Flat 1%', linear: 'Scale with size', sqrt: 'Square root of size', log: 'Log of size',
+    mirror: 'Mirror (5% of maker)', inverse: 'Inverse of size', odds_tilt: 'Less on long shots', share_week: "Share of maker's week", rel_size: "Vs maker's usual size" };
+
+  dash.calc('filter_holdout', {
+    title: 'Filters that held up',
+    description: 'Groups with 30+ copies and a 95% interval above zero on NFL weeks 1-3; how many stayed positive, and above zero with their interval, on weeks 4-9.',
+    inputs: ['filters'],
+    fn: (filters) => {
+      const p = filters.filter((r) => r.id !== 'all|all' && +r.pick_n >= 30 && r.pick_lo !== '' && +r.pick_lo > 0);
+      return [{ picked: p.length, held: p.filter((r) => +r.test_ret > 0).length, held_ci: p.filter((r) => r.test_lo !== '' && +r.test_lo > 0).length }];
+    },
+  });
+  ['f-picked', 'f-held', 'f-sig'].forEach((n, i) => dash.draw(n, (el) => {
+    const s = dash.data('filter_holdout'); el.textContent = s.status === 'ok' && s.data && s.data[0] ? String(s.data[0][['picked', 'held', 'held_ci'][i]]) : '—';
+  }));
+  const cell = (name, src, id, field, fmt) => dash.draw(name, (el) => {
+    const s = dash.data(src); if (s.status !== 'ok') { el.textContent = '—'; return; }
+    const r = s.data.find((d) => d.id === id); el.textContent = r ? fmt(r[field]) : '—';
+  });
+  cell('f-all-pick', 'filters', 'all|all', 'pick_ret', (v) => window.SX.pct(v));
+  cell('f-all-test', 'filters', 'all|all', 'test_ret', (v) => window.SX.pct(v));
+  cell('p-all', 'paper_books', 'paper_2026-11-15_NFL_week10|every_maker|cap', 'ret_per_risk', (v) => window.SX.pct(v));
+  cell('p-long', 'paper_books', 'paper_2026-11-15_NFL_week10|longshot_lt10c|cap', 'ret_per_risk', (v) => window.SX.pct(v));
+  cell('p-top15', 'paper_books', 'paper_2026-11-15_NFL_week10|top15|cap', 'ret_per_risk', (v) => window.SX.pct(v));
+
+  dash.draw('filters', (el) => {
+    const S = window.SX; if (!S.ok(el, 'filters')) return;
+    const all = dash.data('filters').data.map((r, i) => ({ ...r, _i: i, pr: S.num(r.pick_ret), tr: S.num(r.test_ret), lo: S.num(r.test_lo), hi: S.num(r.test_hi), plo: S.num(r.pick_lo) }));
+    let rows = S.filter === 'picked' ? all.filter((r) => r.id !== 'all|all' && +r.pick_n >= 30 && r.plo != null && r.plo > 0).sort((a, b) => b.pr - a.pr)
+      : all.filter((r) => r.filter_name === S.filter);
+    const base = all.find((r) => r.id === 'all|all'); if (base) rows = [base, ...rows];
+    const W = Math.max(300, el.clientWidth), narrow = W < 560, rowH = narrow ? 40 : 26, left = narrow ? 8 : 230, right = narrow ? 8 : 150, H = 14 + rows.length * rowH + 28;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const vals = rows.flatMap((r) => [r.pr, r.tr, r.lo, r.hi]).filter((v) => v != null && isFinite(v)).concat([0]);
+    const x = d3.scaleLinear().domain([Math.max(-1, d3.min(vals)), Math.min(1.5, d3.max(vals))]).nice().range([left, W - right]);
+    const [d0, d1] = x.domain(), cl = (v) => x(Math.max(d0, Math.min(d1, v)));
+    svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(5)).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 6).attr('y2', H - 26);
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 6).attr('y2', H - 26);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 26})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 6).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    rows.forEach((r, k) => {
+      const yy = 14 + k * rowH + (narrow ? 24 : 10);
+      const label = r.id === 'all|all' ? 'Every real fill (no filter)' : (S.filter === 'picked' ? `${r.filter_name}: ${r.value}` : r.value);
+      const c = r.lo != null && r.lo > 0 ? 'var(--color-ok)' : r.hi != null && r.hi < 0 ? 'var(--color-bad)' : dash.colors[0];
+      const g = svg.append('g').attr('data-source', 'filters').attr('data-field', 'test_ret').attr('data-row', String(r._i));
+      if (narrow) g.append('text').attr('class', 'lab').attr('x', 8).attr('y', yy - 10).text(`${label} · ${S.pct(r.pr)} → ${S.pct(r.tr)}`);
+      else {
+        g.append('text').attr('class', 'lab').attr('x', left - 10).attr('y', yy + 4).attr('text-anchor', 'end').text(label);
+        g.append('text').attr('x', W - right + 8).attr('y', yy + 4).text(`${S.pct(r.pr)} → ${S.pct(r.tr)}`);
+      }
+      if (r.pr != null && r.tr != null) g.append('line').attr('x1', cl(r.pr)).attr('x2', cl(r.tr)).attr('y1', yy).attr('y2', yy).style('stroke', 'var(--cds-chart-muted)').attr('stroke-dasharray', '2 3');
+      if (r.lo != null && r.hi != null) g.append('line').attr('x1', cl(r.lo)).attr('x2', cl(r.hi)).attr('y1', yy).attr('y2', yy).style('stroke', c).attr('stroke-width', 3).attr('stroke-linecap', 'round').style('opacity', 0.55);
+      if (r.pr != null) g.append('circle').attr('cx', cl(r.pr)).attr('cy', yy).attr('r', 4.5).style('fill', 'var(--color-bg)').style('stroke', 'var(--color-fg-muted)').attr('stroke-width', 1.5);
+      if (r.tr != null) g.append('circle').attr('cx', cl(r.tr)).attr('cy', yy).attr('r', 5.5).style('fill', c).style('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+      g.append('rect').attr('x', 0).attr('y', yy - rowH / 2).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[label], ['Weeks 1-3', `${S.pct(r.pr)} (${S.pct(r.pick_lo)} to ${S.pct(r.pick_hi)}), ${r.pick_n} copies`],
+          ['Weeks 4-9', `${S.pct(r.tr)} (${S.pct(r.lo)} to ${S.pct(r.hi)}), ${r.test_n} copies`]]))
+        .on('mouseleave', () => tip.hide());
+    });
+  });
+
+  dash.draw('big', (el) => {
+    const S = window.SX; if (!S.ok(el, 'big_trades')) return;
+    const rows = dash.data('big_trades').data.map((r, i) => ({ ...r, _i: i, ret: +r.return })).filter((r) => r.sport === S.sport && String(r.min_risk) === S.minRisk).sort((a, b) => b.ret - a.ret);
+    const W = Math.max(300, el.clientWidth), narrow = W < 520, rowH = narrow ? 38 : 26, left = narrow ? 8 : 180, right = 150, H = 10 + rows.length * rowH + 28;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    if (!rows.length) { svg.append('text').attr('x', W / 2).attr('y', 30).attr('text-anchor', 'middle').text('No copies of this size for this sport'); return; }
+    const x = d3.scaleLinear().domain(d3.extent(rows.map((r) => r.ret).concat([0]))).nice().range([left, W - right]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(5)).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 4).attr('y2', H - 26);
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', H - 26);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 26})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 6).tickFormat(d3.format('+.1%')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    rows.forEach((r, k) => {
+      const y0 = 8 + k * rowH + (narrow ? 16 : 0), bh = Math.min(16, rowH - 10), name = S.ruleName[r.rule] || r.rule;
+      const g = svg.append('g').attr('data-source', 'big_trades').attr('data-field', 'return').attr('data-row', String(r._i));
+      if (narrow) g.append('text').attr('class', 'lab').attr('x', 8).attr('y', y0 - 4).text(name);
+      else g.append('text').attr('class', 'lab').attr('x', left - 10).attr('y', y0 + bh / 2 + 4).attr('text-anchor', 'end').text(name);
+      g.append('rect').attr('x', Math.min(x(0), x(r.ret))).attr('y', y0).attr('width', Math.max(1, Math.abs(x(r.ret) - x(0)))).attr('height', bh).attr('rx', 2)
+        .style('fill', r.ret >= 0 ? 'var(--color-ok)' : 'var(--color-bad)').style('opacity', 0.8);
+      g.append('text').attr('x', W - right + 8).attr('y', y0 + bh / 2 + 4).text(`${S.pct(r.ret)} · max dd ${S.pct(r.max_drawdown).replace('+', '')}`);
+      g.append('rect').attr('x', 0).attr('y', y0 - 4).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[name], ['Final equity', S.usd(r.final)], ['Return', S.pct(r.ret)], ['Max drawdown', S.pct(r.max_drawdown).replace('+', '')],
+          ['Copies', r.copies], ['Total risked', S.usd(r.staked)], ['Win rate', S.pct(r.win_rate).replace('+', '')]]))
+        .on('mouseleave', () => tip.hide());
+    });
+  });
+
+  dash.draw('paper', (tb) => {
+    const S = window.SX, s = dash.data('paper_books');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    const rows = s.data.filter((r) => r.id.endsWith(`|${S.cap}`));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.id);
+      const td = (v, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = v; tr.appendChild(c); };
+      td(r.trade); td(S.bookName[r.book] || r.book); td(d3.format(',')(+r.signals), 'r'); td(d3.format(',')(+r.paper_fills), 'r');
+      td(+r.paper_fills ? S.usd(r.staked_settled) : '—', 'r'); td(+r.paper_fills ? S.usd(r.pnl) : '—', 'r'); td(S.pct(r.ret_per_risk), 'r');
+      td(+r.paper_fills ? `${r.won} / ${r.settled}` : '—', 'r'); td(+r.staked_open ? S.usd(r.staked_open) : '—', 'r');
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  // risk limits
+  window.SX.rset = 'backtest'; window.SX.rbook = 'every_maker';
+  [['c-rset', 'rset'], ['c-rbook', 'rbook']].forEach(([id, k]) => document.querySelectorAll(`#${id}`).forEach((el) => {
+    el.value = window.SX[k]; el.addEventListener('change', () => { window.SX[k] = el.value; dash.draw('risk'); });
+  }));
+  window.SX.riskName = { base: 'No extra limits', one_per_combo: 'One copy per combo', per_game_cap: 'Max 3% per game', loss_stop: 'Stop at -10% in a week', all_three: 'All three' };
+  ['r-base', 'r-all'].forEach((n, i) => dash.draw(n, (el) => {
+    const s = dash.data('risk_limits'); if (s.status !== 'ok') { el.textContent = '—'; return; }
+    const r = s.data.find((d) => d.id === `paper|every_maker|${i ? 'all_three' : 'base'}`);
+    el.textContent = r ? window.SX.pct(r.bankroll_return) : '—';
+  }));
+  dash.draw('risk', (el) => {
+    const S = window.SX; if (!S.ok(el, 'risk_limits')) return;
+    const order = Object.keys(S.riskName);
+    const rows = dash.data('risk_limits').data.map((r, i) => ({ ...r, _i: i, br: +r.bankroll_return }))
+      .filter((r) => r.setting === S.rset && r.book === S.rbook).sort((a, b) => order.indexOf(a.rules) - order.indexOf(b.rules));
+    const W = Math.max(300, el.clientWidth), narrow = W < 560, rowH = narrow ? 40 : 30, left = narrow ? 8 : 170, right = narrow ? 8 : 220, H = 10 + rows.length * rowH + 28;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    if (!rows.length || rows.every((r) => +r.copies === 0)) { svg.attr('viewBox', `0 0 ${W} 60`); svg.append('text').attr('x', W / 2).attr('y', 30).attr('text-anchor', 'middle').text('No copies in this book'); return; }
+    const x = d3.scaleLinear().domain(d3.extent(rows.map((r) => r.br).concat([0]))).nice().range([left, W - right]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(5)).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 4).attr('y2', H - 26);
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', H - 26);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 26})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 6).tickFormat(d3.format('+.1%')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    rows.forEach((r, k) => {
+      const y0 = 8 + k * rowH + (narrow ? 16 : 0), bh = Math.min(16, rowH - 12), name = S.riskName[r.rules] || r.rules;
+      const info = `${S.pct(r.ret_per_risk)} per $ · drop ${S.pct(r.max_drawdown).replace('+', '')} · ${r.copies} copies`;
+      const g = svg.append('g').attr('data-source', 'risk_limits').attr('data-field', 'bankroll_return').attr('data-row', String(r._i));
+      if (narrow) g.append('text').attr('class', 'lab').attr('x', 8).attr('y', y0 - 4).text(`${name} · ${S.pct(r.br)}`);
+      else { g.append('text').attr('class', 'lab').attr('x', left - 10).attr('y', y0 + bh / 2 + 4).attr('text-anchor', 'end').text(name);
+             g.append('text').attr('x', W - right + 8).attr('y', y0 + bh / 2 + 4).text(info); }
+      g.append('rect').attr('x', Math.min(x(0), x(r.br))).attr('y', y0).attr('width', Math.max(1, Math.abs(x(r.br) - x(0)))).attr('height', bh).attr('rx', 2)
+        .style('fill', r.br >= 0 ? 'var(--color-ok)' : 'var(--color-bad)').style('opacity', r.rules === 'base' ? 0.5 : 0.85);
+      g.append('rect').attr('x', 0).attr('y', y0 - 6).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[name], ['Bankroll return', S.pct(r.br)], ['P&L', S.usd(r.pnl)], ['Per $ risked', S.pct(r.ret_per_risk)],
+          ['Largest drop', S.pct(r.max_drawdown).replace('+', '')], ['Worst week', S.usd(r.worst_week)], ['Copies taken', r.copies], ['Skipped by limits', r.skipped], ['Total risked', S.usd(r.staked)]]))
+        .on('mouseleave', () => tip.hide());
+    });
+  });
+</script>
+
+<script>
+  // Vijay's strategy
+  const vNum = (src, name, field, fmt) => dash.draw(name, (el) => {
+    const s = dash.data(src); if (s.status !== 'ok') { el.textContent = '—'; return; }
+    const r = s.data.find((d) => d.id === 'total'); el.textContent = r && r[field] !== '' && r[field] != null ? fmt(r[field]) : '—';
+  });
+  const usd2 = (v) => `${+v < 0 ? '−' : ''}$${d3.format(',.2f')(Math.abs(+v))}`;
+  vNum('vijay_book', 'v-final', 'bankroll', usd2);
+  vNum('vijay_book', 'v-taken', 'taken', (v) => d3.format(',')(+v));
+  vNum('vijay_book', 'v-sig', 'signals', (v) => d3.format(',')(+v));
+  vNum('vijay_book', 'v-dd', 'max_drawdown', (v) => d3.format('.1%')(+v));
+  vNum('vijay_book', 'v-worst', 'worst_week', usd2);
+  vNum('vijay_pool', 'v-pool-n', 'fills', (v) => d3.format(',')(+v));
+  vNum('vijay_pool', 'v-pool-posted', 'posted', (v) => window.SX.usd(v));
+  vNum('vijay_pool', 'v-pool-pnl', 'pnl', (v) => `${+v >= 0 ? '+' : ''}${window.SX.usd(v)}`);
+  vNum('vijay_pool', 'v-pool-w', 'wins', (v) => d3.format(',')(+v));
+  vNum('vijay_pool', 'v-pool-l', 'losses', (v) => d3.format(',')(+v));
+
+  dash.draw('vijay-book', (el) => {
+    const S = window.SX; if (!S.ok(el, 'vijay_book')) return;
+    const rows = dash.data('vijay_book').data.map((r, i) => ({ ...r, _i: i })).filter((r) => r.id !== 'total');
+    const W = Math.max(300, el.clientWidth), H = 240, m = { t: 14, r: 60, b: 30, l: 60 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const x = d3.scaleBand().domain(rows.map((r) => r.week)).range([m.l, W - m.r]).padding(0.25);
+    const yp = d3.scaleLinear().domain(d3.extent(rows.map((r) => +r.pnl).concat([0]))).nice().range([H - m.b, m.t]);
+    const yb = d3.scaleLinear().domain(d3.extent(rows.map((r) => +r.bankroll).concat([1000]))).nice().range([H - m.b, m.t]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(yp.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => yp(v)).attr('y2', (v) => yp(v));
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', yp(0)).attr('y2', yp(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(yp).ticks(4).tickFormat((v) => S.usd(v)).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${W - m.r},0)`).call(d3.axisRight(yb).ticks(4).tickFormat((v) => S.usd(v)).tickSizeOuter(0));
+    const every = Math.ceil(rows.length / Math.max(1, Math.floor((W - m.l - m.r) / 48)));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).tickValues(rows.map((r) => r.week).filter((_, i) => i % every === 0)).tickFormat((w) => w.replace('2026-', '')).tickSizeOuter(0));
+    const tip = S.tip(el);
+    rows.forEach((r) => {
+      const g = svg.append('g').attr('data-source', 'vijay_book').attr('data-field', 'pnl').attr('data-row', String(r._i));
+      g.append('rect').attr('x', x(r.week)).attr('width', x.bandwidth()).attr('y', Math.min(yp(0), yp(+r.pnl))).attr('height', Math.max(1, Math.abs(yp(+r.pnl) - yp(0))))
+        .attr('rx', 2).style('fill', +r.pnl >= 0 ? 'var(--color-ok)' : 'var(--color-bad)').style('opacity', 0.75);
+      g.append('rect').attr('x', x(r.week)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[r.week], ['P&L', S.usd(r.pnl)], ['Bankroll after', S.usd(r.bankroll)], ['Tickets', `${r.taken} of ${r.signals} signals`],
+          ['Won / lost', `${r.wins} / ${r.losses}`], ['Risked', S.usd(r.deployed)], ['Return on risk', S.pct(r.sized_roi)]]))
+        .on('mouseleave', () => tip.hide());
+    });
+    const line = d3.line().x((r) => x(r.week) + x.bandwidth() / 2).y((r) => yb(+r.bankroll));
+    svg.append('path').attr('d', line(rows)).style('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2).style('pointer-events', 'none');
+    const last = rows[rows.length - 1];
+    if (last) svg.append('text').attr('class', 'lab').attr('x', x(last.week) + x.bandwidth() / 2).attr('y', yb(+last.bankroll) - 8).attr('text-anchor', 'end').text('bankroll');
+  });
+
+  dash.draw('vijay-rep', (tb) => {
+    const S = window.SX, s = dash.data('vijay_reported');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...s.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.id);
+      const td = (v, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = v; tr.appendChild(c); };
+      const money = (v) => (v === '' || v == null) ? '—' : `${+v < 0 ? '−' : ''}$${d3.format(+v >= 1000 ? ',.0f' : ',.2f')(Math.abs(+v))}`;
+      td(r.test); td(r.variant); td(d3.format(',')(+r.settled), 'r'); td(money(r.posted), 'r'); td(money(r.pnl), 'r');
+      td(r.roi === '' || r.roi == null ? '—' : S.pct(r.roi), 'r'); td(r.won_lost || '—', 'r');
+      td(r.median_p === '' || r.median_p == null ? '—' : d3.format('.4f')(+r.median_p), 'r'); td(r.open || '—');
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  // equal-stake leaderboard
+  window.SX.lb = { sport: 'all', time: 'pregame', min: 'enough' };
+  [['c-lbsport', 'sport'], ['c-lbtime', 'time'], ['c-lbmin', 'min']].forEach(([id, k]) => document.querySelectorAll(`#${id}`).forEach((el) => {
+    el.value = window.SX.lb[k]; el.addEventListener('change', () => { window.SX.lb[k] = el.value; dash.draw('lb'); });
+  }));
+  dash.calc('lb_count', {
+    title: 'Leaderboard rules clearing zero',
+    description: 'Rules with 50+ test-week copies on 30+ combos; how many have a test-week 95% interval above zero, and how many would by luck (2.5% one-sided).',
+    inputs: ['leaderboard'],
+    fn: (leaderboard) => {
+      const e = leaderboard.filter((r) => String(r.enough) === 'true');
+      return [{ n: e.length, k: e.filter((r) => String(r.clears_zero) === 'true').length, expected: Math.round(0.025 * e.length) }];
+    },
+  });
+  ['lb-n', 'lb-k', 'lb-e'].forEach((name, i) => dash.draw(name, (el) => {
+    const s = dash.data('lb_count'); el.textContent = s.status === 'ok' && s.data && s.data[0] ? String(s.data[0][['n', 'k', 'expected'][i]]) : '—';
+  }));
+  dash.draw('lb', (tb) => {
+    const S = window.SX, L = S.lb, s = dash.data('leaderboard');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    const num = (v) => (v === '' || v == null) ? null : +v;
+    const rows = s.data.filter((r) => (L.sport === 'all' || r.sport === L.sport) && r.timing === L.time && (L.min === 'all' || String(r.enough) === 'true') && num(r.test_ret) != null)
+      .sort((a, b) => num(b.test_ret) - num(a.test_ret)).slice(0, 25);
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.id);
+      if (String(r.clears_zero) === 'true') tr.style.fontWeight = 'var(--cds-font-weight-medium)';
+      const td = (v, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = v; tr.appendChild(c); };
+      td(r.sport.toUpperCase()); td(r.wallets); td(r.filter === 'none' ? 'none' : `${r.filter}: ${r.value}`);
+      td(num(r.sel_ret) == null ? '—' : S.pct(r.sel_ret), 'r'); td(S.pct(r.test_ret), 'r'); td(S.pct(r.test_lo), 'r'); td(S.pct(r.test_hi), 'r');
+      td(d3.format(',')(+r.test_copies), 'r'); td(d3.format(',')(+r.test_combos), 'r'); td(r.test_weeks_up, 'r'); td(S.pct(r.test_weighted), 'r');
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  // maker-size leaderboard
+  window.SX.lbs = { sport: 'nfl', time: 'pregame', sort: 'test_ret', wal: 'all' };
+  [['c-lbssport', 'sport'], ['c-lbstime', 'time'], ['c-lbssort', 'sort'], ['c-lbswal', 'wal']].forEach(([id, k]) => document.querySelectorAll(`#${id}`).forEach((el) => {
+    el.value = window.SX.lbs[k]; el.addEventListener('change', () => { window.SX.lbs[k] = el.value; dash.draw('lbs'); });
+  }));
+  dash.calc('lbs_count', {
+    title: 'Maker-size rules clearing zero',
+    description: 'Maker-size rules with 30+ test-week copies on 20+ combos; how many have a test-week 95% interval above zero, and how many would by luck (2.5% one-sided).',
+    inputs: ['leaderboard_sized'],
+    fn: (leaderboard_sized) => {
+      const e = leaderboard_sized.filter((r) => String(r.enough_test) === 'true');
+      return [{ n: e.length, k: e.filter((r) => String(r.clears_zero) === 'true').length, expected: Math.round(0.025 * e.length) }];
+    },
+  });
+  ['lbs-n', 'lbs-k', 'lbs-e'].forEach((name, i) => dash.draw(name, (el) => {
+    const s = dash.data('lbs_count'); el.textContent = s.status === 'ok' && s.data && s.data[0] ? d3.format(',')(s.data[0][['n', 'k', 'expected'][i]]) : '—';
+  }));
+  dash.draw('lbs', (tb) => {
+    const S = window.SX, L = S.lbs, s = dash.data('leaderboard_sized');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    const num = (v) => (v === '' || v == null) ? null : +v;
+    const share = (v) => num(v) == null ? '—' : d3.format('.0%')(+v);
+    let rows = s.data.filter((r) => r.sport === L.sport && r.timing === L.time && String(r.enough_test) === 'true' && (L.wal === 'all' || r.wallets === L.wal));
+    if (L.sort === 'sel_ret') rows = rows.filter((r) => String(r.enough_sel) === 'true');
+    rows = rows.filter((r) => num(r[L.sort]) != null).sort((a, b) => num(b[L.sort]) - num(a[L.sort])).slice(0, 25);
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.id);
+      if (String(r.clears_zero) === 'true') tr.style.fontWeight = 'var(--cds-font-weight-medium)';
+      const td = (v, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = v; tr.appendChild(c); };
+      td(r.wallets); td(r.stake); td(r.price); td(r.legs);
+      td(num(r.sel_ret) == null ? '—' : S.pct(r.sel_ret), 'r'); td(S.pct(r.test_ret), 'r'); td(S.pct(r.test_lo), 'r'); td(S.pct(r.test_hi), 'r');
+      td(S.usd(r.test_pnl), 'r'); td(S.usd(r.test_risk), 'r'); td(d3.format(',')(+r.test_copies), 'r'); td(d3.format(',')(+r.test_combos), 'r');
+      td(share(r.test_top5_share), 'r'); td(share(r.test_top_req_share), 'r');
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  // weekly results of the NFL top-5 $100-500 rule
+  dash.draw('sw', (el) => {
+    const S = window.SX; if (!S.ok(el, 'strategy_weekly')) return;
+    const rows = dash.data('strategy_weekly').data.map((r, i) => ({ ...r, _i: i, w: String(r.week), ret: +r.ret }));
+    const W = Math.max(300, el.clientWidth), H = 260, m = { t: 22, r: 12, b: 46, l: 52 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const x = d3.scaleBand().domain(rows.map((r) => r.w)).range([m.l, W - m.r]).padding(0.22);
+    const y = d3.scaleLinear().domain(d3.extent(rows.map((r) => r.ret).concat([0]))).nice().range([H - m.b, m.t]);
+    const sel = rows.filter((r) => r.period === 'selection weeks');
+    if (sel.length) svg.append('rect').attr('x', x(sel[0].w) - x.step() * x.paddingOuter() / 2).attr('y', m.t - 14)
+      .attr('width', x(sel[sel.length - 1].w) + x.bandwidth() - x(sel[0].w) + x.step() * x.paddingInner()).attr('height', H - m.b - m.t + 14)
+      .style('fill', 'var(--cds-chart-muted)').style('opacity', 0.12);
+    if (sel.length) svg.append('text').attr('x', x(sel[0].w)).attr('y', m.t - 4).text('wallets picked here');
+    svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((w) => (w === '10' ? 'Wk 10*' : `Wk ${w}`)).tickSizeOuter(0));
+    const tip = S.tip(el), small = x.bandwidth() < 34;
+    rows.forEach((r) => {
+      const g = svg.append('g').attr('data-source', 'strategy_weekly').attr('data-field', 'ret').attr('data-row', String(r._i));
+      const paper = r.period === 'week 10 paper trade';
+      g.append('rect').attr('x', x(r.w)).attr('width', x.bandwidth()).attr('y', Math.min(y(0), y(r.ret))).attr('height', Math.max(1, Math.abs(y(r.ret) - y(0)))).attr('rx', 2)
+        .style('fill', r.ret >= 0 ? 'var(--color-ok)' : 'var(--color-bad)').style('opacity', paper ? 0.45 : 0.8)
+        .style('stroke', paper ? 'var(--color-fg-muted)' : 'none').attr('stroke-dasharray', paper ? '3 2' : null);
+      if (!small) g.append('text').attr('class', 'cell-t').attr('x', x(r.w) + x.bandwidth() / 2).attr('y', r.ret >= 0 ? y(r.ret) - 4 : y(r.ret) + 12).attr('text-anchor', 'middle').text(d3.format('+.0%')(r.ret));
+      g.append('text').attr('x', x(r.w) + x.bandwidth() / 2).attr('y', H - m.b + 30).attr('text-anchor', 'middle').text(small ? d3.format('$.2s')(+r.risked) : S.usd(r.risked));
+      g.append('rect').attr('x', x(r.w)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[paper ? 'Week 10 (live paper trade)' : `Week ${r.w} (${r.period})`], ['Return', S.pct(r.ret)], ['P&L', S.usd(r.pnl)], ['Money at risk', S.usd(r.risked)],
+          ['Fills / combos', `${r.fills} / ${r.combos}`], ['Won', `${r.won} of ${r.fills}`], ['Best single fill', S.usd(r.best_fill)]]))
+        .on('mouseleave', () => tip.hide());
+    });
+  });
+</script>

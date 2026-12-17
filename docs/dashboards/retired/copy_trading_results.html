@@ -1,0 +1,288 @@
+<meta name="dash-one-writer">
+<style>
+  .ct { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .ct h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .ct h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .ct p { margin: 0; max-width: 68ch; line-height: 1.5; }
+  .ct .lede { font-size: var(--cds-font-size-body); }
+  .ct .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .ct .num { font-variant-numeric: tabular-nums; }
+  .ct section { display: grid; gap: var(--cds-gap-sm); min-width: 0; }
+  .ct .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .ct .chart { position: relative; min-height: 220px; width: 100%; }
+  .ct .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .ct .chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+  .ct .chart .lab { fill: var(--color-fg); }
+  .ct .chart .grp { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .ct .axis path, .ct .axis line { stroke: var(--cds-chart-axis); }
+  .ct .grid line { stroke: var(--cds-chart-grid); }
+  .ct .zero { stroke: var(--cds-chart-reference); stroke-width: 1.5; }
+  .ct .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border);
+             box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md);
+             font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 260px; line-height: 1.4; z-index: 2; }
+  .ct .tip b { font-weight: var(--cds-font-weight-medium); }
+  .ct .tip span { color: var(--cds-text-secondary); }
+  .ct .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ct .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .ct .two { display: grid; gap: var(--cds-gap-lg); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .ct .tablewrap { overflow-x: auto; }
+  .ct table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .ct th, .ct td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .ct th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .ct td.r, .ct th.r { text-align: right; }
+  .ct details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  [data-dash-source-state=refreshing] { opacity: .5; }
+</style>
+
+<div class="ct">
+  <header id="top" style="display:grid;gap:var(--cds-gap-sm)">
+    <h1>Copy-trading results</h1>
+    <p class="lede" data-read lang="en">Copying wallets on Polymarket NFL and NBA markets: every strategy with a 95% interval.
+      Only one result held out of sample: Vijay's 15 makers picked on weeks 1-3 beat the other makers by
+      <b class="num" data-draw="lift" data-source="lift">—</b> over weeks 4-9. Even so, copying them made
+      <b class="num" data-draw="picked49" data-source="copy_summary" data-field="roi" data-where="strategy=Pregame%20maker-follow%2C%2015%20picked%20makers&amp;period=weeks%204-9">—</b>
+      (95% interval <span class="num" data-draw="picked49lo" data-source="copy_summary" data-field="roi_lo" data-where="strategy=Pregame%20maker-follow%2C%2015%20picked%20makers&amp;period=weeks%204-9">—</span> to
+      <span class="num" data-draw="picked49hi" data-source="copy_summary" data-field="roi_hi" data-where="strategy=Pregame%20maker-follow%2C%2015%20picked%20makers&amp;period=weeks%204-9">—</span>), because the favorites-heavy week 9 lost
+      <b class="num" data-draw="picked9" data-source="copy_summary" data-field="roi" data-where="strategy=Pregame%20maker-follow%2C%2015%20picked%20makers&amp;period=week%209">—</b>.</p>
+    <p class="muted">Data through 2026-11-10. Wallets are always picked on early weeks and scored on later ones. Copies are at the copied wallet's own price, which is an upper bound.</p>
+  </header>
+
+  <section id="all-tests">
+    <h2>Every copy test, return on stake with 95% interval</h2>
+    <p class="muted">A dot right of the zero line made money; the bar is the 95% interval (resampling game days or games). Green or red only where the interval excludes zero.</p>
+    <div class="legend"><span><i style="background:var(--color-ok)"></i>interval above zero</span><span><i style="background:var(--color-bad)"></i>interval below zero</span><span><i style="background:var(--cds-chart-muted)"></i>interval includes zero</span></div>
+    <div class="card"><div class="chart" id="forest" data-draw="forest" data-source="copy_summary" role="img" aria-label="Forest plot of copy-trading returns with 95% intervals"></div></div>
+  </section>
+
+  <section id="follow">
+    <h2>Vijay's picked makers against every other maker, by week</h2>
+    <p class="muted">Pregame combos (every leg before kickoff or at halftime). Makers picked on weeks 1-3 and frozen. Return if we had taken their side of every fill at their price.</p>
+    <div class="legend"><span><i data-draw="sw0"></i>15 picked makers</span><span><i data-draw="sw1"></i>All other makers</span></div>
+    <div class="card"><div class="chart" id="weekly" data-draw="weekly" data-source="maker_follow_weekly" role="img" aria-label="Weekly return of picked makers versus other makers, weeks 1 to 9"></div></div>
+  </section>
+
+  <section id="breaks">
+    <h2>Stoppages are about 1% of combo trading</h2>
+    <p class="muted">Combo requests by when they were placed, whole sample (log scale). Pregame and live play dwarf every stoppage window.</p>
+    <div class="two">
+      <div class="card"><h2 style="font-size:var(--cds-font-size-body)">NFL</h2><div class="chart" id="inv-nfl" data-draw="inv-nfl" data-source="break_inventory" role="img" aria-label="NFL combo requests by window"></div></div>
+      <div class="card"><h2 style="font-size:var(--cds-font-size-body)">NBA</h2><div class="chart" id="inv-nba" data-draw="inv-nba" data-source="break_inventory" role="img" aria-label="NBA combo requests by window"></div></div>
+    </div>
+  </section>
+
+  <section id="break-results">
+    <h2>Copying makers inside stoppages, test weeks</h2>
+    <p class="muted">Every maker's fills in each window, taking their side at their price. NFL weeks 4-9, NBA weeks 3 onward. The label shows test requests; tiny samples give the widest bars.</p>
+    <div class="card"><div class="chart" id="break-forest" data-draw="break-forest" data-source="break_results" role="img" aria-label="Returns from copying every maker inside each stoppage window, with 95% intervals"></div></div>
+  </section>
+
+  <details id="detail">
+    <summary>All copy tests as a table</summary>
+    <div class="tablewrap">
+      <table data-source="copy_summary" data-row-key="strategy,period">
+        <thead><tr><th data-field="family">Group</th><th data-field="strategy">Strategy</th><th data-field="period">Scored on</th><th class="r" data-field="n">Copies</th><th class="r" data-field="roi">Return</th><th class="r" data-field="roi_lo">95% low</th><th class="r" data-field="roi_hi">95% high</th></tr></thead>
+        <tbody data-draw="table"></tbody>
+      </table>
+    </div>
+  </details>
+</div>
+
+<script>
+  window.ctFmt = (v) => (v == null || v === '' || isNaN(+v)) ? '—' : `${+v >= 0 ? '+' : ''}${(100 * +v).toFixed(1)}%`;
+  window.ctColor = (lo, hi) => (lo !== '' && lo != null && +lo > 0) ? 'var(--color-ok)' : (hi !== '' && hi != null && +hi < 0) ? 'var(--color-bad)' : 'var(--cds-chart-muted)';
+  // tooltip helper inside a chart box
+  window.ctTip = (box) => {
+    let t = box.querySelector('.tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; box.appendChild(t); }
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map(([k, v], i) => { const d = document.createElement('div'); if (i === 0) { const b = document.createElement('b'); b.textContent = k; d.appendChild(b); } else { const s = document.createElement('span'); s.textContent = k + ' '; d.append(s, document.createTextNode(v)); } return d; }));
+        t.hidden = false;
+        const r = box.getBoundingClientRect(); let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+        if (x + t.offsetWidth > r.width) x = Math.max(0, ev.clientX - r.left - t.offsetWidth - 12);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+  window.ctState = (el, s) => {
+    if (s.status === 'ok') return true;
+    el.replaceChildren(document.createTextNode(s.status === 'error' || s.status === 'missing' ? 'Failed to load' : '—'));
+    return false;
+  };
+
+  // A forest plot: rows [{label, group, roi, lo, hi, n, attrs}], drawn into el
+  window.ctForest = (el, rows, opts = {}) => {
+    const W = Math.max(300, el.clientWidth), rowH = 26, groupH = 30;
+    const svg = d3.create('svg').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label') || '');
+    el.replaceChildren(svg.node());
+    // measure longest label
+    const meas = svg.append('text').attr('class', 'lab');
+    let lw = 0; rows.forEach((r) => { meas.text(r.label); lw = Math.max(lw, meas.node().getComputedTextLength()); }); meas.remove();
+    const narrow = W < 560, left = narrow ? 8 : Math.min(lw + 16, W * 0.45), right = 64;
+    let y = 4; const layout = []; let lastG = null;
+    rows.forEach((r) => {
+      if (r.group !== lastG) { y += groupH; layout.push({ g: r.group, y: y - 10 }); lastG = r.group; }
+      if (narrow) y += 16;
+      layout.push({ r, y }); y += rowH;
+    });
+    const H = y + 28;
+    const vals = rows.flatMap((r) => [r.lo, r.hi, r.roi]).filter((v) => v != null && !isNaN(v));
+    const lo = Math.min(-0.1, d3.min(vals)), hi = Math.max(0.1, d3.max(vals));
+    const x = d3.scaleLinear().domain([Math.max(lo, opts.clipLo ?? -1.05), Math.min(hi, opts.clipHi ?? 3)]).nice().range([left, W - right]);
+    svg.attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%');
+    const ticks = x.ticks(narrow ? 4 : 7);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(ticks).join('line')
+      .attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', 4).attr('y2', H - 24);
+    svg.append('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', H - 24);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - 24})`).call(d3.axisBottom(x).tickValues(ticks).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    const tip = ctTip(el);
+    const [d0, d1] = x.domain();
+    layout.forEach((it) => {
+      if (it.g !== undefined) { svg.append('text').attr('class', 'grp').attr('x', narrow ? 8 : 0).attr('y', it.y).text(it.g); return; }
+      const r = it.r, g = svg.append('g');
+      Object.entries(r.attrs || {}).forEach(([k, v]) => g.attr(k, v));
+      if (narrow) g.append('text').attr('class', 'lab').attr('x', 8).attr('y', it.y - 10).text(r.label);
+      else g.append('text').attr('class', 'lab').attr('x', left - 10).attr('y', it.y + 4).attr('text-anchor', 'end').text(r.label);
+      const c = ctColor(r.lo, r.hi);
+      if (r.lo != null && r.hi != null && !isNaN(r.lo) && !isNaN(r.hi)) {
+        g.append('line').attr('x1', x(Math.max(d0, r.lo))).attr('x2', x(Math.min(d1, r.hi))).attr('y1', it.y).attr('y2', it.y)
+          .style('stroke', c).attr('stroke-width', 3).attr('stroke-linecap', 'round');
+      }
+      g.append('circle').attr('cx', x(Math.max(d0, Math.min(d1, r.roi)))).attr('cy', it.y).attr('r', 5).style('fill', c)
+        .style('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+      g.append('text').attr('x', W - right + 8).attr('y', it.y + 4).text(ctFmt(r.roi));
+      g.append('rect').attr('x', 0).attr('y', it.y - rowH / 2).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[r.label], ['Return', ctFmt(r.roi)], ['95% interval', `${ctFmt(r.lo)} to ${ctFmt(r.hi)}`], [r.nLabel || 'Copies', d3.format(',')(r.n)], ...(r.extra || [])]))
+        .on('mouseleave', () => tip.hide());
+    });
+  };
+</script>
+
+<script>
+  dash.calc('lift', {
+    title: 'Picked makers minus other makers, weeks 4-9',
+    description: 'Difference in pooled return between Vijay\'s 15 picked makers and all other makers over test weeks 4-9.',
+    inputs: ['copy_summary'],
+    fn: (copy_summary) => {
+      const get = (s) => copy_summary.find((r) => r.strategy === s && r.period === 'weeks 4-9');
+      const a = get('Pregame maker-follow, 15 picked makers'), b = get('Pregame maker-follow, other makers');
+      return a && b ? +a.roi - +b.roi : null;
+    },
+  });
+
+  dash.draw('lift', (el) => { const s = dash.data('lift'); el.textContent = s.status === 'ok' && s.data != null ? `${(100 * s.data).toFixed(1)} points` : '—'; });
+  dash.draw('picked49', (el) => {
+    const s = dash.data('copy_summary'); const r = s.status === 'ok' ? s.data.find((d) => d.strategy === 'Pregame maker-follow, 15 picked makers' && d.period === 'weeks 4-9') : null;
+    el.textContent = r ? ctFmt(r.roi) : '—';
+  });
+  ['lo', 'hi'].forEach((k) => dash.draw(`picked49${k}`, (el) => {
+    const s = dash.data('copy_summary'); const r = s.status === 'ok' ? s.data.find((d) => d.strategy === 'Pregame maker-follow, 15 picked makers' && d.period === 'weeks 4-9') : null;
+    el.textContent = r ? ctFmt(r[`roi_${k}`]) : '—';
+  }));
+  dash.draw('picked9', (el) => {
+    const s = dash.data('copy_summary'); const r = s.status === 'ok' ? s.data.find((d) => d.strategy === 'Pregame maker-follow, 15 picked makers' && d.period === 'week 9') : null;
+    el.textContent = r ? ctFmt(r.roi) : '—';
+  });
+
+  dash.draw('forest', (el) => {
+    const s = dash.data('copy_summary'); if (!ctState(el, s)) return;
+    const rows = s.data.map((d, i) => ({
+      label: d.period === 'weeks 6-9' ? d.strategy : `${d.strategy} (${d.period})`, group: d.family,
+      roi: +d.roi, lo: d.roi_lo === '' || d.roi_lo == null ? null : +d.roi_lo, hi: d.roi_hi === '' || d.roi_hi == null ? null : +d.roi_hi,
+      n: +d.n, nLabel: d.unit === 'fills' ? 'Fills' : 'Copies', extra: [['Scored on', d.period]],
+      attrs: { 'data-source': 'copy_summary', 'data-field': 'roi', 'data-row': String(i) },
+    }));
+    ctForest(el, rows.filter((r) => !isNaN(r.roi)), { clipLo: -1, clipHi: 1.6 });
+  });
+
+  dash.draw('sw0', (el) => { el.style.background = dash.colors[0]; });
+  dash.draw('sw1', (el) => { el.style.background = dash.colors[1]; });
+
+  dash.draw('weekly', (el) => {
+    const s = dash.data('maker_follow_weekly'); if (!ctState(el, s)) return;
+    const d = s.data.map((r, i) => ({ week: +r.week, a: +r.picked_roi, b: +r.other_roi, na: +r.picked_fills, nb: +r.other_fills, test: r.period === 'test', i }));
+    const W = Math.max(300, el.clientWidth), H = 260, m = { t: 16, r: 16, b: 32, l: 48 };
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const x = d3.scalePoint().domain(d.map((r) => r.week)).range([m.l + 10, W - m.r - 10]);
+    const y = d3.scaleLinear().domain(d3.extent(d.flatMap((r) => [r.a, r.b, 0]))).nice().range([H - m.b, m.t]);
+    const firstTest = d.find((r) => r.test);
+    if (firstTest) {
+      const xs = x(firstTest.week) - x.step() / 2;
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', Math.max(0, xs - m.l)).attr('height', H - m.b - m.t).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.5);
+      svg.append('text').attr('x', m.l + 6).attr('y', m.t + 12).text('picked here');
+      svg.append('text').attr('x', xs + 6).attr('y', m.t + 12).text('scored here');
+    }
+    svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('line').attr('class', 'zero').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((w) => `Wk ${w}`).tickSizeOuter(0));
+    [['a', 0, 'picked_roi', '15 picked makers'], ['b', 1, 'other_roi', 'All other makers']].forEach(([k, ci, field]) => {
+      svg.append('path').datum(d).attr('d', d3.line().x((r) => x(r.week)).y((r) => y(r[k]))).style('fill', 'none').style('stroke', dash.colors[ci]).attr('stroke-width', 2.5);
+      svg.append('g').selectAll('circle').data(d).join('circle').attr('cx', (r) => x(r.week)).attr('cy', (r) => y(r[k])).attr('r', 4)
+        .style('fill', dash.colors[ci]).attr('data-source', 'maker_follow_weekly').attr('data-field', field).attr('data-row', (r) => String(r.i));
+    });
+    const tip = ctTip(el);
+    svg.append('g').selectAll('rect').data(d).join('rect').attr('x', (r) => x(r.week) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', H - m.b - m.t)
+      .style('fill', 'transparent')
+      .on('mousemove', (ev, r) => tip.show(ev, [[`Week ${r.week} (${r.test ? 'test' : 'selection'})`], ['Picked makers', `${ctFmt(r.a)} on ${d3.format(',')(r.na)} fills`], ['Other makers', `${ctFmt(r.b)} on ${d3.format(',')(r.nb)} fills`], ['Gap', `${((r.a - r.b) * 100).toFixed(1)} points`]]))
+      .on('mouseleave', () => tip.hide());
+  });
+
+  const ORDER = ['pregame', 'live', 'halftime', 'q1_break', 'q3_break', 'two_min_h1', 'two_min_h2', 'timeout', 'multi'];
+  const NAMES = { pregame: 'Pregame', live: 'A leg in live play', halftime: 'Halftime', q1_break: 'Q1 break', q3_break: 'Q3 break', two_min_h1: '2-min warning, 1st half', two_min_h2: '2-min warning, 2nd half', timeout: 'Timeouts', multi: 'Legs in different stoppages' };
+  window.ctNames = NAMES;
+  const invDraw = (sport) => (el) => {
+    const s = dash.data('break_inventory'); if (!ctState(el, s)) return;
+    const d = s.data.map((r, i) => ({ ...r, i, rfqs: +r.rfqs })).filter((r) => r.sport === sport).sort((a, b) => ORDER.indexOf(a.window) - ORDER.indexOf(b.window));
+    const W = Math.max(260, el.clientWidth), rowH = 24, m = { t: 4, r: 56, b: 28 };
+    const svg = d3.create('svg').attr('role', 'img').attr('aria-label', el.getAttribute('aria-label'));
+    el.replaceChildren(svg.node());
+    const meas = svg.append('text').attr('class', 'lab'); let lw = 0; d.forEach((r) => { meas.text(NAMES[r.window] || r.window); lw = Math.max(lw, meas.node().getComputedTextLength()); }); meas.remove();
+    const left = Math.min(lw + 12, W * 0.5), H = m.t + d.length * rowH + m.b;
+    svg.attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%');
+    const x = d3.scaleLog().domain([5, 30000]).range([left, W - m.r]);
+    svg.append('g').attr('class', 'grid').selectAll('line').data([10, 100, 1000, 10000]).join('line').attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', m.t).attr('y2', H - m.b);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues([10, 100, 1000, 10000]).tickFormat(d3.format(',')).tickSizeOuter(0));
+    const tip = ctTip(el);
+    d.forEach((r, k) => {
+      const yy = m.t + k * rowH, g = svg.append('g').attr('data-source', 'break_inventory').attr('data-field', 'rfqs').attr('data-row', String(r.i));
+      const main = r.window === 'pregame' || r.window === 'live';
+      g.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', yy + rowH / 2 + 4).attr('text-anchor', 'end').text(NAMES[r.window] || r.window);
+      g.append('rect').attr('x', left).attr('y', yy + 4).attr('height', rowH - 8).attr('width', Math.max(1, x(Math.max(5, r.rfqs)) - left))
+        .style('fill', main ? 'var(--cds-chart-muted)' : dash.colors[0]).attr('rx', 2);
+      g.append('text').attr('x', x(Math.max(5, r.rfqs)) + 6).attr('y', yy + rowH / 2 + 4).text(d3.format(',')(r.rfqs));
+      g.append('rect').attr('x', 0).attr('y', yy).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+        .on('mousemove', (ev) => tip.show(ev, [[NAMES[r.window] || r.window], ['Requests', d3.format(',')(r.rfqs)], ['In test weeks', d3.format(',')(+r.rfqs_test)], ['Maker fills', r.maker_fills ? d3.format(',')(+r.maker_fills) : '—'], ['By picked makers', r.picked_fills ? d3.format(',')(+r.picked_fills) : '—']]))
+        .on('mouseleave', () => tip.hide());
+    });
+  };
+  dash.draw('inv-nfl', invDraw('nfl'));
+  dash.draw('inv-nba', invDraw('nba'));
+
+  dash.draw('break-forest', (el) => {
+    const s = dash.data('break_results'); if (!ctState(el, s)) return;
+    const rows = s.data.map((d, i) => ({ ...d, i })).filter((d) => d.group === 'every maker')
+      .sort((a, b) => (a.sport + ORDER.indexOf(a.window)).localeCompare(b.sport + ORDER.indexOf(b.window)))
+      .map((d) => ({
+        label: `${ctNames[d.window] || d.window} (${d.rfqs} req.)`, group: d.sport === 'nfl' ? 'NFL, weeks 4-9' : 'NBA, weeks 3+',
+        roi: +d.roi, lo: d.roi_lo === '' || d.roi_lo === 'NaN' ? null : +d.roi_lo, hi: d.roi_hi === '' || d.roi_hi === 'NaN' ? null : +d.roi_hi,
+        n: +d.fills, nLabel: 'Maker fills', extra: [['Requests', d.rfqs], ['Game days', d.days], ['Re-quoted within 15 min', ctFmt(d.requoted_share).replace('+', '')]],
+        attrs: { 'data-source': 'break_results', 'data-field': 'roi', 'data-row': String(d.i) },
+      }));
+    ctForest(el, rows.filter((r) => !isNaN(r.roi)), { clipLo: -1, clipHi: 1 });
+  });
+
+  dash.draw('table', (tb) => {
+    const s = dash.data('copy_summary');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...s.data.map((d) => {
+      const tr = document.createElement('tr');
+      [[d.family], [d.strategy], [d.period], [d3.format(',')(+d.n), 'r'], [ctFmt(d.roi), 'r'], [ctFmt(d.roi_lo), 'r'], [ctFmt(d.roi_hi), 'r']].forEach(([v, c]) => {
+        const td = document.createElement('td'); td.textContent = v; if (c) td.className = c; tr.appendChild(td);
+      });
+      return tr;
+    }));
+  });
+</script>

@@ -1,0 +1,25 @@
+{
+ "at": "2026-11-13T05:29:48Z",
+ "last_block": 97228219,
+ "lag_s": 8.911331,
+ "counts": {
+  "requests": 2644,
+  "nfl_requests": 119,
+  "tradable": 114,
+  "signals": 147,
+  "watched_signals": 44,
+  "paper_fills": 3
+ },
+ "games": {
+  "2026_10_WAS_NYG": {
+   "at": "2026-11-13T05:29:47Z",
+   "game_id": "2026_10_WAS_NYG",
+   "slug": "nfl-was-nyg-2026-11-13",
+   "period": "VFT",
+   "score": "24-21",
+   "elapsed": "",
+   "live": false,
+   "ended": true
+  }
+ }
+}

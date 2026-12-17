@@ -1,0 +1,14 @@
+.env
+data/raw/
+__pycache__/
+.venv/
+logs/
+*.egg-info/
+data/processed/
+.pytest_cache/
+reports/
+.raw-data-worktree/
+.raw-books-worktree/
+
+# live paper-trade logs: written while the watcher runs, committed with git add -f when scored
+data/live/
